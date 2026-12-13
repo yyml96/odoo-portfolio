@@ -272,3 +272,103 @@ header {
     }
     .o_portfolio_ai_fig.is-lora figcaption { color: $pf-accent; font-weight: 600; }
 }
+
+// ---------------------------------------------------------------------------
+// Dark theme (whole website). Kept last so it overrides the light defaults.
+// ---------------------------------------------------------------------------
+$pd-bg: #0b1324;        // page
+$pd-bg-alt: #0f1a30;    // alternate sections, footer
+$pd-card: #131f36;      // cards, pills, tables
+$pd-line: #24324d;      // borders
+$pd-text: #dbe3ef;      // body text
+$pd-soft: #9fb0c7;      // secondary text
+$pd-head: #f8fafc;      // headings
+$pd-link: #5eead4;      // links on dark
+
+body, #wrapwrap, #wrapwrap > main {
+    background-color: $pd-bg !important;
+    color: $pd-text;
+}
+#wrapwrap {
+    h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 { color: $pd-head; }
+    .text-muted, .text-body-secondary, small { color: $pd-soft !important; }
+    hr { border-color: $pd-line; opacity: 1; }
+
+    // Header and mobile menu
+    header, header .navbar, header nav, .offcanvas, .o_header_mobile {
+        background-color: rgba($pd-bg, 0.96) !important;
+        color: $pd-text;
+    }
+    header { border-bottom: 1px solid $pd-line; }
+    header .nav-link, header .dropdown-toggle, .offcanvas .nav-link { color: $pd-text !important; }
+    header .nav-link:hover, header .nav-link.active { color: $pd-link !important; }
+    header .o_portfolio_brand { color: $pd-head !important; }
+    header .navbar-toggler { filter: invert(1); }
+    .dropdown-menu { background-color: $pd-card; border-color: $pd-line; }
+    .dropdown-menu .dropdown-item { color: $pd-text; }
+    .dropdown-menu .dropdown-item:hover { background-color: $pd-bg-alt; color: $pd-head; }
+
+    // Colour presets used by the sections
+    .o_cc1 { background-color: $pd-bg !important; color: $pd-text; }
+    .o_cc2, .o_cc3 { background-color: $pd-bg-alt !important; color: $pd-text; }
+    .o_cc5 { background-color: #081020 !important; color: $pd-text; }
+    .o_cc1, .o_cc2, .o_cc3, .o_cc5 { h1, h2, h3, h4, h5, h6 { color: $pd-head; } }
+
+    // Tables (training page, blog)
+    .table {
+        --bs-table-bg: transparent;
+        --bs-table-color: #{$pd-text};
+        --bs-table-border-color: #{$pd-line};
+        --bs-table-striped-bg: #{rgba(#fff, 0.03)};
+        --bs-table-hover-bg: #{rgba(#fff, 0.05)};
+        color: $pd-text;
+    }
+
+    // Forms (search, login, contact)
+    .form-control, .form-select {
+        background-color: $pd-card; border-color: $pd-line; color: $pd-text;
+        &::placeholder { color: $pd-soft; }
+    }
+
+    // Blog list and post
+    .card, .o_wblog_post .card { background-color: $pd-card; border-color: $pd-line; color: $pd-text; }
+    .o_wblog_post_content, #o_wblog_post_content, .o_wblog_post_page_cover, .o_wblog_read { color: $pd-text; }
+    .o_wblog_post_title, .o_wblog_post_name { color: $pd-head; }
+    blockquote { border-color: $pd-link; color: $pd-soft; }
+    code { color: #fda4af; }
+
+    // Footer
+    footer, #footer, .o_footer_copyright, .o_portfolio_footer {
+        background-color: $pd-bg-alt !important;
+        color: $pd-soft;
+    }
+    .o_footer_copyright { border-top: 1px solid $pd-line; }
+    footer h5, .o_portfolio_footer h5 { color: $pd-head; }
+    footer a, .o_portfolio_footer a { color: $pd-link; }
+}
+
+// Portfolio pieces on dark
+.o_portfolio {
+    color: $pd-text;
+    a:not(.btn) { color: $pd-link; }
+    .o_portfolio_h2 { color: $pd-link; }
+    .o_portfolio_when, .o_portfolio_org, .o_portfolio_intro, .o_portfolio_note,
+    .o_portfolio_thumbs_label, .o_portfolio_ai_score, .o_portfolio_ai_fig figcaption,
+    .o_portfolio_table th, .o_portfolio_table td:first-child { color: $pd-soft; }
+    .o_portfolio_card {
+        background: $pd-card; border-color: $pd-line;
+        p { color: $pd-soft; }
+        &:hover { box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35); border-color: rgba($pd-link, 0.4); }
+    }
+    .o_portfolio_tag { background: rgba($pd-link, 0.12); color: $pd-link !important; }
+    .o_portfolio_timeline > li { border-left-color: $pd-line; }
+    .o_portfolio_note { border-left-color: rgba($pd-link, 0.4); }
+    .o_portfolio_shot, .o_portfolio_thumbs img { border-color: $pd-line; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4); }
+    .o_portfolio_flow_nav {
+        .nav-link { background: $pd-card; border-color: $pd-line; color: $pd-text; }
+        .o_portfolio_step_no { background: rgba($pd-link, 0.15); color: $pd-link; }
+        .nav-link.active { background: $pf-accent; border-color: $pf-accent; color: #fff; }
+    }
+    .o_portfolio_ai_score strong, .o_portfolio_ai_fig.is-lora figcaption { color: $pd-link; }
+    .btn-outline-primary { color: $pd-link; border-color: $pd-link; }
+}
