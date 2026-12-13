@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Header: show the site name instead of the placeholder logo -->
+    <record id="website.option_header_brand_logo" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.option_header_brand_name" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <template id="header_brand_name" inherit_id="website.placeholder_header_brand" name="Portfolio Brand Name">
+        <xpath expr="//*[@id='o_fake_navbar_brand']" position="replace">
+            <a href="/" t-attf-class="navbar-brand o_portfolio_brand #{_link_class}" t-out="website.name"/>
+        </xpath>
+    </template>
+
+    <!-- Header: drop the placeholder phone line, the search box and the sign-in link -->
+    <record id="website.header_text_element" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="website.header_search_box" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+    <record id="portal.user_sign_in" model="ir.ui.view">
+        <field name="active" eval="False"/>
+    </record>
+
+    <!-- Header button goes to the contact section on the homepage -->
+    <template id="header_call_to_action" inherit_id="website.header_call_to_action" name="Portfolio Header Button">
+        <xpath expr="//a[hasclass('btn_cta')]" position="replace">
+            <a href="/#contact" class="oe_unremovable btn btn-primary btn_cta">Contact me</a>
+        </xpath>
+    </template>
+
+    <!-- Footer: replace the demo text with a short personal footer -->
+    <template id="footer" inherit_id="website.footer_custom" name="Portfolio Footer">
+        <xpath expr="//div[@id='footer']" position="replace">
+            <div id="footer" class="oe_structure oe_structure_solo o_portfolio_footer" t-ignore="true" t-if="not no_footer">
+                <section class="s_text_block pt40 pb32" data-snippet="s_text_block" data-name="Footer">
+                    <div class="container">
+                        <div class="row g-4 align-items-start">
+                            <div class="col-lg-5">
+                                <h5 class="mb-2">Ye Yint Myint Lwin</h5>
+                                <p class="mb-2">Business IT · Odoo ERP · Data and AI. Based in Lahti, Finland.</p>
+                                <p class="o_portfolio_built mb-0">
+                                    Built with Odoo 20 as a custom module ·
+                                    <a href="https://github.com/yyml96/odoo-portfolio" target="_blank" rel="noopener">see the source code</a>
+                                </p>
+                            </div>
+                            <div class="col-lg-3">
+                                <h5 class="mb-2">Pages</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li><a href="/">Home</a></li>
+                                    <li><a href="/#projects">Projects</a></li>
+                                    <li><a href="/training">Training sessions</a></li>
+                                    <li><a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf" download="Ye_Yint_Myint_Lwin_CV.pdf">Download CV (PDF)</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-lg-4">
+                                <h5 class="mb-2">Contact</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li><a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a></li>
+                                    <li>
+                                        <a href="https://www.linkedin.com/in/yyml2051" target="_blank" rel="noopener">LinkedIn</a>
+                                        ·
+                                        <a href="https://github.com/yyml96" target="_blank" rel="noopener">GitHub</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath>
+    </template>
+</odoo>

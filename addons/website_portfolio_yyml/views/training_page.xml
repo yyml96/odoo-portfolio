@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="training" name="Training sessions">
+        <t t-call="website.layout">
+            <t t-set="pageName" t-value="'training'"/>
+            <div id="wrap" class="oe_structure o_portfolio">
+                <section class="o_cc o_cc5 pt80 pb48" data-name="Training header">
+                    <div class="container">
+                        <p class="o_portfolio_eyebrow">Waaneiza Worldwide · 2020–2022</p>
+                        <h1 class="display-5 fw-bold mb-3">Training sessions</h1>
+                        <p class="lead mb-0">
+                            Internal sessions I prepared and presented, or co-presented, for the company's
+                            "Entrepreneurs Education" series and product training. Newest first.
+                        </p>
+                    </div>
+                </section>
+                <section class="s_table o_cc o_cc1 pt48 pb80" data-name="Training table">
+                    <div class="container">
+                        <div class="table-responsive">
+                            <table class="table o_portfolio_table align-middle">
+                                <thead>
+                                    <tr><th>Date</th><th>Session</th><th class="text-end">Slides</th><th>Role</th><th>What it covered</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>31/10/2022</td><td>AI Content Generator</td><td class="text-end">20</td><td>Presenter</td><td>AI copywriting and slide-making tools, with before-and-after examples</td></tr>
+                                    <tr><td>15/10/2022</td><td>AI Picture Generator</td><td class="text-end">24</td><td>Presenter</td><td>How image generators work; DALL·E 2 and Midjourney, pricing and limits</td></tr>
+                                    <tr><td>23/08/2022</td><td>Medical Wearable</td><td class="text-end">38</td><td>Presenter</td><td>Wearable health technology and optical heart-rate (PPG) sensors</td></tr>
+                                    <tr><td>23/08/2022</td><td>Quantum</td><td class="text-end">35</td><td>Presenter</td><td>Introduction to quantum physics and everyday examples</td></tr>
+                                    <tr><td>17/06/2022</td><td>Odoo Community on AWS</td><td class="text-end">57</td><td>Co-presenter</td><td>Install script, Nginx, domain and HTTPS, database creation, Cloud9 IDE</td></tr>
+                                    <tr><td>17/06/2022</td><td>AWS Pricing</td><td class="text-end">26</td><td>Co-presenter</td><td>Lightsail and EC2 cost options with and without high availability</td></tr>
+                                    <tr><td>20/04/2022</td><td>Odoo Inventory (Community)</td><td class="text-end">119</td><td>Co-presenter</td><td>Routes and rules, multi-step receipts, pick-pack-ship, drop-shipping, reordering rules, Community versus Enterprise limits</td></tr>
+                                    <tr><td>20/04/2022</td><td>Odoo Access Rights</td><td class="text-end">53</td><td>Co-presenter</td><td>Menu, model and report access, record rules, multi-company, view and Python changes</td></tr>
+                                    <tr><td>29/12/2021</td><td>Bug report (e-commerce app)</td><td class="text-end">15</td><td>Presenter</td><td>Cart, shipping address, order tracking, settings and layout bugs</td></tr>
+                                    <tr><td>28/12/2021</td><td>Expa.ai chatbot</td><td class="text-end">59</td><td>Presenter</td><td>Messenger bot building, live chat, customer profiles, image recognition use cases</td></tr>
+                                    <tr><td>09/12/2021</td><td>Cryptocurrency</td><td class="text-end">39</td><td>Presenter</td><td>Investing and trading basics, crypto market analysis</td></tr>
+                                    <tr><td>16/11/2021</td><td>Tableau</td><td class="text-end">56</td><td>Presenter</td><td>Tableau products, user levels and licence costs (USD 205 to 331 per month for a 10-user setup)</td></tr>
+                                    <tr><td>17/09/2021</td><td>Odoo and Expa.ai</td><td class="text-end">10</td><td>Presenter</td><td>Linking the chatbot to Odoo CRM, email, SMS, events and live chat</td></tr>
+                                    <tr><td>16/09/2021</td><td>Odoo Website and Marketing Apps</td><td class="text-end">168</td><td>Presenter</td><td>Website builder, blogs, forums, eCommerce, live chat, e-learning, marketing apps</td></tr>
+                                    <tr><td>06/09/2021</td><td>Photoshop Basic Course</td><td class="text-end">85</td><td>Presenter</td><td>9 to 11 day course plan, tools, three commercial projects</td></tr>
+                                    <tr><td>12/08/2021</td><td>Odoo Marketing Apps</td><td class="text-end">50</td><td>Presenter</td><td>Marketing automation, email, SMS, social marketing, events, surveys</td></tr>
+                                    <tr><td>16/07/2021</td><td>Odoo Purchase</td><td class="text-end">48</td><td>Presenter</td><td>RFQ to purchase order, receipts, backorders, supplier billing</td></tr>
+                                    <tr><td>05/07/2021</td><td>Promotion System</td><td class="text-end">19</td><td>Presenter</td><td>Proposed loyalty points, membership levels, coupons, chatbot and CRM</td></tr>
+                                    <tr><td>29/06/2021</td><td>CRM</td><td class="text-end">32</td><td>Presenter</td><td>Mapped the customer journey (Facebook, Messenger, phone, showroom) and proposed a chatbot, website, YouTube content and a CRM linked to the ERP</td></tr>
+                                    <tr><td>09/03/2021</td><td>Free learning resources</td><td class="text-end">43</td><td>Presenter</td><td>Free and paid learning sources for design tools, stock resources, Canva, 3D modelling</td></tr>
+                                    <tr><td>24/11/2020</td><td>Multivitamin product training</td><td class="text-end">236</td><td>Presenter</td><td>Functions, benefits, dosage, safety, market and marketing ideas</td></tr>
+                                    <tr><td>18/10/2020</td><td>Macro Greens product training</td><td class="text-end">164</td><td>Presenter</td><td>Ingredients, benefits, dosage, safety, food sources and interactions</td></tr>
+                                    <tr><td>11/10/2020</td><td>Super 1 Daily product training</td><td class="text-end">162</td><td>Presenter</td><td>Multivitamin forms, ingredients, benefits, dosage, safety and interactions</td></tr>
+                                    <tr><td>24/09/2020</td><td>Two Per Day product training (first version)</td><td class="text-end">175</td><td>Presenter</td><td>Multivitamin forms, ingredients, comparison with a leading brand, dosage and safety</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+
+    <record id="training_page" model="website.page">
+        <field name="url">/training</field>
+        <field name="is_published">True</field>
+        <field name="view_id" ref="training"/>
+        <field name="website_indexed">True</field>
+    </record>
+</odoo>

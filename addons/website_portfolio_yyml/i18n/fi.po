@@ -1,0 +1,1928 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* website_portfolio_yyml
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 17:10+0000\n"
+"PO-Revision-Date: 2026-12-13 17:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: website_portfolio_yyml
+#: model:ir.module.module,description:base.module_website_portfolio_yyml
+msgid ""
+"\n"
+"Personal portfolio for Ye Yint Myint Lwin: homepage with profile, experience,\n"
+"projects, skills, education and contact, plus a page listing internal\n"
+"training sessions. Content stays editable in the Odoo website builder.\n"
+msgstr ""
+"\n"
+"Ye Yint Myint Lwinin portfoliosivusto: etusivu, jossa profiili, työkokemus,\n"
+"projektit, osaaminen, koulutus ja yhteystiedot, sekä sivu sisäisistä\n"
+"koulutustilaisuuksista. Sisältöä voi muokata Odoon verkkosivueditorissa.\n"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "(everyone)"
+msgstr "(kaikki)"
+
+#. module: website_portfolio_yyml
+#: model:website.page,url:website_portfolio_yyml.training_page
+msgid "/training"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "01/2020 – 12/2020 · Yangon, Myanmar"
+msgstr "01/2020 – 12/2020 · Yangon, Myanmar"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "01/2023 – 12/2025 · Grade average 4.1/5"
+msgstr "01/2023 – 12/2025 · Keskiarvo 4,1/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "06/2021 – 11/2022 · Yangon, Myanmar"
+msgstr "06/2021 – 11/2022 · Yangon, Myanmar"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "06/2023 – 11/2025 · Tampere, Finland"
+msgstr "06/2023 – 11/2025 · Tampere"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "12/2013 – 02/2020 · Final grade 4.68/5"
+msgstr "12/2013 – 02/2020 · Loppuarvosana 4,68/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "12/2020 – 06/2021 · Yangon, Myanmar"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "2018 – 2024 · Finland and Myanmar"
+msgstr "2018 – 2024 · Suomi ja Myanmar"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "48 slides · Presenter"
+msgstr "48 diaa · Esittäjä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "53 slides · Co-presenter, with two colleagues"
+msgstr "53 diaa · Toinen esittäjistä, kahden kollegan kanssa"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "57 slides · Co-presenter"
+msgstr "57 diaa · Toinen esittäjistä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "9 to 11 day course plan, tools, three commercial projects"
+msgstr "9–11 päivän kurssisuunnitelma, työkalut, kolme kaupallista projektia"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">1</span>Request for quotation"
+msgstr "<span class=\"o_portfolio_step_no\">1</span>Tarjouspyyntö"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">1</span>Role per app"
+msgstr "<span class=\"o_portfolio_step_no\">1</span>Rooli sovelluksittain"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">2</span>Group permissions"
+msgstr "<span class=\"o_portfolio_step_no\">2</span>Ryhmän oikeudet"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">2</span>Purchase order"
+msgstr "<span class=\"o_portfolio_step_no\">2</span>Ostotilaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">3</span>Access list"
+msgstr "<span class=\"o_portfolio_step_no\">3</span>Access-lista"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">3</span>Receipt"
+msgstr "<span class=\"o_portfolio_step_no\">3</span>Vastaanotto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">4</span>Vendor bill"
+msgstr "<span class=\"o_portfolio_step_no\">4</span>Ostolasku"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">4</span>What he sees"
+msgstr "<span class=\"o_portfolio_step_no\">4</span>Mitä hän näkee"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<span class=\"o_portfolio_step_no\">5</span>Odoo says no"
+msgstr "<span class=\"o_portfolio_step_no\">5</span>Odoo estää"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<strong>18</strong><span>internal training sessions delivered</span>"
+msgstr "<strong>18</strong><span>pidettyä sisäistä koulutusta</span>"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "<strong>2+ years</strong><span>AI data quality at TELUS Digital</span>"
+msgstr "<strong>2+ vuotta</strong><span>tekoälydatan laatua, TELUS Digital</span>"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"<strong>97–98%</strong><span>typical transcription accuracy (target "
+"90%)</span>"
+msgstr "<strong>97–98 %</strong><span>tyypillinen litterointitarkkuus (tavoite 90 %)</span>"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Access rights</strong>: one line per model, with four tick boxes for read, write,\n"
+"                create and delete. They only ever add rights."
+msgstr ""
+"<strong>Käyttöoikeudet</strong>: yksi rivi mallia kohden ja neljä valintaruutua: luku, muokkaus,\n"
+"                luonti ja poisto. Ne vain lisäävät oikeuksia."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Domain</strong> (optional): the operation is only allowed on records in this domain.\n"
+"                This is what record rules used to do."
+msgstr ""
+"<strong>Domain</strong> (valinnainen): toiminto sallitaan vain tämän ehdon täyttäville tietueille.\n"
+"                Tätä tietuesäännöt ennen tekivät."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Group</strong> (optional): who the line applies to. Left empty, it "
+"applies to everyone."
+msgstr "<strong>Ryhmä</strong> (valinnainen): keitä rivi koskee. Tyhjänä se koskee kaikkia."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Kind</strong>: <em>Permission</em> adds access, <em>Restriction</em>"
+" limits it."
+msgstr "<strong>Tyyppi</strong>: <em>Permission</em> antaa oikeuden, <em>Restriction</em> rajoittaa sitä."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Operation</strong>: one value such as \"Create, Read, Update, Delete\" or just \"Read\",\n"
+"                instead of four separate tick boxes."
+msgstr ""
+"<strong>Toiminto</strong>: yksi arvo, esimerkiksi \"Create, Read, Update, Delete\" tai pelkkä \"Read\",\n"
+"                neljän erillisen valintaruudun sijaan."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"<strong>Record rules</strong>: a domain that limits <em>which</em> records the group can touch,\n"
+"                for example \"salespeople only see their own orders\". A rule without a group applies to\n"
+"                everyone, which is how multi-company separation works."
+msgstr ""
+"<strong>Tietuesäännöt</strong>: ehto, joka rajaa <em>mihin</em> tietueisiin ryhmä pääsee käsiksi,\n"
+"                esimerkiksi \"myyjät näkevät vain omat tilauksensa\". Ilman ryhmää sääntö koskee\n"
+"                kaikkia, ja näin monen yrityksen tiedot pidetään erillään."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"A custom Odoo Website module: QWeb pages, SCSS and an install hook that\n"
+"                                        sets up the menus. The content stays editable in the website builder."
+msgstr ""
+"Oma Odoo Website -moduuli: QWeb-sivut, SCSS ja asennuskoukku, joka\n"
+"                                        luo valikot. Sisältöä voi edelleen muokata verkkosivueditorissa."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"A step-by-step deployment guide: a Lightsail instance with a static IP and "
+"firewall rules, the open-source install script with Nginx, a domain and "
+"HTTPS, a managed PostgreSQL database, and Cloud9 for editing custom modules."
+msgstr "Vaiheittainen käyttöönotto-opas: Lightsail-instanssi kiinteällä IP-osoitteella ja palomuurisäännöillä, avoimen lähdekoodin asennusskripti Nginxillä, verkkotunnus ja HTTPS, hallinnoitu PostgreSQL-tietokanta sekä Cloud9 omien moduulien muokkaamiseen."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "AI"
+msgstr "Tekoäly"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "AI Content Generator"
+msgstr "Tekoälysisällön tuottaminen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "AI Picture Generator"
+msgstr "Tekoälykuvageneraattorit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "AI copywriting and slide-making tools, with before-and-after examples"
+msgstr "Tekoälyllä tekstiä ja dioja, esimerkit ennen ja jälkeen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "AWS Pricing"
+msgstr "AWS-hinnoittelu"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "About"
+msgstr "Tietoa"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Access Rights presentation"
+msgstr "Access Rights -esityksessäni"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Access list"
+msgstr "Access-lista"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Accounting / Invoicing"
+msgstr "Accounting / Invoicing"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Accounting creates the bill from the order. Odoo matches it against what was"
+" ordered and received, so you only pay for goods that arrived."
+msgstr "Kirjanpito luo laskun tilauksen pohjalta. Odoo vertaa sitä tilattuun ja vastaanotettuun, joten maksat vain perille tulleista tavaroista."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "All 24 sessions →"
+msgstr "Kaikki 24 koulutusta →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Annotation and content review system"
+msgstr "Annotointi- ja sisällöntarkastusjärjestelmä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Assistant Executive Officer, Digital Marketing and Admin"
+msgstr "Assistant Executive Officer, digitaalinen markkinointi ja hallinto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Assistant Executive Officer, ICT"
+msgstr "Assistant Executive Officer, ICT"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"B2C and B2B sales, delivery and customer service as the range grew from "
+"about 100 to 400 products."
+msgstr "B2C- ja B2B-myynti, toimitukset ja asiakaspalvelu, kun valikoima kasvoi noin 100 tuotteesta 400:aan."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "BBA, Business Information Technology"
+msgstr "Tradenomi (AMK), tietojenkäsittely"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "BEng, Electrical Power Engineering"
+msgstr "Insinööri (BEng), sähkövoimatekniikka"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"Both lists are now records of a single model, <code>ir.access</code>, shown in one Access list.\n"
+"            Each line has four parts:"
+msgstr ""
+"Molemmat listat ovat nyt saman mallin, <code>ir.access</code>, tietueita ja näkyvät yhdessä Access-listassa.\n"
+"            Jokaisella rivillä on neljä osaa:"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Bug report (e-commerce app)"
+msgstr "Virheraportti (verkkokauppasovellus)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "Built with Odoo 20 as a custom module ·"
+msgstr "Tehty Odoo 20:llä omana moduulina ·"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Business IT graduate working where business processes meet systems:\n"
+"                                    Odoo ERP, data quality and AI."
+msgstr ""
+"Tietojenkäsittelyn tradenomi, joka työskentelee liiketoimintaprosessien ja järjestelmien rajapinnassa:\n"
+"                                    Odoo ERP, datan laatu ja tekoäly."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "Business IT · Odoo ERP · Data and AI. Based in Lahti, Finland."
+msgstr "Tietojenkäsittely · Odoo ERP · Data ja tekoäly. Asuinpaikka Lahti."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Business systems"
+msgstr "Liiketoimintajärjestelmät"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "C# · 2025"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "CRM"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "CV (PDF)"
+msgstr "CV (PDF)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Café scene"
+msgstr "Kahvilakohtaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Café scene: my reference photo next to an image generated from the prompt "
+"only"
+msgstr "Kahvilakohtaus: oma referenssikuvani ja pelkällä kehotteella luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Café scene: my reference photo next to an image generated with my LoRA"
+msgstr "Kahvilakohtaus: oma referenssikuvani ja LoRA-mallillani luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Cart, shipping address, order tracking, settings and layout bugs"
+msgstr "Ostoskorin, toimitusosoitteen, tilausseurannan, asetusten ja asettelun virheet"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Certifications"
+msgstr "Sertifikaatit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Character consistency with Stable Diffusion / Flux"
+msgstr "Hahmon johdonmukaisuus Stable Diffusionilla ja Fluxilla"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Cloud and development"
+msgstr "Pilvi ja ohjelmistokehitys"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Co-presenter"
+msgstr "Toinen esittäjistä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Co-written with Xin Zhang. Built an evaluation dataset and framework combining\n"
+"                                        DeepFace, CLIP and LPIPS, plus Textual Inversion and LoRA templates. LoRA clearly\n"
+"                                        improved identity preservation and held across seeds; results shipped in a Gradio tool."
+msgstr ""
+"Kirjoitettu yhdessä Xin Zhangin kanssa. Rakensimme arviointiaineiston ja -kehyksen, jossa yhdistyvät\n"
+"                                        DeepFace, CLIP ja LPIPS, sekä Textual Inversion- ja LoRA-mallipohjat. LoRA paransi selvästi\n"
+"                                        henkilön tunnistettavuutta ja pysyi vakaana eri siemenluvuilla; tulokset koottiin Gradio-työkaluun."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Compared cloud and on-premise hosting; recommended AWS (Lightsail for "
+"development, EC2 for storage), costed at about USD 155–666 per month."
+msgstr "Vertailin pilvi- ja konesalivaihtoehtoja; suosittelin AWS:ää (Lightsail kehitykseen, EC2 tallennukseen), kustannusarvio noin 155–666 USD kuukaudessa."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Configured user groups, access rights and record rules for the prototype."
+msgstr "Määritin prototyypin käyttäjäryhmät, käyttöoikeudet ja tietuesäännöt."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Confirming the best quotation turns it into a purchase order. Odoo sets the "
+"expected arrival date and creates the receipt for the warehouse "
+"automatically."
+msgstr "Parhaan tarjouksen vahvistaminen tekee siitä ostotilauksen. Odoo asettaa odotetun saapumispäivän ja luo varastolle vastaanoton automaattisesti."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "Contact"
+msgstr "Yhteystiedot"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.header_call_to_action
+msgid "Contact me"
+msgstr "Ota yhteyttä"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Create, Read, Update, Delete"
+msgstr "Luonti, luku, muokkaus, poisto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Cryptocurrency"
+msgstr "Kryptovaluutat"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Data analytics portfolio"
+msgstr "Data-analytiikan portfolio"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Data and reporting"
+msgstr "Data ja raportointi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Date"
+msgstr "Päivämäärä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Design and marketing"
+msgstr "Suunnittelu ja markkinointi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Desktop application for the Agile Application Development course, structured\n"
+"                                        with the Model-View-Presenter pattern."
+msgstr ""
+"Työpöytäsovellus Agile Application Development -kurssille, rakennettu\n"
+"                                        Model-View-Presenter-mallin mukaan."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Diagram of the AWS Lightsail setup"
+msgstr "Kaavio AWS Lightsail -ympäristöstä"
+
+#. module: website_portfolio_yyml
+#: model:ir.model.fields,field_description:website_portfolio_yyml.field_website__display_name
+msgid "Display Name"
+msgstr "Nimi"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Domain"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Download CV (PDF)"
+msgstr "Lataa CV (PDF)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Each user gets a level per app. Marc is a User in Purchase and Inventory, "
+"sees only his own sales documents and has no Accounting access. Products are"
+" set to View: he can see them, not create them."
+msgstr "Jokainen käyttäjä saa tason sovelluksittain. Marc on User-tasolla Ostossa ja Varastossa, näkee vain omat myyntiasiakirjansa eikä pääse Kirjanpitoon. Tuotteissa hänellä on View-taso: hän näkee ne, mutta ei voi luoda niitä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Earlier and part-time roles"
+msgstr "Aiemmat ja osa-aikaiset työt"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Education"
+msgstr "Koulutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Every user group had two separate lists:"
+msgstr "Jokaisella käyttäjäryhmällä oli kaksi erillistä listaa:"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Example: purchase orders"
+msgstr "Esimerkki: ostotilaukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Expa.ai chatbot"
+msgstr "Expa.ai-chatbot"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Experience"
+msgstr "Työkokemus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Finnish work permit, unrestricted, valid until 03/2028 ·\n"
+"                                    English C1 · Burmese native · Finnish A1.2"
+msgstr ""
+"Suomen työlupa, rajoittamaton, voimassa 03/2028 asti ·\n"
+"                                    englanti C1 · burma äidinkieli · suomi A1.2"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"For one model, the Access list shows every rule together. Green Permission "
+"lines grant access; red Restriction lines keep everyone inside the companies"
+" they work in."
+msgstr "Yhden mallin kaikki säännöt näkyvät Access-listalla yhdessä. Vihreät Permission-rivit antavat oikeuksia; punaiset Restriction-rivit pitävät jokaisen niissä yrityksissä, joissa hän työskentelee."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Free and paid learning sources for design tools, stock resources, Canva, 3D "
+"modelling"
+msgstr "Ilmaiset ja maksulliset oppimislähteet: suunnittelutyökalut, kuvapankit, Canva, 3D-mallinnus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Free learning resources"
+msgstr "Ilmaiset oppimisresurssit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"From my thesis with Xin Zhang: we fine-tuned Flux with a LoRA trained on our own photos and measured\n"
+"                            how well the generated person still looks like the real one. Each screen is from the evaluation tool\n"
+"                            we built: my reference photo on the left, the generated image on the right."
+msgstr ""
+"Opinnäytetyöstäni Xin Zhangin kanssa: hienosäädimme Flux-mallia omista kuvistamme koulutetulla LoRAlla ja mittasimme,\n"
+"                            kuinka hyvin luotu henkilö yhä muistuttaa oikeaa. Jokainen näkymä on rakentamastamme\n"
+"                            arviointityökalusta: vasemmalla referenssikuvani, oikealla luotu kuva."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"From the second project, reviewed other transcribers' work and trained new "
+"team members."
+msgstr "Toisesta projektista alkaen tarkastin muiden litteroijien työtä ja perehdytin uusia tiimiläisiä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Functional lead for two junior developers: explained how each process should"
+" work and joined them in the model and XML code when they were stuck."
+msgstr "Toimin kahden juniorikehittäjän toiminnallisena vetäjänä: selitin, miten kunkin prosessin pitää toimia, ja autoin malli- ja XML-koodissa, kun he jäivät jumiin."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Functions, benefits, dosage, safety, market and marketing ideas"
+msgstr "Toiminta, hyödyt, annostus, turvallisuus, markkinat ja markkinointi-ideat"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Get in touch"
+msgstr "Ota yhteyttä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "GitHub"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Google Data Analytics"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Grocery Associate at Wolt Market, Lahti (2023–2024) · Fundraiser at the\n"
+"                                            Finnish Red Cross, Lahti, exceeding donor targets throughout (2023) ·\n"
+"                                            Electrical Engineering Intern at Myanmar Port Authority (2019) ·\n"
+"                                            Kitchen staff, Yankin Heights Restaurant (2018–2019)."
+msgstr ""
+"Myymälätyöntekijä, Wolt Market, Lahti (2023–2024) · Varainhankkija,\n"
+"                                            Suomen Punainen Risti, Lahti, lahjoittajatavoitteet ylittyivät koko ajan (2023) ·\n"
+"                                            Sähkötekniikan harjoittelija, Myanmar Port Authority (2019) ·\n"
+"                                            Keittiötyöntekijä, Yankin Heights Restaurant (2018–2019)."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Group"
+msgstr "Ryhmä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Group permissions"
+msgstr "Ryhmän oikeudet"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Groups are organised by app"
+msgstr "Ryhmät on järjestetty sovelluksittain"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"Groups still imply other groups, so an Administrator automatically has the "
+"User rights."
+msgstr "Ryhmät sisältävät yhä toisia ryhmiä, joten ylläpitäjällä on automaattisesti myös käyttäjän oikeudet."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Handled payroll and routed social media orders to sales and distribution."
+msgstr "Hoidin palkanlaskentaa ja ohjasin sosiaalisen median tilaukset myyntiin ja jakeluun."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"Hiding a menu, button or field is still done in the views with <code>groups=\"...\"</code>.\n"
+"                In our 2022 session we showed the company field on products to every user by changing\n"
+"                <code>groups=\"base.group_multi_company\"</code> to <code>groups=\"base.group_user\"</code>.\n"
+"                That is a view change, not an access change, and it works the same way today."
+msgstr ""
+"Valikon, painikkeen tai kentän piilottaminen tehdään edelleen näkymissä määreellä <code>groups=\"...\"</code>.\n"
+"                Vuoden 2022 koulutuksessa näytimme tuotteiden yritys-kentän kaikille käyttäjille vaihtamalla\n"
+"                <code>groups=\"base.group_multi_company\"</code> muotoon <code>groups=\"base.group_user\"</code>.\n"
+"                Se on näkymämuutos eikä oikeusmuutos, ja se toimii tänäänkin samoin."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "Home"
+msgstr "Etusivu"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Hosting comparison and costing on AWS, module fit analysis for purchase,\n"
+"                                        inventory and payroll, access rights and record rules, and functional\n"
+"                                        guidance for two junior developers."
+msgstr ""
+"Hosting-vertailu ja kustannusarvio AWS:ssä, moduulien soveltuvuus ostoon,\n"
+"                                        varastoon ja palkanlaskentaan, käyttöoikeudet ja tietuesäännöt sekä toiminnallinen\n"
+"                                        ohjaus kahdelle juniorikehittäjälle."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Hosting · 17/06/2022"
+msgstr "Hosting · 17/06/2022"
+
+#. module: website_portfolio_yyml
+#: model:blog.post,website_meta_description:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"How Odoo 20 replaces separate access rights and record rules with one Access"
+" list of permissions and restrictions, compared with Odoo 15."
+msgstr "Miten Odoo 20 korvaa erilliset käyttöoikeudet ja tietuesäännöt yhdellä Access-listalla, jossa on oikeuksia ja rajoituksia – verrattuna Odoo 15:een."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "How Odoo decides who can do what"
+msgstr "Miten Odoo päättää, kuka saa tehdä mitä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"How Odoo decides who sees what: user groups per app, "
+"create/read/update/delete rights per model, record rules for multi-company "
+"data, and when a menu, button or report needs a view change instead."
+msgstr "Miten Odoo päättää, kuka näkee mitä: käyttäjäryhmät sovelluksittain, luonti-, luku-, muokkaus- ja poisto-oikeudet malleittain, tietuesäännöt monen yrityksen datalle ja milloin valikko, painike tai raportti vaatii sen sijaan näkymämuutoksen."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "How a purchase moves through Odoo"
+msgstr "Näin ostot kulkevat Odoossa"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "How image generators work; DALL·E 2 and Midjourney, pricing and limits"
+msgstr "Miten kuvageneraattorit toimivat; DALL·E 2 ja Midjourney, hinnat ja rajoitukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "How it worked in Odoo 15"
+msgstr "Miten se toimi Odoo 15:ssä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Hygieniapassi, Finnish Food Authority (05/2023) · Driving licence B"
+msgstr "Hygieniapassi, Ruokavirasto (05/2023) · Ajokortti B"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"I hold a Bachelor of Business Administration in Business Information Technology\n"
+"                                    (LAB University of Applied Sciences, 2025) and a Bachelor of Engineering in\n"
+"                                    Electrical Power."
+msgstr ""
+"Olen valmistunut tradenomiksi tietojenkäsittelyn koulutusohjelmasta\n"
+"                                    (LAB-ammattikorkeakoulu, 2025), ja minulla on myös insinöörin tutkinto\n"
+"                                    sähkövoimatekniikasta."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"I work comfortably with SQL and structured data, and have built Python, React\n"
+"                                    and PHP projects at university."
+msgstr ""
+"Työskentelen sujuvasti SQL:n ja rakenteisen datan parissa, ja olen tehnyt opinnoissani Python-, React-\n"
+"                                    ja PHP-projekteja."
+
+#. module: website_portfolio_yyml
+#: model:ir.model.fields,field_description:website_portfolio_yyml.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Identity similarity <span>0.411</span> → <strong>0.860</strong>"
+msgstr "Kasvojen samankaltaisuus <span>0,411</span> → <strong>0,860</strong>"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Identity similarity <span>0.442</span> → <strong>0.745</strong>"
+msgstr "Kasvojen samankaltaisuus <span>0,442</span> → <strong>0,745</strong>"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Identity similarity <span>0.493</span> → <strong>0.866</strong>"
+msgstr "Kasvojen samankaltaisuus <span>0,493</span> → <strong>0,866</strong>"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Identity similarity is a DeepFace score from 0 to 1; higher means the face "
+"is recognised as the same person."
+msgstr "Kasvojen samankaltaisuus on DeepFace-pistemäärä väliltä 0–1; mitä suurempi, sitä varmemmin kasvot tunnistetaan samaksi henkilöksi."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"In April 2022 I co-presented an internal training session on Odoo access rights, using Odoo 15.\n"
+"            When I rebuilt the examples on Odoo 20 for this website, I found that the model underneath has\n"
+"            changed. Here is what is different, and what stayed the same."
+msgstr ""
+"Huhtikuussa 2022 pidin yhdessä kollegoiden kanssa sisäisen koulutuksen Odoon käyttöoikeuksista Odoo 15:llä.\n"
+"            Kun rakensin esimerkit uudelleen Odoo 20:llä tätä sivustoa varten, huomasin, että taustalla oleva malli on\n"
+"            muuttunut. Tässä mikä on toisin ja mikä ennallaan."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"In Finland I spent over two years on AI training-data quality at TELUS Digital.\n"
+"                                    Before that, almost three years at Waaneiza Worldwide in Myanmar took me from\n"
+"                                    distribution to digital marketing to ICT, where I researched and prototyped an\n"
+"                                    Odoo ERP rollout, guided two junior developers on low-code customisation and\n"
+"                                    trained staff."
+msgstr ""
+"Suomessa työskentelin yli kaksi vuotta tekoälyn opetusdatan laadun parissa TELUS Digitalilla.\n"
+"                                    Sitä ennen lähes kolme vuotta Waaneiza Worldwidella Myanmarissa vei minut\n"
+"                                    jakelusta digitaaliseen markkinointiin ja ICT:hen, jossa selvitin ja rakensin prototyypin\n"
+"                                    Odoo ERP -käyttöönotosta, ohjasin kahta juniorikehittäjää low-code-räätälöinnissä ja\n"
+"                                    koulutin henkilöstöä."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"In a fresh Odoo 20 database with the Purchase, Inventory and Invoicing apps,"
+" purchase orders have these lines:"
+msgstr "Uudessa Odoo 20 -tietokannassa, jossa on Osto-, Varasto- ja Laskutus-sovellukset, ostotilauksilla on nämä rivit:"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Ingredients, benefits, dosage, safety, food sources and interactions"
+msgstr "Ainesosat, hyödyt, annostus, turvallisuus, ravintolähteet ja yhteisvaikutukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Install script, Nginx, domain and HTTPS, database creation, Cloud9 IDE"
+msgstr "Asennusskripti, Nginx, verkkotunnus ja HTTPS, tietokannan luonti, Cloud9 IDE"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Internal sessions I prepared and presented, or co-presented, for the company's\n"
+"                            \"Entrepreneurs Education\" series and product training. Newest first."
+msgstr ""
+"Sisäisiä koulutuksia, jotka valmistelin ja pidin yksin tai yhdessä muiden kanssa yrityksen\n"
+"                            \"Entrepreneurs Education\" -sarjaan ja tuotekoulutuksiin. Uusimmat ensin."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Introduction to quantum physics and everyday examples"
+msgstr "Johdatus kvanttifysiikkaan ja arkipäivän esimerkkejä"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Inventory / User"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Investing and trading basics, crypto market analysis"
+msgstr "Sijoittamisen ja kaupankäynnin perusteet, kryptomarkkinoiden analyysi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Junior Officer, Distribution"
+msgstr "Junior Officer, jakelu"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Kept accuracy above the 90% target: usually 97–98%, lowest 93%."
+msgstr "Pidin tarkkuuden yli 90 %:n tavoitteen: yleensä 97–98 %, alimmillaan 93 %."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Kind"
+msgstr "Tyyppi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "LAB University of Applied Sciences, Lahti"
+msgstr "LAB-ammattikorkeakoulu, Lahti"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Lahti, Finland · Open to work"
+msgstr "Lahti · Avoin uusille työmahdollisuuksille"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Let's talk"
+msgstr "Jutellaan"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Lightsail and EC2 cost options with and without high availability"
+msgstr "Lightsail- ja EC2-kustannusvaihtoehdot korkealla käytettävyydellä ja ilman"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "LinkedIn"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Linking the chatbot to Odoo CRM, email, SMS, events and live chat"
+msgstr "Chatbotin liittäminen Odoo CRM:ään, sähköpostiin, tekstiviesteihin, tapahtumiin ja live-chattiin"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Macro Greens product training"
+msgstr "Macro Greens -tuotekoulutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Mapped the customer journey (Facebook, Messenger, phone, showroom) and "
+"proposed a chatbot, website, YouTube content and a CRM linked to the ERP"
+msgstr "Kartoitin asiakaspolun (Facebook, Messenger, puhelin, näyttelytila) ja ehdotin chatbotia, verkkosivustoa, YouTube-sisältöä ja ERP:hen liitettyä CRM:ää"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Marc's Purchase app has Orders and Products, but no Reporting or "
+"Configuration menus. Those belong to Purchase administrators, so Odoo hides "
+"them."
+msgstr "Marcin Osto-sovelluksessa on Orders ja Products, mutta ei Reporting- eikä Configuration-valikkoa. Ne kuuluvat oston ylläpitäjille, joten Odoo piilottaa ne."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Marketing automation, email, SMS, social marketing, events, surveys"
+msgstr "Markkinoinnin automaatio, sähköposti, tekstiviestit, somemarkkinointi, tapahtumat, kyselyt"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Medical Wearable"
+msgstr "Lääketieteelliset puettavat laitteet"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Menu, model and report access, record rules, multi-company, view and Python "
+"changes"
+msgstr "Valikko-, malli- ja raporttioikeudet, tietuesäännöt, monta yritystä, näkymä- ja Python-muutokset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Messenger bot building, live chat, customer profiles, image recognition use "
+"cases"
+msgstr "Messenger-botin rakentaminen, live-chat, asiakasprofiilit, kuvantunnistuksen käyttötapaukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Microsoft Certified: Azure Administrator (Kajaani University of Applied "
+"Sciences, 11/2025)"
+msgstr "Microsoft Certified: Azure Administrator (Kajaanin ammattikorkeakoulu, 11/2025)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Moved to the IT department in recognition of adaptability and technical "
+"aptitude."
+msgstr "Siirryin IT-osastolle sopeutumiskykyni ja teknisen osaamiseni ansiosta."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Multivitamin forms, ingredients, benefits, dosage, safety and interactions"
+msgstr "Monivitamiinien muodot, ainesosat, hyödyt, annostus, turvallisuus ja yhteisvaikutukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Multivitamin forms, ingredients, comparison with a leading brand, dosage and"
+" safety"
+msgstr "Monivitamiinien muodot, ainesosat, vertailu johtavaan merkkiin, annostus ja turvallisuus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Multivitamin product training"
+msgstr "Monivitamiinin tuotekoulutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 Access list for purchase orders"
+msgstr "Odoo 20:n Access-lista ostotilauksille"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Odoo 20 Access list for purchase orders with Permission and Restriction "
+"lines"
+msgstr "Odoo 20:n Access-lista ostotilauksille, Permission- ja Restriction-rivit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 Purchase / User group with its access lines"
+msgstr "Odoo 20:n Purchase / User -ryhmä oikeusriveineen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 access error: Marc is not allowed to create products"
+msgstr "Odoo 20:n käyttöoikeusvirhe: Marc ei saa luoda tuotteita"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 confirmed purchase order"
+msgstr "Odoo 20:n vahvistettu ostotilaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 list of requests for quotation"
+msgstr "Odoo 20:n tarjouspyyntölista"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Odoo 20 merges access rights and record rules into one Access list: "
+"\"Permission\" rows grant, \"Restriction\" rows limit."
+msgstr "Odoo 20 yhdistää käyttöoikeudet ja tietuesäännöt yhdeksi Access-listaksi: \"Permission\"-rivit antavat oikeuksia, \"Restriction\"-rivit rajoittavat."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 purchase order"
+msgstr "Odoo 20:n ostotilaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 receipt created from the purchase order"
+msgstr "Odoo 20:n vastaanotto, luotu ostotilauksesta"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 requests for quotation"
+msgstr "Odoo 20:n tarjouspyynnöt"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Odoo 20 user form for Marc Demo: User in Purchase and Inventory, own sales "
+"documents only, no Accounting, products view only"
+msgstr "Odoo 20:n käyttäjälomake, Marc Demo: User-taso Ostossa ja Varastossa, vain omat myyntiasiakirjat, ei Kirjanpitoa, tuotteet vain katselu"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 user form with purchase rights"
+msgstr "Odoo 20:n käyttäjälomake osto-oikeuksineen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 vendor bill matched 100% to its purchase order"
+msgstr "Odoo 20:n ostolasku, 100 % täsmäytetty ostotilaukseen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo 20 warehouse receipt created from the purchase order"
+msgstr "Odoo 20:n varaston vastaanotto, luotu ostotilauksesta"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Odoo 20: one Access list"
+msgstr "Odoo 20: yksi Access-lista"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Access Rights"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Community on AWS"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo Community rollout research and prototype"
+msgstr "Odoo Community -käyttöönoton selvitys ja prototyyppi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Odoo ERP 15 (purchase, inventory and routes, payroll, access rights and "
+"record rules, sales, e-commerce, website and marketing), low-code "
+"customisation, functional consulting, requirements gathering, testing and "
+"bug reporting, user training."
+msgstr "Odoo ERP 15 (osto, varasto ja reitit, palkanlaskenta, käyttöoikeudet ja tietuesäännöt, myynti, verkkokauppa, verkkosivut ja markkinointi), low-code-räätälöinti, toiminnallinen konsultointi, vaatimusmäärittely, testaus ja virheraportointi, käyttäjäkoulutus."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo ERP · 2021–2022"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Inventory (Community)"
+msgstr "Odoo Inventory (Community)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Marketing Apps"
+msgstr "Odoon markkinointisovellukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Purchase"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo Purchase · 16/07/2021"
+msgstr "Odoo Purchase · 16/07/2021"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo Website and Marketing Apps"
+msgstr "Odoon verkkosivu- ja markkinointisovellukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo Website · 2026"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model:blog.post,name:website_portfolio_yyml.post_odoo20_access
+msgid "Odoo access rights, then and now: from version 15 to 20"
+msgstr "Odoon käyttöoikeudet ennen ja nyt: versiosta 15 versioon 20"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Odoo and Expa.ai"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo says no"
+msgstr "Odoo estää"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Odoo security · 20/04/2022"
+msgstr "Odoon tietoturva · 20/04/2022"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"On the user form, groups are grouped by app through <em>privileges</em>: for each app you pick a\n"
+"            level, such as User or Administrator. Behind the scenes the user's groups field is now\n"
+"            <code>group_ids</code> and each group points to its privilege. For developers this means older\n"
+"            code that writes <code>groups_id</code> on users needs updating."
+msgstr ""
+"Käyttäjälomakkeella ryhmät on koottu sovelluksittain <em>privileges</em>-tasojen alle: jokaiselle sovellukselle valitaan\n"
+"            taso, kuten User tai Administrator. Taustalla käyttäjän ryhmäkenttä on nyt\n"
+"            <code>group_ids</code>, ja jokainen ryhmä viittaa omaan tasoonsa. Kehittäjälle tämä tarkoittaa, että vanha\n"
+"            koodi, joka kirjoittaa käyttäjille <code>groups_id</code>-kenttään, pitää päivittää."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"One screen now answers \"who can do what with purchase orders\", including the portal and\n"
+"            multi-company lines that used to be hidden in record rules."
+msgstr ""
+"Yksi näkymä vastaa nyt kysymykseen \"kuka voi tehdä mitä ostotilauksille\", mukaan lukien portaali- ja\n"
+"            monen yrityksen rivit, jotka olivat ennen piilossa tietuesäännöissä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Open to roles in ERP, business systems, data and AI in Finland."
+msgstr "Etsin tehtäviä ERP:n, liiketoimintajärjestelmien, datan ja tekoälyn parista Suomessa."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Operation"
+msgstr "Toiminto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Original slide: Company Access Rights, changing the groups attribute on the "
+"company field in product_views.xml"
+msgstr "Alkuperäinen dia: Company Access Rights, groups-määreen muuttaminen yritys-kentässä tiedostossa product_views.xml"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Original slide: a confirmed purchase order on a trial Odoo instance, July "
+"2021"
+msgstr "Alkuperäinen dia: vahvistettu ostotilaus Odoon kokeiluympäristössä, heinäkuu 2021"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original slide: a user without product creation rights"
+msgstr "Alkuperäinen dia: käyttäjä ilman tuotteiden luontioikeutta"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original slide: attaching a domain name to the Odoo instance"
+msgstr "Alkuperäinen dia: verkkotunnuksen liittäminen Odoo-instanssiin"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original slide: how to configure the Odoo install script with Nginx"
+msgstr "Alkuperäinen dia: Odoon asennusskriptin määrittäminen Nginxin kanssa"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original slides"
+msgstr "Alkuperäiset diat"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original title slide, 16 July 2021"
+msgstr "Alkuperäinen otsikkodia, 16.7.2021"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original title slide, 17 June 2022 (co-presenters' names blurred)"
+msgstr "Alkuperäinen otsikkodia, 17.6.2022 (muiden esittäjien nimet sumennettu)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Original title slide, 20 April 2022 (co-presenters' names blurred)"
+msgstr "Alkuperäinen otsikkodia, 20.4.2022 (muiden esittäjien nimet sumennettu)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "Pages"
+msgstr "Sivut"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Permission"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model:ir.module.module,summary:base.module_website_portfolio_yyml
+msgid "Personal portfolio website built on Odoo Website"
+msgstr "Henkilökohtainen portfoliosivusto Odoo Websitellä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Photoshop Basic Course"
+msgstr "Photoshopin peruskurssi"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Photoshop, Illustrator, video editing, social media management, "
+"infographics."
+msgstr "Photoshop, Illustrator, videoeditointi, sosiaalisen median hallinta, infografiikat."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Pioneer team member transcribing speech data for AI data collection, across "
+"four projects (largest team 11+ people)."
+msgstr "Pioneeritiimin jäsen: litteroin puhedataa tekoälyn datankeruuseen neljässä projektissa (suurin tiimi yli 11 henkeä)."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Portal"
+msgstr "Portaali"
+
+#. module: website_portfolio_yyml
+#: model:ir.module.module,shortdesc:base.module_website_portfolio_yyml
+msgid "Portfolio – Ye Yint Myint Lwin"
+msgstr "Portfolio – Ye Yint Myint Lwin"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Portrait"
+msgstr "Muotokuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Portrait: my reference photo next to an image generated from the prompt only"
+msgstr "Muotokuva: oma referenssikuvani ja pelkällä kehotteella luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Portrait: my reference photo next to an image generated with my LoRA"
+msgstr "Muotokuva: oma referenssikuvani ja LoRA-mallillani luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Prepared and delivered or co-presented 18 internal training sessions on "
+"Odoo, AWS, Photoshop, chatbots and AI tools."
+msgstr "Valmistelin ja pidin yksin tai yhdessä muiden kanssa 18 sisäistä koulutusta Odoosta, AWS:stä, Photoshopista, chatboteista ja tekoälytyökaluista."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Presenter"
+msgstr "Esittäjä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Projects"
+msgstr "Projektit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Promotion System"
+msgstr "Kanta-asiakasjärjestelmä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Prompt only: a generic face"
+msgstr "Pelkkä kehote: geneeriset kasvot"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Prompt: \"Asian man, professional studio portrait, smiling, 85mm lens, "
+"photorealistic, 8k details\""
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Prompt: \"Asian man, sitting in a cozy café, warm lighting, casual outfit, "
+"shallow depth of field, cinematic tone\""
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Prompt: \"asian man, watercolor art style, soft pastel background, gentle "
+"expression, artistic lighting\""
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Proposed loyalty points, membership levels, coupons, chatbot and CRM"
+msgstr "Ehdotin kanta-asiakaspisteitä, jäsentasoja, kuponkeja, chatbotia ja CRM:ää"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Purchase / User"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Purchase order"
+msgstr "Ostotilaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Purchasing asks vendors for prices. Each request is a draft order that can "
+"be sent by email and compared before anyone commits."
+msgstr "Ostaja pyytää toimittajilta hinnat. Jokainen pyyntö on luonnostilaus, jonka voi lähettää sähköpostilla ja jota voi vertailla ennen sitoutumista."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Quantum"
+msgstr "Kvanttifysiikka"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "RFQ to purchase order, receipts, backorders, supplier billing"
+msgstr "Tarjouspyynnöstä ostotilaukseen, vastaanotot, jälkitoimitukset, toimittajalaskutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Ran the company's social media pages: post campaigns and product "
+"infographics in Photoshop."
+msgstr "Ylläpidin yrityksen sosiaalisen median sivuja: julkaisukampanjat ja tuoteinfografiikat Photoshopilla."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "React · TypeScript · PHP · 2025"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Read"
+msgstr "Luku"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Read the thesis →"
+msgstr "Lue opinnäytetyö →"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Read, Update"
+msgstr "Luku, muokkaus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Receipt"
+msgstr "Vastaanotto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Recreated on Odoo 20"
+msgstr "Toteutettu uudelleen Odoo 20:llä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Request for quotation"
+msgstr "Tarjouspyyntö"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Requirement management system"
+msgstr "Vaatimustenhallintajärjestelmä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Researched Odoo purchase, inventory, payroll and access rights, and how far "
+"each fits with configuration instead of custom modules."
+msgstr "Selvitin Odoon osto-, varasto-, palkanlaskenta- ja käyttöoikeustoiminnot ja sen, kuinka pitkälle kukin onnistuu asetuksilla ilman omia moduuleja."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Restriction"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Reviewed and edited speech-recognition output against strict guidelines, "
+"tagging keywords and structured information."
+msgstr "Tarkastin ja korjasin puheentunnistuksen tuotosta tiukkojen ohjeiden mukaan ja merkitsin avainsanat ja rakenteiset tiedot."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Role"
+msgstr "Rooli"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Role per app"
+msgstr "Rooli sovelluksittain"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Routes and rules, multi-step receipts, pick-pack-ship, drop-shipping, "
+"reordering rules, Community versus Enterprise limits"
+msgstr "Reitit ja säännöt, monivaiheiset vastaanotot, keräily–pakkaus–lähetys, suoratoimitus, täydennyssäännöt, Communityn ja Enterprisen erot"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"SQL exploration of COVID-19 data, SQL cleaning of a Nashville housing\n"
+"                                        dataset, a Tableau dashboard, and pandas notebooks for scraping, API\n"
+"                                        extraction and correlation analysis."
+msgstr ""
+"COVID-19-datan tutkiminen SQL:llä, Nashvillen asuntoaineiston siivous SQL:llä,\n"
+"                                        Tableau-koontinäyttö sekä pandas-muistikirjat verkkosivujen haravointiin, API-\n"
+"                                        hakuihin ja korrelaatioanalyysiin."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "SQL · Tableau · Python · 2025"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"SQL, Tableau, Python (pandas, Jupyter), Excel, data validation, quality "
+"control, cost-benefit analysis."
+msgstr "SQL, Tableau, Python (pandas, Jupyter), Excel, datan validointi, laadunvalvonta, kustannus-hyötyanalyysi."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "See projects"
+msgstr "Katso projektit"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "See the results →"
+msgstr "Katso tulokset →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "See the training decks →"
+msgstr "Katso koulutusmateriaalit →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Selected for the development programme: product and market research with "
+"cost-benefit analysis; wrote four product training decks of 160–236 slides."
+msgstr "Valittu kehitysohjelmaan: tuote- ja markkinatutkimus kustannus-hyötyanalyyseineen; kirjoitin neljä 160–236 dian tuotekoulutusmateriaalia."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Selected presentations"
+msgstr "Valitut esitykset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Session"
+msgstr "Koulutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Shown first in the 2021 interface, then the same flow on Odoo 20."
+msgstr "Ensin vuoden 2021 käyttöliittymässä, sitten sama prosessi Odoo 20:ssä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Skills"
+msgstr "Osaaminen"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Slides"
+msgstr "Diat"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Slides with server details are left out. The diagram sums up the setup."
+msgstr "Palvelintietoja sisältävät diat on jätetty pois. Kaavio tiivistää ympäristön."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Source code on GitHub →"
+msgstr "Lähdekoodi GitHubissa →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Stable Diffusion / Flux fine-tuning (LoRA, Textual Inversion), AI training-"
+"data quality review, chatbot platforms (Expa.ai), generative AI tools."
+msgstr "Stable Diffusion- ja Flux-mallien hienosäätö (LoRA, Textual Inversion), tekoälyn opetusdatan laaduntarkastus, chatbot-alustat (Expa.ai), generatiivisen tekoälyn työkalut."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 1 of 4"
+msgstr "Vaihe 1/4"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 1 of 5"
+msgstr "Vaihe 1/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 2 of 4"
+msgstr "Vaihe 2/4"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 2 of 5"
+msgstr "Vaihe 2/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 3 of 4"
+msgstr "Vaihe 3/4"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 3 of 5"
+msgstr "Vaihe 3/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 4 of 4"
+msgstr "Vaihe 4/4"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 4 of 5"
+msgstr "Vaihe 4/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Step 5 of 5"
+msgstr "Vaihe 5/5"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Super 1 Daily product training"
+msgstr "Super 1 Daily -tuotekoulutus"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "TELUS Digital AI Data Solutions"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Tableau"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Tableau products, user levels and licence costs (USD 205 to 331 per month "
+"for a 10-user setup)"
+msgstr "Tableaun tuotteet, käyttäjätasot ja lisenssikulut (205–331 USD kuukaudessa 10 käyttäjälle)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Teaching an AI model my face"
+msgstr "Opetin tekoälymallille kasvoni"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Team course project. I built the image and video annotation editors (Konva\n"
+"                                        canvas, time-stamped video marks), the review replay views, and the PHP API\n"
+"                                        storing annotations in MySQL with prepared statements."
+msgstr ""
+"Tiimin kurssiprojekti. Toteutin kuvien ja videoiden annotointieditorit (Konva-\n"
+"                                        canvas, aikaleimatut videomerkinnät), tarkastuksen toistonäkymät sekä PHP-rajapinnan,\n"
+"                                        joka tallentaa annotaatiot MySQL:ään valmistelluilla kyselyillä."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"Test with a user who has only the groups you are checking, never with the "
+"administrator."
+msgstr "Testaa käyttäjällä, jolla on vain tarkistettavat ryhmät – älä koskaan ylläpitäjällä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Tested the company e-commerce web app and wrote a bug report on cart, "
+"address validation, order tracking and settings."
+msgstr "Testasin yrityksen verkkokauppasovellusta ja kirjoitin virheraportin ostoskorista, osoitteen tarkistuksesta, tilausseurannasta ja asetuksista."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The New button is already hidden. If Marc opens the product form directly, "
+"Odoo stops him and lists the groups that would allow it. The same lesson as "
+"my 2022 slide “User can’t create Product”."
+msgstr "New-painike on jo piilotettu. Jos Marc avaa tuotelomakkeen suoraan, Odoo pysäyttää hänet ja luettelee ryhmät, joilla toiminto sallittaisiin. Sama oppi kuin vuoden 2022 diassani ”User can’t create Product”."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The Purchase / User group carries the rights: for each model, whether "
+"members can create, read, update or delete. In Odoo 20 every line is marked "
+"as a Permission."
+msgstr "Purchase / User -ryhmä kantaa oikeudet: jokaiselle mallille määritetään, saavatko jäsenet luoda, lukea, muokata tai poistaa. Odoo 20:ssä jokainen rivi on merkitty tyypillä Permission."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "The Purchase app as Marc sees it: no Reporting or Configuration menus"
+msgstr "Osto-sovellus Marcin näkökulmasta: ei Reporting- eikä Configuration-valikkoa"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The Purchase app as the clerk sees it: no Reporting or Configuration menus"
+msgstr "Osto-sovellus ostajan näkökulmasta: ei Reporting- eikä Configuration-valikkoa"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The flow from my Odoo Purchase training, rebuilt on Odoo 20 with demo data. "
+"Click a step."
+msgstr "Odoo Purchase -koulutukseni prosessi rakennettuna uudelleen Odoo 20:llä esimerkkidatalla. Valitse vaihe."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The purchasing flow end to end: request for quotation, confirming the "
+"purchase order, receiving goods and backorders, and matching the vendor "
+"bill."
+msgstr "Ostoprosessi alusta loppuun: tarjouspyyntö, ostotilauksen vahvistus, tavaroiden vastaanotto ja jälkitoimitukset sekä ostolaskun täsmäytys."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "The screenshots in my"
+msgstr "Kuvakaappaukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The setup from my Access Rights training, rebuilt on Odoo 20 with demo data. Follow one purchase\n"
+"                            clerk, Marc, from his user settings to what Odoo lets him do. Click a step."
+msgstr ""
+"Access Rights -koulutukseni asetelma rakennettuna uudelleen Odoo 20:llä esimerkkidatalla. Seuraa yhtä ostajaa,\n"
+"                            Marcia, käyttäjäasetuksista siihen, mitä Odoo antaa hänen tehdä. Valitse vaihe."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"The warehouse checks what actually arrived. If only part of the order comes,"
+" Odoo creates a backorder for the rest, so nothing is forgotten."
+msgstr "Varasto tarkistaa, mitä oikeasti saapui. Jos tilauksesta tulee vain osa, Odoo luo lopuista jälkitoimituksen, joten mitään ei unohdu."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Thesis · 2025"
+msgstr "Opinnäytetyö · 2025"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "This website"
+msgstr "Tämä sivusto"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Three of the internal training sessions I gave on Odoo, shown with slides from the original decks\n"
+"                            and the same setups rebuilt on Odoo 20 with demo data."
+msgstr ""
+"Kolme Odoo-aiheista sisäistä koulutustani: diat alkuperäisistä esityksistä\n"
+"                            ja samat asetelmat rakennettuina uudelleen Odoo 20:llä esimerkkidatalla."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "Tips when you set up access"
+msgstr "Vinkkejä oikeuksien määrittämiseen"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"To understand what a group could really do, you had to read both tabs and remember how group\n"
+"            rules and global rules combine. That is where most of the questions in our session came from."
+msgstr ""
+"Ymmärtääksesi, mitä ryhmä todella sai tehdä, piti lukea molemmat välilehdet ja muistaa, miten ryhmäkohtaiset\n"
+"            ja yleiset säännöt yhdistyvät. Suurin osa koulutuksemme kysymyksistä tuli juuri tästä."
+
+#. module: website_portfolio_yyml
+#: model:website.page,name:website_portfolio_yyml.training_page
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Training sessions"
+msgstr "Koulutukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Transcriber / Data Quality Reviewer"
+msgstr "Litteroija / datan laaduntarkastaja"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Two Per Day product training (first version)"
+msgstr "Two Per Day -tuotekoulutus (ensimmäinen versio)"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"TypeScript and React (React-admin), PHP, C# (basic), MongoDB and MySQL, "
+"Docker, Azure administration, AWS Lightsail and EC2, Linux, Nginx, DNS and "
+"HTTPS, Git, WordPress."
+msgstr "TypeScript ja React (React-admin), PHP, C# (perusteet), MongoDB ja MySQL, Docker, Azuren ylläpito, AWS Lightsail ja EC2, Linux, Nginx, DNS ja HTTPS, Git, WordPress."
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"Use restrictions to separate data (per company, per salesperson), not to "
+"tidy up menus."
+msgstr "Käytä rajoituksia datan erotteluun (yrityksittäin, myyjittäin), älä valikkojen siistimiseen."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Vendor bill"
+msgstr "Ostolasku"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "View on GitHub →"
+msgstr "Katso GitHubissa →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Waaneiza Worldwide"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Waaneiza Worldwide Services"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Waaneiza Worldwide Trading"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Waaneiza Worldwide · 2020–2022"
+msgstr "Waaneiza Worldwide · 2020–2022"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Watercolour"
+msgstr "Vesiväri"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Watercolour: my reference photo next to an image generated from the prompt "
+"only"
+msgstr "Vesiväri: oma referenssikuvani ja pelkällä kehotteella luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Watercolour: my reference photo next to an image generated with my LoRA"
+msgstr "Vesiväri: oma referenssikuvani ja LoRA-mallillani luotu kuva"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "Wearable health technology and optical heart-rate (PPG) sensors"
+msgstr "Puettava terveysteknologia ja optiset sykeanturit (PPG)"
+
+#. module: website_portfolio_yyml
+#: model:ir.model,name:website_portfolio_yyml.model_website
+msgid "Website"
+msgstr "Verkkosivut"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid ""
+"Website builder, blogs, forums, eCommerce, live chat, e-learning, marketing "
+"apps"
+msgstr "Verkkosivueditori, blogit, foorumit, verkkokauppa, live-chat, verkko-oppiminen, markkinointisovellukset"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "West Yangon Technological University"
+msgstr "West Yangon Technological University"
+
+#. module: website_portfolio_yyml
+#: model:blog.post,subtitle:website_portfolio_yyml.post_odoo20_access
+msgid "What changed in how Odoo decides who can see and do what"
+msgstr "Mitä muuttui siinä, miten Odoo päättää, kuka voi nähdä ja tehdä mitä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "What changed since Odoo 15 →"
+msgstr "Mikä muuttui Odoo 15:n jälkeen →"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "What he sees"
+msgstr "Mitä hän näkee"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
+msgid "What it covered"
+msgstr "Sisältö"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "What stayed the same"
+msgstr "Mikä pysyi ennallaan"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"When something is missing for a user, check the Access list for the model "
+"first, then the view."
+msgstr "Kun käyttäjältä puuttuu jotain, tarkista ensin mallin Access-lista ja sitten näkymä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "With my LoRA: recognisably me"
+msgstr "LoRA-mallillani: tunnistettavasti minä"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Worked on replacing the legacy system with Odoo ERP Community, through "
+"research and prototype stage."
+msgstr "Osallistuin vanhan järjestelmän korvaamiseen Odoo ERP Communityllä selvitys- ja prototyyppivaiheessa."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Working skills"
+msgstr "Työelämätaidot"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid ""
+"Working with developers, training and presenting, documentation, process "
+"improvement, customer service, cross-cultural communication."
+msgstr "Yhteistyö kehittäjien kanssa, kouluttaminen ja esiintyminen, dokumentointi, prosessien kehittäminen, asiakaspalvelu, kulttuurienvälinen viestintä."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Ye Yint Myint Lwin"
+msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Ye Yint Myint Lwin in Taipei, with Taipei 101 in the background"
+msgstr "Ye Yint Myint Lwin Taipeissa, taustalla Taipei 101"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "all records"
+msgstr "kaikki tietueet"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "only companies the user is working in"
+msgstr "vain yritykset, joissa käyttäjä työskentelee"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid "only orders where their company is the vendor"
+msgstr "vain tilaukset, joissa hänen yrityksensä on toimittaja"
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+msgid "see the source code"
+msgstr "katso lähdekoodi"
+
+#. module: website_portfolio_yyml
+#: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
+msgid ""
+"show the same setup on\n"
+"            Odoo 20: a purchase clerk who can create orders but has no Reporting or Configuration menus."
+msgstr ""
+"näyttävät saman asetelman\n"
+"            Odoo 20:ssä: ostaja, joka voi luoda tilauksia mutta ei näe Reporting- tai Configuration-valikkoa."
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "yeyintmyintlwin@gmail.com"
+msgstr ""

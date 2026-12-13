@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Original slide decks (may contain employer material) – never commit
+/decks/

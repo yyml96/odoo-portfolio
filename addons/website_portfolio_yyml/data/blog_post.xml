@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- First post. noupdate: once installed, edit it in the website builder; upgrades leave it alone. -->
+    <record id="post_odoo20_access" model="blog.post">
+        <field name="blog_id" ref="website_blog.blog_blog_1"/>
+        <field name="name">Odoo access rights, then and now: from version 15 to 20</field>
+        <field name="subtitle">What changed in how Odoo decides who can see and do what</field>
+        <field name="author_id" ref="base.main_partner"/>
+        <field name="is_published" eval="True"/>
+        <field name="published_date" eval="'2026-12-13 09:00:00'"/>
+        <field name="website_meta_description">How Odoo 20 replaces separate access rights and record rules with one Access list of permissions and restrictions, compared with Odoo 15.</field>
+        <field name="content" type="html">
+<section class="s_text_block o_colored_level pt32 pb32" data-snippet="s_text_block" data-name="Text">
+    <div class="container s_allow_columns">
+        <p class="lead">
+            In April 2022 I co-presented an internal training session on Odoo access rights, using Odoo 15.
+            When I rebuilt the examples on Odoo 20 for this website, I found that the model underneath has
+            changed. Here is what is different, and what stayed the same.
+        </p>
+
+        <h2>How it worked in Odoo 15</h2>
+        <p>Every user group had two separate lists:</p>
+        <ul>
+            <li>
+                <strong>Access rights</strong>: one line per model, with four tick boxes for read, write,
+                create and delete. They only ever add rights.
+            </li>
+            <li>
+                <strong>Record rules</strong>: a domain that limits <em>which</em> records the group can touch,
+                for example "salespeople only see their own orders". A rule without a group applies to
+                everyone, which is how multi-company separation works.
+            </li>
+        </ul>
+        <p>
+            To understand what a group could really do, you had to read both tabs and remember how group
+            rules and global rules combine. That is where most of the questions in our session came from.
+        </p>
+
+        <h2>Odoo 20: one Access list</h2>
+        <p>
+            Both lists are now records of a single model, <code>ir.access</code>, shown in one Access list.
+            Each line has four parts:
+        </p>
+        <ul>
+            <li><strong>Kind</strong>: <em>Permission</em> adds access, <em>Restriction</em> limits it.</li>
+            <li>
+                <strong>Operation</strong>: one value such as "Create, Read, Update, Delete" or just "Read",
+                instead of four separate tick boxes.
+            </li>
+            <li>
+                <strong>Domain</strong> (optional): the operation is only allowed on records in this domain.
+                This is what record rules used to do.
+            </li>
+            <li><strong>Group</strong> (optional): who the line applies to. Left empty, it applies to everyone.</li>
+        </ul>
+
+        <h3>Example: purchase orders</h3>
+        <p>In a fresh Odoo 20 database with the Purchase, Inventory and Invoicing apps, purchase orders have these lines:</p>
+        <table class="table table-sm">
+            <thead>
+                <tr><th>Kind</th><th>Group</th><th>Operation</th><th>Domain</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Permission</td><td>Purchase / User</td><td>Create, Read, Update, Delete</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Accounting / Invoicing</td><td>Read, Update</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Inventory / User</td><td>Read</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Portal</td><td>Read</td><td>only orders where their company is the vendor</td></tr>
+                <tr><td>Restriction</td><td>(everyone)</td><td>Create, Read, Update, Delete</td><td>only companies the user is working in</td></tr>
+            </tbody>
+        </table>
+        <p>
+            One screen now answers "who can do what with purchase orders", including the portal and
+            multi-company lines that used to be hidden in record rules.
+        </p>
+
+        <h2>Groups are organised by app</h2>
+        <p>
+            On the user form, groups are grouped by app through <em>privileges</em>: for each app you pick a
+            level, such as User or Administrator. Behind the scenes the user's groups field is now
+            <code>group_ids</code> and each group points to its privilege. For developers this means older
+            code that writes <code>groups_id</code> on users needs updating.
+        </p>
+
+        <h2>What stayed the same</h2>
+        <ul>
+            <li>Groups still imply other groups, so an Administrator automatically has the User rights.</li>
+            <li>
+                Hiding a menu, button or field is still done in the views with <code>groups="..."</code>.
+                In our 2022 session we showed the company field on products to every user by changing
+                <code>groups="base.group_multi_company"</code> to <code>groups="base.group_user"</code>.
+                That is a view change, not an access change, and it works the same way today.
+            </li>
+        </ul>
+
+        <h2>Tips when you set up access</h2>
+        <ul>
+            <li>Test with a user who has only the groups you are checking, never with the administrator.</li>
+            <li>Use restrictions to separate data (per company, per salesperson), not to tidy up menus.</li>
+            <li>When something is missing for a user, check the Access list for the model first, then the view.</li>
+        </ul>
+        <p>
+            The screenshots in my <a href="/#presentations">Access Rights presentation</a> show the same setup on
+            Odoo 20: a purchase clerk who can create orders but has no Reporting or Configuration menus.
+        </p>
+    </div>
+</section>
+        </field>
+    </record>
+</odoo>

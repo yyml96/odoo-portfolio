@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Replaces the body of the stock homepage. Every section keeps Odoo's
+        snippet classes, so text and images stay editable in the website builder.
+    -->
+    <template id="portfolio_homepage" inherit_id="website.homepage" name="Portfolio Homepage">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="oe_structure o_portfolio">
+
+                <!-- Hero -->
+                <section class="s_portfolio_hero o_cc o_cc5 pt96 pb96" data-name="Hero">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-4 order-lg-2 mb-5 mb-lg-0 text-center text-lg-end">
+                                <!-- Profile photo: replace static/src/img/profile.jpg (4:5 portrait), or
+                                     double-click it in the website builder to upload another. -->
+                                <img src="/website_portfolio_yyml/static/src/img/profile.jpg"
+                                     class="img img-fluid o_portfolio_photo"
+                                     alt="Ye Yint Myint Lwin in Taipei, with Taipei 101 in the background" loading="eager"/>
+                            </div>
+                            <div class="col-lg-8 order-lg-1">
+                                <p class="o_portfolio_eyebrow">Lahti, Finland · Open to work</p>
+                                <h1 class="display-4 fw-bold mb-3">Ye Yint Myint Lwin</h1>
+                                <p class="lead mb-4">
+                                    Business IT graduate working where business processes meet systems:
+                                    Odoo ERP, data quality and AI.
+                                </p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <a href="#contact" class="btn btn-primary btn-lg">Get in touch</a>
+                                    <a href="#projects" class="btn btn-outline-light btn-lg">See projects</a>
+                                    <a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf"
+                                       class="btn btn-outline-light btn-lg" download="Ye_Yint_Myint_Lwin_CV.pdf">Download CV (PDF)</a>
+                                </div>
+                                <p class="o_portfolio_meta mt-4 mb-0">
+                                    Finnish work permit, unrestricted, valid until 03/2028 ·
+                                    English C1 · Burmese native · Finnish A1.2
+                                </p>
+                                <ul class="o_portfolio_stats list-unstyled d-flex flex-wrap gap-4 mt-5 mb-0">
+                                    <li><strong>2+ years</strong><span>AI data quality at TELUS Digital</span></li>
+                                    <li><strong>97–98%</strong><span>typical transcription accuracy (target 90%)</span></li>
+                                    <li><strong>18</strong><span>internal training sessions delivered</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- About -->
+                <section id="about" class="s_text_block o_cc o_cc1 pt80 pb48" data-name="About">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3"><h2 class="o_portfolio_h2">About</h2></div>
+                            <div class="col-lg-9">
+                                <p class="lead">
+                                    I hold a Bachelor of Business Administration in Business Information Technology
+                                    (LAB University of Applied Sciences, 2025) and a Bachelor of Engineering in
+                                    Electrical Power.
+                                </p>
+                                <p>
+                                    In Finland I spent over two years on AI training-data quality at TELUS Digital.
+                                    Before that, almost three years at Waaneiza Worldwide in Myanmar took me from
+                                    distribution to digital marketing to ICT, where I researched and prototyped an
+                                    Odoo ERP rollout, guided two junior developers on low-code customisation and
+                                    trained staff.
+                                </p>
+                                <p class="mb-0">
+                                    I work comfortably with SQL and structured data, and have built Python, React
+                                    and PHP projects at university.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience -->
+                <section id="experience" class="s_portfolio_experience o_cc o_cc1 pt48 pb80" data-name="Experience">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3"><h2 class="o_portfolio_h2">Experience</h2></div>
+                            <div class="col-lg-9">
+                                <ol class="o_portfolio_timeline list-unstyled mb-0">
+                                    <li>
+                                        <p class="o_portfolio_when">06/2023 – 11/2025 · Tampere, Finland</p>
+                                        <h3>Transcriber / Data Quality Reviewer</h3>
+                                        <p class="o_portfolio_org">TELUS Digital AI Data Solutions</p>
+                                        <ul>
+                                            <li>Pioneer team member transcribing speech data for AI data collection, across four projects (largest team 11+ people).</li>
+                                            <li>Reviewed and edited speech-recognition output against strict guidelines, tagging keywords and structured information.</li>
+                                            <li>Kept accuracy above the 90% target: usually 97–98%, lowest 93%.</li>
+                                            <li>From the second project, reviewed other transcribers' work and trained new team members.</li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <p class="o_portfolio_when">06/2021 – 11/2022 · Yangon, Myanmar</p>
+                                        <h3>Assistant Executive Officer, ICT</h3>
+                                        <p class="o_portfolio_org">Waaneiza Worldwide Services</p>
+                                        <ul>
+                                            <li>Worked on replacing the legacy system with Odoo ERP Community, through research and prototype stage.</li>
+                                            <li>Compared cloud and on-premise hosting; recommended AWS (Lightsail for development, EC2 for storage), costed at about USD 155–666 per month.</li>
+                                            <li>Researched Odoo purchase, inventory, payroll and access rights, and how far each fits with configuration instead of custom modules.</li>
+                                            <li>Configured user groups, access rights and record rules for the prototype.</li>
+                                            <li>Functional lead for two junior developers: explained how each process should work and joined them in the model and XML code when they were stuck.</li>
+                                            <li>Prepared and delivered or co-presented 18 internal training sessions on Odoo, AWS, Photoshop, chatbots and AI tools.</li>
+                                            <li>Tested the company e-commerce web app and wrote a bug report on cart, address validation, order tracking and settings.</li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <p class="o_portfolio_when">12/2020 – 06/2021 · Yangon, Myanmar</p>
+                                        <h3>Assistant Executive Officer, Digital Marketing and Admin</h3>
+                                        <p class="o_portfolio_org">Waaneiza Worldwide Trading</p>
+                                        <ul>
+                                            <li>Ran the company's social media pages: post campaigns and product infographics in Photoshop.</li>
+                                            <li>Handled payroll and routed social media orders to sales and distribution.</li>
+                                            <li>Moved to the IT department in recognition of adaptability and technical aptitude.</li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <p class="o_portfolio_when">01/2020 – 12/2020 · Yangon, Myanmar</p>
+                                        <h3>Junior Officer, Distribution</h3>
+                                        <p class="o_portfolio_org">Waaneiza Worldwide</p>
+                                        <ul>
+                                            <li>B2C and B2B sales, delivery and customer service as the range grew from about 100 to 400 products.</li>
+                                            <li>Selected for the development programme: product and market research with cost-benefit analysis; wrote four product training decks of 160–236 slides.</li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <p class="o_portfolio_when">2018 – 2024 · Finland and Myanmar</p>
+                                        <h3>Earlier and part-time roles</h3>
+                                        <p class="mb-0">
+                                            Grocery Associate at Wolt Market, Lahti (2023–2024) · Fundraiser at the
+                                            Finnish Red Cross, Lahti, exceeding donor targets throughout (2023) ·
+                                            Electrical Engineering Intern at Myanmar Port Authority (2019) ·
+                                            Kitchen staff, Yankin Heights Restaurant (2018–2019).
+                                        </p>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Projects -->
+                <section id="projects" class="s_portfolio_projects o_cc o_cc2 pt80 pb80" data-name="Projects">
+                    <div class="container">
+                        <h2 class="o_portfolio_h2 mb-4">Projects</h2>
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">Thesis · 2025</p>
+                                    <h3>Character consistency with Stable Diffusion / Flux</h3>
+                                    <p>
+                                        Co-written with Xin Zhang. Built an evaluation dataset and framework combining
+                                        DeepFace, CLIP and LPIPS, plus Textual Inversion and LoRA templates. LoRA clearly
+                                        improved identity preservation and held across seeds; results shipped in a Gradio tool.
+                                    </p>
+                                    <a href="#ai">See the results →</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">Odoo ERP · 2021–2022</p>
+                                    <h3>Odoo Community rollout research and prototype</h3>
+                                    <p>
+                                        Hosting comparison and costing on AWS, module fit analysis for purchase,
+                                        inventory and payroll, access rights and record rules, and functional
+                                        guidance for two junior developers.
+                                    </p>
+                                    <a href="#presentations">See the training decks →</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">React · TypeScript · PHP · 2025</p>
+                                    <h3>Annotation and content review system</h3>
+                                    <p>
+                                        Team course project. I built the image and video annotation editors (Konva
+                                        canvas, time-stamped video marks), the review replay views, and the PHP API
+                                        storing annotations in MySQL with prepared statements.
+                                    </p>
+                                    <a href="https://github.com/yyml96/annotation_system" target="_blank" rel="noopener">View on GitHub →</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">SQL · Tableau · Python · 2025</p>
+                                    <h3>Data analytics portfolio</h3>
+                                    <p>
+                                        SQL exploration of COVID-19 data, SQL cleaning of a Nashville housing
+                                        dataset, a Tableau dashboard, and pandas notebooks for scraping, API
+                                        extraction and correlation analysis.
+                                    </p>
+                                    <a href="https://github.com/yyml96/Data-Analyst-Projects" target="_blank" rel="noopener">View on GitHub →</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">C# · 2025</p>
+                                    <h3>Requirement management system</h3>
+                                    <p>
+                                        Desktop application for the Agile Application Development course, structured
+                                        with the Model-View-Presenter pattern.
+                                    </p>
+                                    <a href="https://github.com/yyml96/Requirement-Management-System" target="_blank" rel="noopener">View on GitHub →</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="o_portfolio_card h-100">
+                                    <p class="o_portfolio_tag">Odoo Website · 2026</p>
+                                    <h3>This website</h3>
+                                    <p>
+                                        A custom Odoo Website module: QWeb pages, SCSS and an install hook that
+                                        sets up the menus. The content stays editable in the website builder.
+                                    </p>
+                                    <a href="https://github.com/yyml96/odoo-portfolio" target="_blank" rel="noopener">Source code on GitHub →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- AI portraits from the thesis -->
+                <section id="ai" class="s_portfolio_ai o_cc o_cc1 pt80 pb80" data-name="AI portraits">
+                    <div class="container">
+                        <h2 class="o_portfolio_h2 mb-2">Teaching an AI model my face</h2>
+                        <p class="o_portfolio_intro mb-2">
+                            From my thesis with Xin Zhang: we fine-tuned Flux with a LoRA trained on our own photos and measured
+                            how well the generated person still looks like the real one. Each screen is from the evaluation tool
+                            we built: my reference photo on the left, the generated image on the right.
+                        </p>
+                        <p class="o_portfolio_note mb-5">
+                            Identity similarity is a DeepFace score from 0 to 1; higher means the face is recognised as the same person.
+                            <a href="https://urn.fi/URN:NBN:fi:amk-2025121938693" target="_blank" rel="noopener">Read the thesis →</a>
+                        </p>
+                        <div class="o_portfolio_ai_row mb-5">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                                <h3 class="mb-0">Portrait</h3>
+                                <p class="o_portfolio_ai_score mb-0">Identity similarity <span>0.411</span> → <strong>0.860</strong></p>
+                            </div>
+                            <p class="o_portfolio_when mb-3">Prompt: "Asian man, professional studio portrait, smiling, 85mm lens, photorealistic, 8k details"</p>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t1_prompt.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t1_prompt.jpg" class="img img-fluid o_portfolio_shot" alt="Portrait: my reference photo next to an image generated from the prompt only" loading="lazy"/></a>
+                                    <figcaption>Prompt only: a generic face</figcaption>
+                                </figure>
+                                </div>
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig is-lora mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t1_lora.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t1_lora.jpg" class="img img-fluid o_portfolio_shot" alt="Portrait: my reference photo next to an image generated with my LoRA" loading="lazy"/></a>
+                                    <figcaption>With my LoRA: recognisably me</figcaption>
+                                </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="o_portfolio_ai_row mb-5">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                                <h3 class="mb-0">Café scene</h3>
+                                <p class="o_portfolio_ai_score mb-0">Identity similarity <span>0.442</span> → <strong>0.745</strong></p>
+                            </div>
+                            <p class="o_portfolio_when mb-3">Prompt: "Asian man, sitting in a cozy café, warm lighting, casual outfit, shallow depth of field, cinematic tone"</p>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t2_prompt.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t2_prompt.jpg" class="img img-fluid o_portfolio_shot" alt="Café scene: my reference photo next to an image generated from the prompt only" loading="lazy"/></a>
+                                    <figcaption>Prompt only: a generic face</figcaption>
+                                </figure>
+                                </div>
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig is-lora mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t2_lora.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t2_lora.jpg" class="img img-fluid o_portfolio_shot" alt="Café scene: my reference photo next to an image generated with my LoRA" loading="lazy"/></a>
+                                    <figcaption>With my LoRA: recognisably me</figcaption>
+                                </figure>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="o_portfolio_ai_row">
+                            <div class="d-flex flex-wrap align-items-baseline justify-content-between gap-2 mb-3">
+                                <h3 class="mb-0">Watercolour</h3>
+                                <p class="o_portfolio_ai_score mb-0">Identity similarity <span>0.493</span> → <strong>0.866</strong></p>
+                            </div>
+                            <p class="o_portfolio_when mb-3">Prompt: "asian man, watercolor art style, soft pastel background, gentle expression, artistic lighting"</p>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t3_prompt.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t3_prompt.jpg" class="img img-fluid o_portfolio_shot" alt="Watercolour: my reference photo next to an image generated from the prompt only" loading="lazy"/></a>
+                                    <figcaption>Prompt only: a generic face</figcaption>
+                                </figure>
+                                </div>
+                                <div class="col-md-6">
+                                <figure class="o_portfolio_ai_fig is-lora mb-0">
+                                    <a href="/website_portfolio_yyml/static/src/img/thesis/t3_lora.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/thesis/t3_lora.jpg" class="img img-fluid o_portfolio_shot" alt="Watercolour: my reference photo next to an image generated with my LoRA" loading="lazy"/></a>
+                                    <figcaption>With my LoRA: recognisably me</figcaption>
+                                </figure>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Selected presentations -->
+                <section id="presentations" class="s_portfolio_decks o_cc o_cc1 pt80 pb80" data-name="Selected presentations">
+                    <div class="container">
+                        <h2 class="o_portfolio_h2 mb-2">Selected presentations</h2>
+                        <p class="o_portfolio_intro mb-5">
+                            Three of the internal training sessions I gave on Odoo, shown with slides from the original decks
+                            and the same setups rebuilt on Odoo 20 with demo data.
+                            <a href="/training">All 24 sessions →</a>
+                        </p>
+                        <div class="o_portfolio_deck row g-4 align-items-center mb-5">
+                            <div class="col-lg-7">
+                                <a href="/website_portfolio_yyml/static/src/img/decks/original/ar_code.jpg" target="_blank" rel="noopener">
+                                    <img src="/website_portfolio_yyml/static/src/img/decks/original/ar_code.jpg" class="img img-fluid o_portfolio_shot" alt="Original slide: Company Access Rights, changing the groups attribute on the company field in product_views.xml" loading="lazy"/>
+                                </a>
+                            </div>
+                            <div class="col-lg-5">
+                                <p class="o_portfolio_tag">Odoo security · 20/04/2022</p>
+                                <h3>Odoo Access Rights</h3>
+                                <p class="o_portfolio_when">53 slides · Co-presenter, with two colleagues</p>
+                                <p>How Odoo decides who sees what: user groups per app, create/read/update/delete rights per model, record rules for multi-company data, and when a menu, button or report needs a view change instead.</p>
+                                <p class="o_portfolio_note">Odoo 20 merges access rights and record rules into one Access list: &quot;Permission&quot; rows grant, &quot;Restriction&quot; rows limit.</p>
+                                <p class="o_portfolio_thumbs_label">Original slides</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/original/ar_title.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/original/ar_title.jpg" alt="Original title slide, 20 April 2022 (co-presenters' names blurred)" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/original/ar_user.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/original/ar_user.jpg" alt="Original slide: a user without product creation rights" loading="lazy"/></a>
+                                </div>
+                                <p class="o_portfolio_thumbs_label">Recreated on Odoo 20</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" alt="Odoo 20 Access list for purchase orders" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" alt="Odoo 20 user form with purchase rights" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/ar4_clerk.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar4_clerk.jpg" alt="The Purchase app as the clerk sees it: no Reporting or Configuration menus" loading="lazy"/></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="o_portfolio_deck row g-4 align-items-center mb-5">
+                            <div class="col-lg-7 order-lg-2">
+                                <a href="/website_portfolio_yyml/static/src/img/decks/original/aws_install.jpg" target="_blank" rel="noopener">
+                                    <img src="/website_portfolio_yyml/static/src/img/decks/original/aws_install.jpg" class="img img-fluid o_portfolio_shot" alt="Original slide: how to configure the Odoo install script with Nginx" loading="lazy"/>
+                                </a>
+                            </div>
+                            <div class="col-lg-5 order-lg-1">
+                                <p class="o_portfolio_tag">Hosting · 17/06/2022</p>
+                                <h3>Odoo Community on AWS</h3>
+                                <p class="o_portfolio_when">57 slides · Co-presenter</p>
+                                <p>A step-by-step deployment guide: a Lightsail instance with a static IP and firewall rules, the open-source install script with Nginx, a domain and HTTPS, a managed PostgreSQL database, and Cloud9 for editing custom modules.</p>
+                                <p class="o_portfolio_note">Slides with server details are left out. The diagram sums up the setup.</p>
+                                <p class="o_portfolio_thumbs_label">Original slides</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/original/aws_title.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/original/aws_title.jpg" alt="Original title slide, 17 June 2022 (co-presenters' names blurred)" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/original/aws_domain.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/original/aws_domain.jpg" alt="Original slide: attaching a domain name to the Odoo instance" loading="lazy"/></a>
+                                </div>
+                                <p class="o_portfolio_thumbs_label">Recreated on Odoo 20</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/aws_architecture.svg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/aws_architecture.svg" alt="Diagram of the AWS Lightsail setup" loading="lazy"/></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="o_portfolio_deck row g-4 align-items-center">
+                            <div class="col-lg-7">
+                                <a href="/website_portfolio_yyml/static/src/img/decks/original/pu_po.jpg" target="_blank" rel="noopener">
+                                    <img src="/website_portfolio_yyml/static/src/img/decks/original/pu_po.jpg" class="img img-fluid o_portfolio_shot" alt="Original slide: a confirmed purchase order on a trial Odoo instance, July 2021" loading="lazy"/>
+                                </a>
+                            </div>
+                            <div class="col-lg-5">
+                                <p class="o_portfolio_tag">Odoo Purchase · 16/07/2021</p>
+                                <h3>Odoo Purchase</h3>
+                                <p class="o_portfolio_when">48 slides · Presenter</p>
+                                <p>The purchasing flow end to end: request for quotation, confirming the purchase order, receiving goods and backorders, and matching the vendor bill.</p>
+                                <p class="o_portfolio_note">Shown first in the 2021 interface, then the same flow on Odoo 20.</p>
+                                <p class="o_portfolio_thumbs_label">Original slides</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/original/pu_title.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/original/pu_title.jpg" alt="Original title slide, 16 July 2021" loading="lazy"/></a>
+                                </div>
+                                <p class="o_portfolio_thumbs_label">Recreated on Odoo 20</p>
+                                <div class="o_portfolio_thumbs d-flex flex-wrap gap-2 mb-3">
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/pu2_po.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu2_po.jpg" alt="Odoo 20 purchase order" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/pu1_rfq.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu1_rfq.jpg" alt="Odoo 20 requests for quotation" loading="lazy"/></a>
+                                    <a href="/website_portfolio_yyml/static/src/img/decks/pu3_receipt.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu3_receipt.jpg" alt="Odoo 20 receipt created from the purchase order" loading="lazy"/></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Purchase flow -->
+                <section id="purchase-flow" class="s_portfolio_flow o_cc o_cc2 pt80 pb80" data-name="Purchase flow">
+                    <div class="container">
+                        <h2 class="o_portfolio_h2 mb-2">How a purchase moves through Odoo</h2>
+                        <p class="o_portfolio_intro mb-4">The flow from my Odoo Purchase training, rebuilt on Odoo 20 with demo data. Click a step.</p>
+                        <ul class="nav nav-pills o_portfolio_flow_nav mb-4" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="pf-tab-rfq" data-bs-toggle="pill" data-bs-target="#pf-step-rfq" type="button" role="tab" aria-controls="pf-step-rfq" aria-selected="true">
+                                    <span class="o_portfolio_step_no">1</span>Request for quotation
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pf-tab-po" data-bs-toggle="pill" data-bs-target="#pf-step-po" type="button" role="tab" aria-controls="pf-step-po" aria-selected="false">
+                                    <span class="o_portfolio_step_no">2</span>Purchase order
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pf-tab-receipt" data-bs-toggle="pill" data-bs-target="#pf-step-receipt" type="button" role="tab" aria-controls="pf-step-receipt" aria-selected="false">
+                                    <span class="o_portfolio_step_no">3</span>Receipt
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pf-tab-bill" data-bs-toggle="pill" data-bs-target="#pf-step-bill" type="button" role="tab" aria-controls="pf-step-bill" aria-selected="false">
+                                    <span class="o_portfolio_step_no">4</span>Vendor bill
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="pf-step-rfq" role="tabpanel" aria-labelledby="pf-tab-rfq">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/pu1_rfq.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu1_rfq.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 list of requests for quotation" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 1 of 4</p>
+                                        <h3>Request for quotation</h3>
+                                        <p class="mb-0">Purchasing asks vendors for prices. Each request is a draft order that can be sent by email and compared before anyone commits.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pf-step-po" role="tabpanel" aria-labelledby="pf-tab-po">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/pu2_po.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu2_po.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 confirmed purchase order" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 2 of 4</p>
+                                        <h3>Purchase order</h3>
+                                        <p class="mb-0">Confirming the best quotation turns it into a purchase order. Odoo sets the expected arrival date and creates the receipt for the warehouse automatically.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pf-step-receipt" role="tabpanel" aria-labelledby="pf-tab-receipt">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/pu3_receipt.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu3_receipt.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 warehouse receipt created from the purchase order" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 3 of 4</p>
+                                        <h3>Receipt</h3>
+                                        <p class="mb-0">The warehouse checks what actually arrived. If only part of the order comes, Odoo creates a backorder for the rest, so nothing is forgotten.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pf-step-bill" role="tabpanel" aria-labelledby="pf-tab-bill">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/pu4_bill.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/pu4_bill.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 vendor bill matched 100% to its purchase order" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 4 of 4</p>
+                                        <h3>Vendor bill</h3>
+                                        <p class="mb-0">Accounting creates the bill from the order. Odoo matches it against what was ordered and received, so you only pay for goods that arrived.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Access rights demo -->
+                <section id="access-demo" class="s_portfolio_flow o_cc o_cc1 pt80 pb80" data-name="Access rights demo">
+                    <div class="container">
+                        <h2 class="o_portfolio_h2 mb-2">How Odoo decides who can do what</h2>
+                        <p class="o_portfolio_intro mb-4">
+                            The setup from my Access Rights training, rebuilt on Odoo 20 with demo data. Follow one purchase
+                            clerk, Marc, from his user settings to what Odoo lets him do. Click a step.
+                            <a href="/blog">What changed since Odoo 15 →</a>
+                        </p>
+                        <ul class="nav nav-pills o_portfolio_flow_nav mb-4" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="ar-tab-role" data-bs-toggle="pill" data-bs-target="#ar-step-role" type="button" role="tab" aria-controls="ar-step-role" aria-selected="true">
+                                    <span class="o_portfolio_step_no">1</span>Role per app
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="ar-tab-group" data-bs-toggle="pill" data-bs-target="#ar-step-group" type="button" role="tab" aria-controls="ar-step-group" aria-selected="false">
+                                    <span class="o_portfolio_step_no">2</span>Group permissions
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="ar-tab-access" data-bs-toggle="pill" data-bs-target="#ar-step-access" type="button" role="tab" aria-controls="ar-step-access" aria-selected="false">
+                                    <span class="o_portfolio_step_no">3</span>Access list
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="ar-tab-menus" data-bs-toggle="pill" data-bs-target="#ar-step-menus" type="button" role="tab" aria-controls="ar-step-menus" aria-selected="false">
+                                    <span class="o_portfolio_step_no">4</span>What he sees
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="ar-tab-denied" data-bs-toggle="pill" data-bs-target="#ar-step-denied" type="button" role="tab" aria-controls="ar-step-denied" aria-selected="false">
+                                    <span class="o_portfolio_step_no">5</span>Odoo says no
+                                </button>
+                            </li>
+                        </ul>
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="ar-step-role" role="tabpanel" aria-labelledby="ar-tab-role">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 user form for Marc Demo: User in Purchase and Inventory, own sales documents only, no Accounting, products view only" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 1 of 5</p>
+                                        <h3>Role per app</h3>
+                                        <p class="mb-0">Each user gets a level per app. Marc is a User in Purchase and Inventory, sees only his own sales documents and has no Accounting access. Products are set to View: he can see them, not create them.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="ar-step-group" role="tabpanel" aria-labelledby="ar-tab-group">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/ar2_group.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar2_group.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 Purchase / User group with its access lines" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 2 of 5</p>
+                                        <h3>Group permissions</h3>
+                                        <p class="mb-0">The Purchase / User group carries the rights: for each model, whether members can create, read, update or delete. In Odoo 20 every line is marked as a Permission.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="ar-step-access" role="tabpanel" aria-labelledby="ar-tab-access">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 Access list for purchase orders with Permission and Restriction lines" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 3 of 5</p>
+                                        <h3>Access list</h3>
+                                        <p class="mb-0">For one model, the Access list shows every rule together. Green Permission lines grant access; red Restriction lines keep everyone inside the companies they work in.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="ar-step-menus" role="tabpanel" aria-labelledby="ar-tab-menus">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/ar4_clerk.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar4_clerk.jpg" class="img img-fluid o_portfolio_shot" alt="The Purchase app as Marc sees it: no Reporting or Configuration menus" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 4 of 5</p>
+                                        <h3>What he sees</h3>
+                                        <p class="mb-0">Marc's Purchase app has Orders and Products, but no Reporting or Configuration menus. Those belong to Purchase administrators, so Odoo hides them.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="ar-step-denied" role="tabpanel" aria-labelledby="ar-tab-denied">
+                                <div class="row g-4 align-items-center">
+                                    <div class="col-lg-8">
+                                        <a href="/website_portfolio_yyml/static/src/img/decks/ar5_denied.jpg" target="_blank" rel="noopener"><img src="/website_portfolio_yyml/static/src/img/decks/ar5_denied.jpg" class="img img-fluid o_portfolio_shot" alt="Odoo 20 access error: Marc is not allowed to create products" loading="lazy"/></a>
+                                    </div>
+                                    <div class="col-lg-4">
+                                        <p class="o_portfolio_tag">Step 5 of 5</p>
+                                        <h3>Odoo says no</h3>
+                                        <p class="mb-0">The New button is already hidden. If Marc opens the product form directly, Odoo stops him and lists the groups that would allow it. The same lesson as my 2022 slide “User can’t create Product”.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Skills -->
+                <section id="skills" class="s_portfolio_skills o_cc o_cc1 pt80 pb48" data-name="Skills">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3"><h2 class="o_portfolio_h2">Skills</h2></div>
+                            <div class="col-lg-9">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Business systems</h3>
+                                        <p>Odoo ERP 15 (purchase, inventory and routes, payroll, access rights and record rules, sales, e-commerce, website and marketing), low-code customisation, functional consulting, requirements gathering, testing and bug reporting, user training.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Data and reporting</h3>
+                                        <p>SQL, Tableau, Python (pandas, Jupyter), Excel, data validation, quality control, cost-benefit analysis.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Cloud and development</h3>
+                                        <p>TypeScript and React (React-admin), PHP, C# (basic), MongoDB and MySQL, Docker, Azure administration, AWS Lightsail and EC2, Linux, Nginx, DNS and HTTPS, Git, WordPress.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">AI</h3>
+                                        <p>Stable Diffusion / Flux fine-tuning (LoRA, Textual Inversion), AI training-data quality review, chatbot platforms (Expa.ai), generative AI tools.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Design and marketing</h3>
+                                        <p>Photoshop, Illustrator, video editing, social media management, infographics.</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3 class="h5">Working skills</h3>
+                                        <p>Working with developers, training and presenting, documentation, process improvement, customer service, cross-cultural communication.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Education and certifications -->
+                <section id="education" class="s_portfolio_education o_cc o_cc1 pt48 pb80" data-name="Education">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3"><h2 class="o_portfolio_h2">Education</h2></div>
+                            <div class="col-lg-9">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <p class="o_portfolio_when">01/2023 – 12/2025 · Grade average 4.1/5</p>
+                                        <h3 class="h5">BBA, Business Information Technology</h3>
+                                        <p class="o_portfolio_org">LAB University of Applied Sciences, Lahti</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p class="o_portfolio_when">12/2013 – 02/2020 · Final grade 4.68/5</p>
+                                        <h3 class="h5">BEng, Electrical Power Engineering</h3>
+                                        <p class="o_portfolio_org">West Yangon Technological University</p>
+                                    </div>
+                                    <div class="col-12">
+                                        <h3 class="h5">Certifications</h3>
+                                        <ul class="mb-0">
+                                            <li>Microsoft Certified: Azure Administrator (Kajaani University of Applied Sciences, 11/2025)</li>
+                                            <li>Google Data Analytics</li>
+                                            <li>Hygieniapassi, Finnish Food Authority (05/2023) · Driving licence B</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Contact -->
+                <section id="contact" class="s_portfolio_contact o_cc o_cc5 pt80 pb80" data-name="Contact">
+                    <div class="container text-center">
+                        <h2 class="display-6 fw-bold mb-3">Let's talk</h2>
+                        <p class="lead mb-4">Open to roles in ERP, business systems, data and AI in Finland.</p>
+                        <ul class="o_portfolio_contact list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-0">
+                            <li><a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a></li>
+                            <li><a href="https://www.linkedin.com/in/yyml2051" target="_blank" rel="noopener">LinkedIn</a></li>
+                            <li><a href="https://github.com/yyml96" target="_blank" rel="noopener">GitHub</a></li>
+                            <li><a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf" download="Ye_Yint_Myint_Lwin_CV.pdf">CV (PDF)</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+        </xpath>
+    </template>
+</odoo>

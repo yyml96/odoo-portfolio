@@ -1,0 +1,53 @@
+from odoo import api, models
+
+MENU_ORDER = {"/": 5, "/blog": 55}
+
+# Finnish names for the top menu, keyed by URL
+MENU_FI = {
+    "/": "Etusivu",
+    "/#about": "Tietoa",
+    "/#experience": "Kokemus",
+    "/#projects": "Projektit",
+    "/#skills": "Osaaminen",
+    "/training": "Koulutukset",
+    "/blog": "Blogi",
+    "/#contact": "Yhteys",
+}
+
+
+class Website(models.Model):
+    _inherit = "website"
+
+    @api.model
+    def _portfolio_setup(self):
+        """Runs on every install and upgrade of the module (see data/setup.xml).
+
+        Adds Finnish next to English on every website, loads the standard
+        Finnish translations, and keeps the Home and Blog menus in place.
+        """
+        Lang = self.env["res.lang"].with_context(active_test=False)
+        english = self.env.ref("base.lang_en")
+        finnish = Lang.search([("code", "=", "fi_FI")], limit=1)
+        if not finnish.active:
+            finnish.active = True
+            self.env["ir.module.module"]._load_module_terms(
+                ["base", "web", "website", "portal", "website_blog"], ["fi_FI"])
+
+        for website in self.search([]):
+            website.language_ids = [(4, english.id), (4, finnish.id)]
+            if not website.default_lang_id:
+                website.default_lang_id = english
+            for menu in website.menu_id.child_id:
+                if menu.url in MENU_ORDER:
+                    menu.sequence = MENU_ORDER[menu.url]
+                if menu.url in MENU_FI:
+                    menu.update_field_translations("name", {"fi_FI": MENU_FI[menu.url]})
+
+        blog = self.env.ref("website_blog.blog_blog_1", raise_if_not_found=False)
+        if blog and blog.name in ("Our blog", "Notes"):
+            blog.write({
+                "name": "Notes",
+                "subtitle": "Short write-ups on Odoo, data and AI.",
+            })
+            blog.update_field_translations("name", {"fi_FI": "Muistiinpanot"})
+            blog.update_field_translations("subtitle", {"fi_FI": "Lyhyitä kirjoituksia Odoosta, datasta ja tekoälystä."})
