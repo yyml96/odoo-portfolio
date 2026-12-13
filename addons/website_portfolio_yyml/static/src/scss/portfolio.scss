@@ -2,8 +2,11 @@
 
 $pf-ink: #14213d;
 $pf-ink-soft: #4a5568;
-$pf-accent: #0f8b7d;
-$pf-accent-soft: #e6f4f2;
+// Accent palette (emerald). Coral: #e8643c / #ff9b7a / #fdece6. Plum: #875a7b / #c79bbd / #f3eaf0. Gold: #d99a1e / #f2b84b / #faf0dc.
+$pf-accent: #1f8a5b;
+$pf-accent-soft: #e3f4ec;
+$pf-accent-light: #4cc38a;   // accent on dark backgrounds
+$pf-on-accent: #fff;         // text on accent buttons (#1a1204 for gold)
 $pf-line: #e2e8f0;
 $pf-dark: #0f1a30;
 
@@ -27,7 +30,7 @@ $pf-dark: #0f1a30;
     .o_cc5 {
         background-color: $pf-dark;
         color: #f8fafc;
-        a:not(.btn) { color: #7fe0d3; }
+        a:not(.btn) { color: $pf-accent-light; }
         .lead { color: #cbd5e1; }
     }
 
@@ -36,7 +39,7 @@ $pf-dark: #0f1a30;
         letter-spacing: 0.12em;
         font-size: 0.8rem;
         font-weight: 700;
-        color: #7fe0d3;
+        color: $pf-accent-light;
         margin-bottom: 1rem;
     }
 
@@ -283,7 +286,7 @@ $pd-line: #24324d;      // borders
 $pd-text: #dbe3ef;      // body text
 $pd-soft: #9fb0c7;      // secondary text
 $pd-head: #f8fafc;      // headings
-$pd-link: #5eead4;      // links on dark
+$pd-link: $pf-accent-light;     // links on dark
 
 body, #wrapwrap, #wrapwrap > main {
     background-color: $pd-bg !important;
@@ -300,8 +303,12 @@ body, #wrapwrap, #wrapwrap > main {
         color: $pd-text;
     }
     header { border-bottom: 1px solid $pd-line; }
-    header .nav-link, header .dropdown-toggle, .offcanvas .nav-link { color: $pd-text !important; }
-    header .nav-link:hover, header .nav-link.active { color: $pd-link !important; }
+    header .nav-link, .offcanvas .nav-link { color: $pd-link !important; }
+    header .dropdown-toggle { color: $pd-text !important; }
+    header .dropdown-menu { background-color: $pd-card !important; border-color: $pd-line !important; }
+    header .dropdown-menu .dropdown-item { color: $pd-link !important; background-color: transparent !important; }
+    header .dropdown-menu .dropdown-item:hover, header .dropdown-menu .dropdown-item.active { color: $pd-head !important; background-color: $pd-bg-alt !important; }
+    header .nav-link:hover, .offcanvas .nav-link:hover { color: $pd-head !important; }
     header .o_portfolio_brand { color: $pd-head !important; }
     header .navbar-toggler { filter: invert(1); }
     .dropdown-menu { background-color: $pd-card; border-color: $pd-line; }
@@ -372,3 +379,6 @@ body, #wrapwrap, #wrapwrap > main {
     .o_portfolio_ai_score strong, .o_portfolio_ai_fig.is-lora figcaption { color: $pd-link; }
     .btn-outline-primary { color: $pd-link; border-color: $pd-link; }
 }
+
+// Text on accent-coloured buttons and the active demo step
+.o_portfolio .btn-primary, header .btn_cta, .o_portfolio .o_portfolio_flow_nav .nav-link.active { color: $pf-on-accent !important; }
