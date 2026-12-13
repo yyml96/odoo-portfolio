@@ -8,6 +8,7 @@
         <field name="author_id" ref="base.main_partner"/>
         <field name="is_published" eval="True"/>
         <field name="published_date" eval="'2026-12-13 09:00:00'"/>
+        <field name="cover_properties">{"background-image": "url('/website_portfolio_yyml/static/src/img/blog/access_cover.jpg')", "background_color_class": "o_cc3 o_cc", "opacity": "0", "resize_class": "o_half_screen_height o_record_has_cover"}</field>
         <field name="website_meta_description">How Odoo 20 replaces separate access rights and record rules with one Access list of permissions and restrictions, compared with Odoo 15.</field>
         <field name="content" type="html">
 <section class="s_text_block o_colored_level pt32 pb32" data-snippet="s_text_block" data-name="Text">
