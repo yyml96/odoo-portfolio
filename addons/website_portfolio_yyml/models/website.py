@@ -1,3 +1,5 @@
+import json
+
 from odoo import api, models
 
 MENU_ORDER = {"/": 5, "/blog": 55}
@@ -43,6 +45,18 @@ class Website(models.Model):
                 if menu.url in MENU_FI:
                     menu.update_field_translations("name", {"fi_FI": MENU_FI[menu.url]})
 
+        # Cover image for the first post, unless one was already chosen in the builder.
+        post = self.env.ref("website_portfolio_yyml.post_odoo20_access", raise_if_not_found=False)
+        if post:
+            cover = json.loads(post.cover_properties or "{}")
+            if cover.get("background-image", "none") in ("none", "url('/website_portfolio_yyml/static/src/img/blog/access_cover.jpg')"):
+                cover.update({
+                    "background-image": "url('/website_portfolio_yyml/static/src/img/blog/access_cover.jpg')",
+                    "background_color_class": "o_cc3 o_cc",
+                    "opacity": "0",
+                    "resize_class": "o_half_screen_height o_record_has_cover",
+                })
+                post.cover_properties = json.dumps(cover)
         blog = self.env.ref("website_blog.blog_blog_1", raise_if_not_found=False)
         if blog and blog.name in ("Our blog", "Notes"):
             blog.write({
