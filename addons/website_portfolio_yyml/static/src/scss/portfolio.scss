@@ -310,6 +310,8 @@ body, #wrapwrap, #wrapwrap > main {
     header .dropdown-menu .dropdown-item:hover, header .dropdown-menu .dropdown-item.active { color: $pd-head !important; background-color: $pd-bg-alt !important; }
     header .nav-link:hover, .offcanvas .nav-link:hover { color: $pd-head !important; }
     header .o_portfolio_brand { color: $pd-head !important; }
+    header .o_portfolio_logo { flex: none; transition: color .2s; }
+    header .o_portfolio_brand:hover .o_portfolio_logo { color: $pf-accent-light; }
     header .navbar-toggler { filter: invert(1); }
     .dropdown-menu { background-color: $pd-card; border-color: $pd-line; }
     .dropdown-menu .dropdown-item { color: $pd-text; }

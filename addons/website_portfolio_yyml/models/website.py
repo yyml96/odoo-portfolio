@@ -1,6 +1,8 @@
+import base64
 import json
 
 from odoo import api, models
+from odoo.tools import file_open
 
 MENU_ORDER = {"/": 5, "/blog": 55}
 
@@ -35,7 +37,11 @@ class Website(models.Model):
             self.env["ir.module.module"]._load_module_terms(
                 ["base", "web", "website", "portal", "website_blog"], ["fi_FI"])
 
+        with file_open("website_portfolio_yyml/static/src/img/logo/favicon.png", "rb") as f:
+            favicon = base64.b64encode(f.read()).decode()
+
         for website in self.search([]):
+            website.favicon = favicon
             website.language_ids = [(4, english.id), (4, finnish.id)]
             if not website.default_lang_id:
                 website.default_lang_id = english
