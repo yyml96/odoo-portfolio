@@ -9,7 +9,10 @@
     </record>
     <template id="header_brand_name" inherit_id="website.placeholder_header_brand" name="Portfolio Brand Name">
         <xpath expr="//*[@id='o_fake_navbar_brand']" position="replace">
-            <a href="/" t-attf-class="navbar-brand o_portfolio_brand #{_link_class}" t-out="website.name"/>
+            <a href="/" t-attf-class="navbar-brand o_portfolio_brand d-inline-flex align-items-center gap-2 #{_link_class}">
+                <svg class="o_portfolio_logo" width="34" height="34" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="6.89" stroke-linecap="square" stroke-linejoin="miter" d="M37.02 9.45 L60 37.02 L82.98 9.45 M60 37.02 V82.98 H87.57 A27.57 27.57 0 1 0 75.82 105.57"/></svg>
+                <span t-out="website.name"/>
+            </a>
         </xpath>
     </template>
 
