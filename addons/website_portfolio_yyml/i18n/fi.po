@@ -140,8 +140,8 @@ msgstr "<span class=\"o_portfolio_step_no\">5</span>Odoo estää"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid "<strong>18</strong><span>internal training sessions delivered</span>"
-msgstr "<strong>18</strong><span>pidettyä sisäistä koulutusta</span>"
+msgid "<strong>24</strong><span>internal training sessions delivered</span>"
+msgstr "<strong>24</strong><span>pidettyä sisäistä koulutusta</span>"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
@@ -1281,9 +1281,9 @@ msgstr "Muotokuva: oma referenssikuvani ja LoRA-mallillani luotu kuva"
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
 msgid ""
-"Prepared and delivered or co-presented 18 internal training sessions on "
+"Prepared and delivered or co-presented 24 internal training sessions on "
 "Odoo, AWS, Photoshop, chatbots and AI tools."
-msgstr "Valmistelin ja pidin yksin tai yhdessä muiden kanssa 18 sisäistä koulutusta Odoosta, AWS:stä, Photoshopista, chatboteista ja tekoälytyökaluista."
+msgstr "Valmistelin ja pidin yksin tai yhdessä muiden kanssa 24 sisäistä koulutusta Odoosta, AWS:stä, Photoshopista, chatboteista ja tekoälytyökaluista."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.training
