@@ -61,7 +61,7 @@ I work comfortably with SQL and structured data, and have built Python, React an
 - Researched Odoo purchase, inventory, payroll and access rights, and how far each fits with configuration instead of custom modules.
 - Configured user groups, access rights and record rules for the prototype.
 - Functional lead for two junior developers: explained how each process should work and joined them in the model and XML code when they were stuck.
-- Prepared and delivered or co-presented 18 internal training sessions on Odoo, AWS, Photoshop, chatbots and AI tools.
+- Prepared and delivered or co-presented 24 internal training sessions on Odoo, AWS, Photoshop, chatbots and AI tools.
 - Tested the company e-commerce web app and wrote a bug report on cart, address validation, order tracking and settings.
 
 **Assistant Executive Officer, Digital Marketing and Admin** — Waaneiza Worldwide Trading · 12/2020 – 06/2021
