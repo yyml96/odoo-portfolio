@@ -145,15 +145,13 @@ msgstr "<strong>24</strong><span>pidettyä sisäistä koulutusta</span>"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid "<strong>2+ years</strong><span>AI data quality at TELUS Digital</span>"
-msgstr "<strong>2+ vuotta</strong><span>tekoälydatan laatua, TELUS Digital</span>"
+msgid "<strong>2+ years</strong><span>data quality at TELUS Digital</span>"
+msgstr "<strong>2+ vuotta</strong><span>datan laatua, TELUS Digital</span>"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"<strong>97–98%</strong><span>typical transcription accuracy (target "
-"90%)</span>"
-msgstr "<strong>97–98 %</strong><span>tyypillinen litterointitarkkuus (tavoite 90 %)</span>"
+msgid "<strong>3</strong><span>Odoo trainings rebuilt on Odoo 20</span>"
+msgstr "<strong>3</strong><span>Odoo-koulutusta toteutettu uudelleen Odoo 20:llä</span>"
 
 #. module: website_portfolio_yyml
 #: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
@@ -334,12 +332,8 @@ msgstr "Tehty Odoo 20:llä omana moduulina ·"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Business IT graduate working where business processes meet systems:\n"
-"                                    Odoo ERP, data quality and AI."
-msgstr ""
-"Tietojenkäsittelyn tradenomi, joka työskentelee liiketoimintaprosessien ja järjestelmien rajapinnassa:\n"
-"                                    Odoo ERP, datan laatu ja tekoäly."
+msgid "Business IT graduate aiming at junior Odoo and ERP roles: I map business processes to Odoo, configure them, and train the people who use them."
+msgstr "Tietojenkäsittelyn tradenomi, joka hakee junior-tason Odoo- ja ERP-tehtäviä: mallinnan liiketoimintaprosessit Odooseen, konfiguroin ne ja koulutan käyttäjät."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
@@ -421,10 +415,8 @@ msgstr ""
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Compared cloud and on-premise hosting; recommended AWS (Lightsail for "
-"development, EC2 for storage), costed at about USD 155–666 per month."
-msgstr "Vertailin pilvi- ja konesalivaihtoehtoja; suosittelin AWS:ää (Lightsail kehitykseen, EC2 tallennukseen), kustannusarvio noin 155–666 USD kuukaudessa."
+msgid "Compared cloud and on-premise hosting; recommended AWS (Lightsail for development, EC2 for storage), with monthly cost estimates for each option."
+msgstr "Vertailin pilvi- ja konesalivaihtoehtoja; suosittelin AWS:ää (Lightsail kehitykseen, EC2 tallennukseen) ja laadin kuukausikustannusarviot kullekin vaihtoehdolle."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
@@ -552,10 +544,10 @@ msgstr "Työkokemus"
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
 msgid ""
 "Finnish work permit, unrestricted, valid until 03/2028 ·\n"
-"                                    English C1 · Burmese native · Finnish A1.2"
+"                                    English C1 · Burmese native · Finnish A1.2 (self-studying)"
 msgstr ""
 "Suomen työlupa, rajoittamaton, voimassa 03/2028 asti ·\n"
-"                                    englanti C1 · burma äidinkieli · suomi A1.2"
+"                                    englanti C1 · burma äidinkieli · suomi A1.2 (opiskelen itsenäisesti)"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
@@ -628,13 +620,11 @@ msgstr ""
 msgid ""
 "Grocery Associate at Wolt Market, Lahti (2023–2024) · Fundraiser at the\n"
 "                                            Finnish Red Cross, Lahti, exceeding donor targets throughout (2023) ·\n"
-"                                            Electrical Engineering Intern at Myanmar Port Authority (2019) ·\n"
-"                                            Kitchen staff, Yankin Heights Restaurant (2018–2019)."
+"                                            Electrical Engineering Intern at Myanmar Port Authority (2019)."
 msgstr ""
 "Myymälätyöntekijä, Wolt Market, Lahti (2023–2024) · Varainhankkija,\n"
 "                                            Suomen Punainen Risti, Lahti, lahjoittajatavoitteet ylittyivät koko ajan (2023) ·\n"
-"                                            Sähkötekniikan harjoittelija, Myanmar Port Authority (2019) ·\n"
-"                                            Keittiötyöntekijä, Yankin Heights Restaurant (2018–2019)."
+"                                            Sähkötekniikan harjoittelija, Myanmar Port Authority (2019)."
 
 #. module: website_portfolio_yyml
 #: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
@@ -1074,12 +1064,8 @@ msgstr "Odoo Community -käyttöönoton selvitys ja prototyyppi"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Odoo ERP 15 (purchase, inventory and routes, payroll, access rights and "
-"record rules, sales, e-commerce, website and marketing), low-code "
-"customisation, functional consulting, requirements gathering, testing and "
-"bug reporting, user training."
-msgstr "Odoo ERP 15 (osto, varasto ja reitit, palkanlaskenta, käyttöoikeudet ja tietuesäännöt, myynti, verkkokauppa, verkkosivut ja markkinointi), low-code-räätälöinti, toiminnallinen konsultointi, vaatimusmäärittely, testaus ja virheraportointi, käyttäjäkoulutus."
+msgid "Odoo ERP 15 and 20 (purchase, inventory and routes, payroll, access rights and record rules, sales, e-commerce, website and marketing), low-code customisation, functional consulting, requirements gathering, testing and bug reporting, user training."
+msgstr "Odoo ERP 15 ja 20 (osto, varasto ja reitit, palkanlaskenta, käyttöoikeudet ja tietuesäännöt, myynti, verkkokauppa, verkkosivut ja markkinointi), low-code-räätälöinti, toiminnallinen konsultointi, vaatimusmäärittely, testaus ja virheraportointi, käyttäjäkoulutus."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
@@ -1161,8 +1147,8 @@ msgstr ""
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid "Open to roles in ERP, business systems, data and AI in Finland."
-msgstr "Etsin tehtäviä ERP:n, liiketoimintajärjestelmien, datan ja tekoälyn parista Suomessa."
+msgid "Open to junior Odoo, ERP and business systems roles in Finland."
+msgstr "Etsin junior-tason Odoo-, ERP- ja liiketoimintajärjestelmätehtäviä Suomessa."
 
 #. module: website_portfolio_yyml
 #: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
@@ -1247,10 +1233,8 @@ msgstr "Photoshop, Illustrator, videoeditointi, sosiaalisen median hallinta, inf
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Pioneer team member transcribing speech data for AI data collection, across "
-"four projects (largest team 11+ people)."
-msgstr "Pioneeritiimin jäsen: litteroin puhedataa tekoälyn datankeruuseen neljässä projektissa (suurin tiimi yli 11 henkeä)."
+msgid "One of the first team members transcribing speech data for AI data collection, across four projects (largest team 11+ people)."
+msgstr "Yksi tiimin ensimmäisistä jäsenistä: litteroin puhedataa tekoälyn datankeruuseen neljässä projektissa (suurin tiimi yli 11 henkeä)."
 
 #. module: website_portfolio_yyml
 #: model_terms:blog.post,content:website_portfolio_yyml.post_odoo20_access
@@ -1482,10 +1466,8 @@ msgstr "Katso koulutusmateriaalit →"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Selected for the development programme: product and market research with "
-"cost-benefit analysis; wrote four product training decks of 160–236 slides."
-msgstr "Valittu kehitysohjelmaan: tuote- ja markkinatutkimus kustannus-hyötyanalyyseineen; kirjoitin neljä 160–236 dian tuotekoulutusmateriaalia."
+msgid "Selected for the development programme: product and market research with cost-benefit analysis; wrote four product training decks."
+msgstr "Valittu kehitysohjelmaan: tuote- ja markkinatutkimus kustannus-hyötyanalyyseineen; kirjoitin neljä tuotekoulutusmateriaalia."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
@@ -1876,10 +1858,8 @@ msgstr "Työelämätaidot"
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
-msgid ""
-"Working with developers, training and presenting, documentation, process "
-"improvement, customer service, cross-cultural communication."
-msgstr "Yhteistyö kehittäjien kanssa, kouluttaminen ja esiintyminen, dokumentointi, prosessien kehittäminen, asiakaspalvelu, kulttuurienvälinen viestintä."
+msgid "Working with developers, training and presenting, documentation, process improvement, customer service, cross-cultural communication, Photoshop and infographics."
+msgstr "Yhteistyö kehittäjien kanssa, kouluttaminen ja esiintyminen, dokumentointi, prosessien kehittäminen, asiakaspalvelu, kulttuurienvälinen viestintä, Photoshop ja infografiikat."
 
 #. module: website_portfolio_yyml
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.footer
@@ -1926,3 +1906,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
 msgid "yeyintmyintlwin@gmail.com"
 msgstr ""
+
+#. module: website_portfolio_yyml
+#: model_terms:ir.ui.view,arch_db:website_portfolio_yyml.portfolio_homepage
+msgid "Since graduating in December 2025 I have been looking for my first ERP role, and rebuilt my Odoo trainings on Odoo 20 for this site."
+msgstr "Valmistuttuani joulukuussa 2025 olen hakenut ensimmäistä ERP-tehtävääni ja toteuttanut Odoo-koulutukseni uudelleen Odoo 20:llä tätä sivustoa varten."

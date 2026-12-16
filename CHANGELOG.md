@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- Dark theme on both sites, with an emerald accent; dark header menus and overflow dropdown.
+- Cover image for the access rights blog post.
+- Own "Ye" logo in the header (logo only; the name stays for screen readers), emerald on hover.
+- Favicon: the Ye mark on an emerald tile.
+- Logo and signature SVGs in black, white and emerald under `static/src/img/logo/`.
+- Training session count corrected from 18 to 24 on the homepage, in English and Finnish.
+- Homepage copy aimed at junior Odoo and ERP roles: new headline, hero stats and contact line; shorter experience details; design skills merged into working skills; a line on the time since graduating; Finnish marked as self-studying.
+- Blog banner: emerald gradient instead of the stock photo. Blog author avatar: the Ye logo.
+
 ## 0.1.0 – 2026-12-13
 
 First version of the portfolio, built as an Odoo 20 Community website module.
