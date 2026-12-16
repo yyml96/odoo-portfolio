@@ -6,6 +6,15 @@ from odoo.tools import file_open
 
 MENU_ORDER = {"/": 5, "/blog": 55}
 
+# Blog banner: a dark emerald gradient, no photo
+BLOG_BANNER = {
+    "background-image": "none",
+    "background_color_class": "",
+    "background_color_style": "background-image: linear-gradient(135deg, #0d1f17 0%, #14533a 60%, #1f8a5b 100%);",
+    "opacity": "0",
+    "resize_class": "o_record_has_cover cover_auto",
+}
+
 # Finnish names for the top menu, keyed by URL
 MENU_FI = {
     "/": "Etusivu",
@@ -71,3 +80,11 @@ class Website(models.Model):
             })
             blog.update_field_translations("name", {"fi_FI": "Muistiinpanot"})
             blog.update_field_translations("subtitle", {"fi_FI": "Lyhyitä kirjoituksia Odoosta, datasta ja tekoälystä."})
+            # Plain emerald banner instead of Odoo's stock beach photo, unless one was chosen in the builder.
+            cover = json.loads(blog.cover_properties or "{}")
+            if cover.get("background-image", "none") in ("none", "url('/website_blog/static/src/img/cover_6.webp')"):
+                blog.cover_properties = json.dumps(BLOG_BANNER)
+
+        # Blog author avatar: the post author is the company partner, so give it the Ye logo
+        # instead of the "Your logo" placeholder.
+        self.env.company.partner_id.image_1920 = favicon

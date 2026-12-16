@@ -23,8 +23,7 @@
                                 <p class="o_portfolio_eyebrow">Lahti, Finland · Open to work</p>
                                 <h1 class="display-4 fw-bold mb-3">Ye Yint Myint Lwin</h1>
                                 <p class="lead mb-4">
-                                    Business IT graduate working where business processes meet systems:
-                                    Odoo ERP, data quality and AI.
+                                    Business IT graduate aiming at junior Odoo and ERP roles: I map business processes to Odoo, configure them, and train the people who use them.
                                 </p>
                                 <div class="d-flex flex-wrap gap-2">
                                     <a href="#contact" class="btn btn-primary btn-lg">Get in touch</a>
@@ -34,12 +33,12 @@
                                 </div>
                                 <p class="o_portfolio_meta mt-4 mb-0">
                                     Finnish work permit, unrestricted, valid until 03/2028 ·
-                                    English C1 · Burmese native · Finnish A1.2
+                                    English C1 · Burmese native · Finnish A1.2 (self-studying)
                                 </p>
                                 <ul class="o_portfolio_stats list-unstyled d-flex flex-wrap gap-4 mt-5 mb-0">
-                                    <li><strong>2+ years</strong><span>AI data quality at TELUS Digital</span></li>
-                                    <li><strong>97–98%</strong><span>typical transcription accuracy (target 90%)</span></li>
                                     <li><strong>24</strong><span>internal training sessions delivered</span></li>
+                                    <li><strong>3</strong><span>Odoo trainings rebuilt on Odoo 20</span></li>
+                                    <li><strong>2+ years</strong><span>data quality at TELUS Digital</span></li>
                                 </ul>
                             </div>
                         </div>
@@ -64,10 +63,11 @@
                                     Odoo ERP rollout, guided two junior developers on low-code customisation and
                                     trained staff.
                                 </p>
-                                <p class="mb-0">
+                                <p>
                                     I work comfortably with SQL and structured data, and have built Python, React
                                     and PHP projects at university.
                                 </p>
+                                <p class="mb-0">Since graduating in December 2025 I have been looking for my first ERP role, and rebuilt my Odoo trainings on Odoo 20 for this site.</p>
                             </div>
                         </div>
                     </div>
@@ -85,7 +85,7 @@
                                         <h3>Transcriber / Data Quality Reviewer</h3>
                                         <p class="o_portfolio_org">TELUS Digital AI Data Solutions</p>
                                         <ul>
-                                            <li>Pioneer team member transcribing speech data for AI data collection, across four projects (largest team 11+ people).</li>
+                                            <li>One of the first team members transcribing speech data for AI data collection, across four projects (largest team 11+ people).</li>
                                             <li>Reviewed and edited speech-recognition output against strict guidelines, tagging keywords and structured information.</li>
                                             <li>Kept accuracy above the 90% target: usually 97–98%, lowest 93%.</li>
                                             <li>From the second project, reviewed other transcribers' work and trained new team members.</li>
@@ -97,7 +97,7 @@
                                         <p class="o_portfolio_org">Waaneiza Worldwide Services</p>
                                         <ul>
                                             <li>Worked on replacing the legacy system with Odoo ERP Community, through research and prototype stage.</li>
-                                            <li>Compared cloud and on-premise hosting; recommended AWS (Lightsail for development, EC2 for storage), costed at about USD 155–666 per month.</li>
+                                            <li>Compared cloud and on-premise hosting; recommended AWS (Lightsail for development, EC2 for storage), with monthly cost estimates for each option.</li>
                                             <li>Researched Odoo purchase, inventory, payroll and access rights, and how far each fits with configuration instead of custom modules.</li>
                                             <li>Configured user groups, access rights and record rules for the prototype.</li>
                                             <li>Functional lead for two junior developers: explained how each process should work and joined them in the model and XML code when they were stuck.</li>
@@ -121,7 +121,7 @@
                                         <p class="o_portfolio_org">Waaneiza Worldwide</p>
                                         <ul>
                                             <li>B2C and B2B sales, delivery and customer service as the range grew from about 100 to 400 products.</li>
-                                            <li>Selected for the development programme: product and market research with cost-benefit analysis; wrote four product training decks of 160–236 slides.</li>
+                                            <li>Selected for the development programme: product and market research with cost-benefit analysis; wrote four product training decks.</li>
                                         </ul>
                                     </li>
                                     <li>
@@ -130,8 +130,7 @@
                                         <p class="mb-0">
                                             Grocery Associate at Wolt Market, Lahti (2023–2024) · Fundraiser at the
                                             Finnish Red Cross, Lahti, exceeding donor targets throughout (2023) ·
-                                            Electrical Engineering Intern at Myanmar Port Authority (2019) ·
-                                            Kitchen staff, Yankin Heights Restaurant (2018–2019).
+                                            Electrical Engineering Intern at Myanmar Port Authority (2019).
                                         </p>
                                     </li>
                                 </ol>
@@ -574,7 +573,7 @@
                                 <div class="row g-4">
                                     <div class="col-md-6">
                                         <h3 class="h5">Business systems</h3>
-                                        <p>Odoo ERP 15 (purchase, inventory and routes, payroll, access rights and record rules, sales, e-commerce, website and marketing), low-code customisation, functional consulting, requirements gathering, testing and bug reporting, user training.</p>
+                                        <p>Odoo ERP 15 and 20 (purchase, inventory and routes, payroll, access rights and record rules, sales, e-commerce, website and marketing), low-code customisation, functional consulting, requirements gathering, testing and bug reporting, user training.</p>
                                     </div>
                                     <div class="col-md-6">
                                         <h3 class="h5">Data and reporting</h3>
@@ -589,12 +588,8 @@
                                         <p>Stable Diffusion / Flux fine-tuning (LoRA, Textual Inversion), AI training-data quality review, chatbot platforms (Expa.ai), generative AI tools.</p>
                                     </div>
                                     <div class="col-md-6">
-                                        <h3 class="h5">Design and marketing</h3>
-                                        <p>Photoshop, Illustrator, video editing, social media management, infographics.</p>
-                                    </div>
-                                    <div class="col-md-6">
                                         <h3 class="h5">Working skills</h3>
-                                        <p>Working with developers, training and presenting, documentation, process improvement, customer service, cross-cultural communication.</p>
+                                        <p>Working with developers, training and presenting, documentation, process improvement, customer service, cross-cultural communication, Photoshop and infographics.</p>
                                     </div>
                                 </div>
                             </div>
@@ -637,7 +632,7 @@
                 <section id="contact" class="s_portfolio_contact o_cc o_cc5 pt80 pb80" data-name="Contact">
                     <div class="container text-center">
                         <h2 class="display-6 fw-bold mb-3">Let's talk</h2>
-                        <p class="lead mb-4">Open to roles in ERP, business systems, data and AI in Finland.</p>
+                        <p class="lead mb-4">Open to junior Odoo, ERP and business systems roles in Finland.</p>
                         <ul class="o_portfolio_contact list-unstyled d-flex flex-wrap justify-content-center gap-3 mb-0">
                             <li><a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a></li>
                             <li><a href="https://www.linkedin.com/in/yyml2051" target="_blank" rel="noopener">LinkedIn</a></li>
