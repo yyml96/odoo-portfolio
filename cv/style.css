@@ -1,0 +1,22 @@
+@page { size: A4; margin: 15mm 16mm 14mm; }
+* { box-sizing: border-box; }
+body { font-family: "Liberation Sans", Arial, Helvetica, sans-serif; color: #1c2333; font-size: 9.6pt; line-height: 1.42; margin: 0; }
+h1 { font-size: 23pt; margin: 0 0 2mm; letter-spacing: -0.2px; color: #16203a; }
+.tag { color: #13897a; font-weight: 700; font-size: 11pt; margin-bottom: 2mm; }
+.meta { color: #5b6475; font-size: 9.4pt; }
+.meta a, .meta span.c { color: #1c2333; text-decoration: none; }
+.rule { border: 0; border-top: 2.2px solid #13897a; margin: 3mm 0 4mm; }
+h2 { color: #13897a; font-size: 8.8pt; letter-spacing: 2px; text-transform: uppercase; margin: 4.5mm 0 1.8mm; }
+.row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 2.4mm; }
+.row b { font-size: 10.2pt; }
+.when { color: #5b6475; font-size: 8.9pt; white-space: nowrap; padding-left: 4mm; }
+.org { color: #5b6475; }
+ul { margin: 0.8mm 0 0; padding-left: 5mm; }
+li { margin: 0.4mm 0; }
+p { margin: 0 0 1.6mm; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4mm 8mm; }
+.foot { border-top: 1px solid #dde1ea; margin-top: 4mm; padding-top: 1.5mm; color: #5b6475; font-size: 8.4pt; }
+.keep { break-inside: avoid; }
+/* letter */
+.letter p { margin: 0 0 3.4mm; font-size: 10.4pt; line-height: 1.5; }
+.letter .to { margin: 6mm 0 6mm; font-size: 10.2pt; }
