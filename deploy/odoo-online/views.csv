@@ -1,0 +1,745 @@
+﻿id,arch_base,website_meta_title,website_meta_description
+__custom__.portfolio_footer,"<data><xpath expr=""//div[@id='footer']"" position=""replace"">
+            <div id=""footer"" class=""oe_structure oe_structure_solo o_portfolio_footer"" t-ignore=""true"" t-if=""not no_footer"">
+                <section class=""s_text_block pt48 pb40"" data-snippet=""s_text_block"" data-name=""Footer"">
+                    <div class=""container"">
+                        <div class=""row g-4"">
+                            <div class=""col-lg-6"">
+                                <p class=""o_pf_footer_name"">Ye Yint Myint Lwin</p>
+                                <p>Business IT graduate in Lahti, looking for a junior Odoo or ERP role.</p>
+                                <p>Built with Odoo 20.</p>
+                            </div>
+                            <div class=""col-6 col-lg-3"">
+                                <ul>
+                                    <li><a href=""/#work"">Odoo project</a></li>
+                                    <li><a href=""/training"">Training</a></li>
+                                    <li><a href=""/blog/notes-1"">Notes</a></li>
+                                    <li><a href=""/#about"">About</a></li>
+                                    <li><a href=""/#projects"">Other projects</a></li>
+                                </ul>
+                            </div>
+                            <div class=""col-6 col-lg-3"">
+                                <ul>
+                                    <li><a href=""mailto:yeyintmyintlwin@gmail.com"">Email</a></li>
+                                    <li><a href=""https://www.linkedin.com/in/yyml2051"" target=""_blank"" rel=""noopener"">LinkedIn</a></li>
+                                    <li><a href=""https://github.com/yyml96"" target=""_blank"" rel=""noopener"">GitHub</a></li>
+                                    <li><a href=""/web/content/403/Ye_Yint_Myint_Lwin_CV.pdf"" download=""Ye_Yint_Myint_Lwin_CV.pdf"">CV (PDF)</a></li>
+                                    <li><a href=""/privacy"">Privacy</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath></data>
+",,
+__custom__.portfolio_homepage,"<t name=""Homepage"" t-name=""website.homepage"">
+    <t t-call=""website.layout"" pageName.f=""homepage"">
+<div id=""wrap"" class=""oe_structure o_portfolio"">
+
+                
+                <section class=""s_portfolio_hero o_cc o_cc5 pt64 pb80"" data-name=""Hero"">
+                    <div class=""container"">
+                        <div class=""o_pf_hero"">
+                            <div class=""o_pf_intro"">
+                                <h1>Ye Yint Myint Lwin</h1>
+                                <p class=""o_pf_claim"">I have handled orders, deliveries and payroll. Now I want to set up Odoo and teach people to use it.</p>
+                                <p class=""lead"">In 2021 and 2022 I worked in Yangon, Myanmar, on a prototype to replace my employer's old system with Odoo, and gave my colleagues seven Odoo trainings. I'm looking for a <strong>junior Odoo or ERP role in Finland</strong>.</p>
+                                <div class=""o_pf_actions"">
+                                    <a href=""mailto:yeyintmyintlwin@gmail.com"" class=""btn btn-primary btn-lg"">Email me</a>
+                                    <a href=""/web/content/403/Ye_Yint_Myint_Lwin_CV.pdf"" class=""btn btn-outline-light btn-lg"" download=""Ye_Yint_Myint_Lwin_CV.pdf"">Download my CV (PDF)</a>
+                                </div>
+                                <p class=""o_pf_address""><a href=""mailto:yeyintmyintlwin@gmail.com"">yeyintmyintlwin@gmail.com</a></p>
+                                <p class=""o_pf_quiet"">I live in Lahti and have a Business IT degree from LAB. I have an unrestricted right to work in Finland until March 2028. I work in English (C1), my first language is Burmese, and I'm a beginner in Finnish (A1.2).</p>
+                            </div>
+
+                            <div id=""purchase-flow"" class=""o_pf_order"" data-pf=""order"">
+                                <h2 class=""o_pf_try"">How a purchase moves through Odoo</h2>
+                                <p class=""o_pf_say"" aria-live=""polite"">I taught this flow to my colleagues in 2021. Here you can try it, by Odoo 20's own rules. So far the order only asks the vendor for a price. Press Confirm Order.</p>
+                                <div class=""o_pf_paper"">
+                                    <div class=""o_pf_doc"" data-view=""order"">
+                                        <div class=""o_pf_bar"">
+                                            <div class=""o_pf_buttons"">
+                                                <button type=""button"" class=""btn btn-primary"" data-do=""confirm"">Confirm Order</button>
+                                                <button type=""button"" class=""btn btn-primary"" data-do=""receive"" hidden=""hidden"">Receive</button>
+                                                <button type=""button"" class=""btn btn-primary"" data-do=""bill"" hidden=""hidden"">Upload Bill</button>
+                                                <a href=""mailto:yeyintmyintlwin@gmail.com"" class=""btn btn-primary"" data-end="""" hidden=""hidden"">Email me</a>
+                                                <button type=""button"" class=""btn btn-secondary"" data-do=""restart"" hidden=""hidden"">Start again</button>
+                                            </div>
+                                            <ul class=""o_pf_states"">
+                                                <li class=""is-on"" data-state=""draft"">RFQ</li>
+                                                <li data-state=""purchase"">Purchase Order</li>
+                                            </ul>
+                                        </div>
+                                        <p class=""o_pf_name"">P00021</p>
+                                        <dl class=""o_pf_fields"">
+                                            <div>
+                                                <dt>Vendor</dt>
+                                                <dd>Ready Mat</dd>
+                                            </div>
+                                            <div data-field=""receipt"">
+                                                <dt>Receipt Status</dt>
+                                                <dd data-when=""none"">No receipt yet</dd>
+                                                <dd class=""is-wait"" data-when=""pending"" hidden=""hidden"">Not Received</dd>
+                                                <dd class=""is-part"" data-when=""partial"" hidden=""hidden"">Partially Received</dd>
+                                                <dd class=""is-done"" data-when=""full"" hidden=""hidden"">Fully Received</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Buyer</dt>
+                                                <dd>Ye Yint Myint Lwin</dd>
+                                            </div>
+                                            <div data-field=""billing"">
+                                                <dt>Billing Status</dt>
+                                                <dd data-when=""no"">Nothing to Bill</dd>
+                                                <dd class=""is-part"" data-when=""to invoice"" hidden=""hidden"">Waiting Bills</dd>
+                                                <dd class=""is-done"" data-when=""invoiced"" hidden=""hidden"">Fully Billed</dd>
+                                            </div>
+                                        </dl>
+                                        <table class=""o_pf_lines"">
+                                            <thead>
+                                                <tr>
+                                                    <th scope=""col"">Product</th>
+                                                    <th scope=""col"">Quantity</th>
+                                                    <th scope=""col"">Received</th>
+                                                    <th scope=""col"">Billed</th>
+                                                    <th scope=""col"" class=""o_pf_wide"">Amount</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr data-line=""screens"" data-qty=""20"" data-price=""286.8"">
+                                                    <th scope=""row"">Acoustic Bloc Screens (Black)</th>
+                                                    <td>20</td>
+                                                    <td data-n=""received"">0</td>
+                                                    <td data-n=""billed"">0</td>
+                                                    <td class=""o_pf_wide"" data-money=""5736"">$5,736.00</td>
+                                                </tr>
+                                                <tr data-line=""flipovers"" data-qty=""10"" data-price=""120"">
+                                                    <th scope=""row"">Flipover</th>
+                                                    <td>10</td>
+                                                    <td data-n=""received"">0</td>
+                                                    <td data-n=""billed"">0</td>
+                                                    <td class=""o_pf_wide"" data-money=""1200"">$1,200.00</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                        <dl class=""o_pf_sums"">
+                                            <div><dt>Untaxed Amount</dt><dd data-money=""6936"">$6,936.00</dd></div>
+                                            <div><dt>Tax 15%</dt><dd data-money=""1040.4"">$1,040.40</dd></div>
+                                            <div class=""is-total""><dt>Total</dt><dd data-money=""7976.4"">$7,976.40</dd></div>
+                                        </dl>
+                                    </div>
+
+                                    <form class=""o_pf_doc"" data-view=""receipt"" hidden=""hidden"" novalidate=""novalidate"">
+                                        <div class=""o_pf_bar"">
+                                            <div class=""o_pf_buttons"">
+                                                <button type=""submit"" class=""btn btn-primary"">Validate</button>
+                                                <button type=""button"" class=""btn btn-secondary"" data-do=""back"">Back to the order</button>
+                                            </div>
+                                            <ul class=""o_pf_states"">
+                                                <li class=""is-on"" data-w=""ready"">Ready</li>
+                                                <li data-w=""done"">Done</li>
+                                            </ul>
+                                        </div>
+                                        <div class=""o_pf_ask"" data-ask="""" role=""group"" aria-labelledby=""pf-ask"" hidden=""hidden"">
+                                            <p id=""pf-ask"" class=""o_pf_ask_title"">Create Backorder?</p>
+                                            <p>Not everything that was ordered has arrived. Are you still expecting the rest?</p>
+                                            <div class=""o_pf_buttons"">
+                                                <button type=""button"" class=""btn btn-primary"" data-do=""backorder"">Create Backorder</button>
+                                                <button type=""button"" class=""btn btn-secondary"" data-do=""nobackorder"">No Backorder</button>
+                                                <button type=""button"" class=""btn btn-secondary"" data-do=""discard"">Discard</button>
+                                            </div>
+                                        </div>
+                                        <p class=""o_pf_name"" data-receipt-name="""">WH/IN/00016</p>
+                                        <dl class=""o_pf_fields"">
+                                            <div>
+                                                <dt>Receive From</dt>
+                                                <dd>Ready Mat</dd>
+                                            </div>
+                                            <div>
+                                                <dt>Source Document</dt>
+                                                <dd>P00021</dd>
+                                            </div>
+                                        </dl>
+                                        <table class=""o_pf_lines o_pf_count"">
+                                            <thead>
+                                                <tr>
+                                                    <th scope=""col"">Product</th>
+                                                    <th scope=""col"">Demand</th>
+                                                    <th scope=""col"">Quantity</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr data-count=""screens"">
+                                                    <th scope=""row"">Acoustic Bloc Screens (Black)</th>
+                                                    <td data-n=""demand"">20</td>
+                                                    <td>
+                                                        <div class=""o_pf_step"">
+                                                            <button type=""button"" data-step=""-1"" aria-label=""One screen less"">−</button>
+                                                            <input type=""number"" name=""screens"" value=""12"" min=""0"" max=""999"" step=""1"" inputmode=""numeric"" aria-label=""Screens that arrived"" />
+                                                            <button type=""button"" data-step=""1"" aria-label=""One screen more"">+</button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr data-count=""flipovers"">
+                                                    <th scope=""row"">Flipover</th>
+                                                    <td data-n=""demand"">10</td>
+                                                    <td>
+                                                        <div class=""o_pf_step"">
+                                                            <button type=""button"" data-step=""-1"" aria-label=""One flipover less"">−</button>
+                                                            <input type=""number"" name=""flipovers"" value=""10"" min=""0"" max=""999"" step=""1"" inputmode=""numeric"" aria-label=""Flipovers that arrived"" />
+                                                            <button type=""button"" data-step=""1"" aria-label=""One flipover more"">+</button>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </form>
+                                </div>
+
+                                <ul class=""o_pf_trail"" aria-label=""Documents this order has created"">
+                                    <li data-slot=""receipt"">Receipt</li>
+                                    <li data-slot=""backorder"">Backorder</li>
+                                    <li data-slot=""bill"">Vendor Bill</li>
+                                </ul>
+
+                                <ol class=""o_pf_notes"">
+                                    <li data-note=""start"">I taught this flow to my colleagues in 2021. Here you can try it, by Odoo 20's own rules. So far the order only asks the vendor for a price. Press Confirm Order.</li>
+                                    <li data-note=""confirmed"">Now it is a real order, and Odoo has made receipt WH/IN/00016 for the warehouse. Billing says Nothing to Bill, because these products are billed on received quantities (their Control Policy). Press Receive.</li>
+                                    <li data-note=""receiving"">All 10 flipovers came, but only 12 of the 20 screens. Odoo fills in what was ordered, and you correct it to what came. Change the numbers if you like, then press Validate.</li>
+                                    <li data-note=""again"" data-extra="""">The receipt is still open, with your numbers in it. Change them if you like, then press Validate.</li>
+                                    <li data-note=""zero"" data-extra="""">Nothing is counted yet. Enter at least one item that arrived.</li>
+                                    <li data-note=""ask"">Something is missing, so Odoo asks before it closes the receipt. Create a backorder if the rest is still on its way.</li>
+                                    <li data-note=""backorder"">The missing items moved to their own receipt, WH/IN/00017, so nobody has to remember them. Now the vendor's invoice for what arrived comes in. Press Upload Bill.</li>
+                                    <li data-note=""nobackorder"" data-extra="""">You told Odoo not to wait. The status now says Fully Received although some items never came: it means nothing more is expected. Press Upload Bill.</li>
+                                    <li data-note=""allin"" data-extra="""">Everything arrived at once, so Odoo had nothing to ask. Press Upload Bill.</li>
+                                    <li data-note=""over"" data-extra="""">More arrived than was ordered. Odoo does not stop you: it records what is really there and expects a bill for all of it. Press Upload Bill.</li>
+                                    <li data-note=""billpart"">Odoo made a draft bill for what arrived. And look: already Fully Billed, with a backorder still open. Odoo means everything received, not everything ordered. Press Receive.</li>
+                                    <li data-note=""rest"">The rest is here. Billing went back to Waiting Bills by itself, because there is something new to pay for. Press Upload Bill.</li>
+                                    <li data-note=""receivingrest"" data-extra="""">This receipt holds only what was missing. Count what came this time, then press Validate.</li>
+                                    <li data-note=""resttogether"" data-extra="""">The rest is here, so the order is Fully Received. One bill can cover several deliveries. Press Upload Bill.</li>
+                                    <li data-note=""done"">Odoo made each draft bill from the order and the receipt, so they agree. Now compare each one with the vendor's invoice, and confirm it if they match. Further down you can see who may touch this order.</li>
+                                    <li data-note=""short"" data-extra="""">Only what arrived is billed. If the vendor's invoice asks for more, you see it when you compare the two.</li>
+                                    <li data-note=""overbilled"" data-extra="""">Everything that arrived is billed now, also what nobody ordered. Compare each draft bill with the vendor's invoice before you confirm it, or send the extra items back.</li>
+                                    <li data-note=""early"" data-extra="""">Odoo lets you press Upload Bill at any time. But nothing new has arrived, so it would only make a bill with 0 on every line, and that is enough for Odoo to say Fully Billed. Press Receive.</li>
+                                </ol>
+                                <ul class=""o_pf_words"" hidden=""hidden"">
+                                    <li data-w=""piece"">item</li>
+                                    <li data-w=""pieces"">items</li>
+                                    <li data-w=""draft"">Draft Bill</li>
+                                </ul>
+
+                                <p class=""o_pf_end"" data-end="""" hidden=""hidden"">I'd like to explain Odoo like this to your colleagues and English-speaking customers. Write to me: <a href=""mailto:yeyintmyintlwin@gmail.com"">yeyintmyintlwin@gmail.com</a></p>
+
+                                <div class=""o_pf_real"">
+                                    <p>The same steps in Odoo's public Odoo 20 demo, where Upload Bill first asks for the vendor's file:</p>
+                                    <ul>
+                                        <li><a href=""/web/image/476-4cd97290/request.jpg"" data-shot=""purchase"" title=""Odoo 20: request for quotation P00021 to Ready Mat, with the buttons Send RFQ and Confirm Order"">request</a></li>
+                                        <li><a href=""/web/image/477-82135725/order.jpg"" data-shot=""purchase"" title=""Odoo 20: the confirmed order, with the buttons Receive and Upload Bill"">order</a></li>
+                                        <li><a href=""/web/image/478-2aa2ad42/receipt.jpg"" data-shot=""purchase"" data-from="".47"" title=""Odoo 20: receipt WH/IN/00016 with 12 of the 20 screens and all 10 flipovers"">receipt</a></li>
+                                        <li><a href=""/web/image/479-a32c2e30/question.jpg"" data-shot=""purchase"" data-from="".09"" title=""Odoo 20: the question about the missing screens, Create Backorder?"">question</a></li>
+                                        <li><a href=""/web/image/480-0626e399/draft_bill.jpg"" data-shot=""purchase"" data-from="".56"" title=""Odoo 20: the draft bill for what arrived, $5,337.84"">draft bill</a></li>
+                                        <li><a href=""/web/image/481-8aa03169/statuses.jpg"" data-shot=""purchase"" data-from="".5"" title=""Odoo 20: the order is Partially Received and Fully Billed at the same time"">both statuses</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""work"" class=""s_portfolio_work o_cc o_cc2 pt96 pb80"" data-name=""Odoo project"">
+                    <div class=""container"">
+                        <div class=""o_pf_head"">
+                            <h2>Replacing an old system with Odoo</h2>
+                            <p>Waaneiza in Yangon had about 400 products, vitamins among them, and sold them to consumers and businesses. In 2021 and 2022 I worked in its ICT department on replacing the old system with Odoo Community. These are the questions we had to answer.</p>
+                        </div>
+                        <div class=""o_pf_qa"">
+                            <h3>What works without custom code?</h3>
+                            <div><p>I went through purchase, inventory and access rights to see how far settings alone would take us. In the warehouse that is a long way: multi-step receipts, pick-pack-ship, drop-shipping and reordering rules are all settings in Community. Payroll is not part of Community at all.</p></div>
+                        </div>
+                        <div class=""o_pf_qa"">
+                            <h3>Who may see and change what?</h3>
+                            <div>
+                                <p>I set up the user groups, access rights and record rules in the prototype.</p>
+                                <p><a href=""#access-demo"">Try an access list from Odoo 20</a></p>
+                            </div>
+                        </div>
+                        <div class=""o_pf_qa"">
+                            <h3>Who builds the missing parts?</h3>
+                            <div><p>Two junior developers built them. I explained how each process should work, and when they were stuck, we went through the model and XML code together.</p></div>
+                        </div>
+                        <div id=""presentations"" class=""o_pf_qa"">
+                            <h3>Will people know how to use it?</h3>
+                            <div>
+                                <p>I gave my colleagues seven Odoo trainings, three of them together with others. The ones on purchasing, inventory, the website builder and the marketing apps showed how to use Odoo. The ones on access rights, a chatbot linked to Odoo and hosting on AWS showed how to set it up.</p>
+                                <p><a href=""/training"">See slides from the trainings</a></p>
+                            </div>
+                        </div>
+                        <div class=""o_pf_qa"">
+                            <h3>Where should it run?</h3>
+                            <div>
+                                <p>I compared cloud and on-premise hosting, estimated the monthly cost of each option and recommended AWS. Colleagues and I then presented the costs and a step-by-step guide to setting Odoo up on Lightsail. This is the setup in the guide:</p>
+                                <div class=""o_pf_map"" role=""group"" aria-label=""The setup in our guide: Odoo Community on AWS Lightsail"">
+                                    <div class=""o_pf_node""><p>Visitor</p><p>opens the domain over HTTPS</p></div>
+                                    <div class=""o_pf_zone"">
+                                        <p>AWS Lightsail</p>
+                                        <div class=""o_pf_node""><p>Nginx</p><p>holds the certificate and passes requests on</p></div>
+                                        <div class=""o_pf_node is-odoo""><p>Odoo Community</p><p>with our own modules</p></div>
+                                        <div class=""o_pf_node""><p>PostgreSQL</p><p>a managed database</p></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=""o_pf_qa"">
+                            <h3>How far did it get?</h3>
+                            <div><p>To a prototype. It was not live yet in November 2022, my last month there. In January 2023 I started my degree in Lahti.</p></div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""access-demo"" class=""s_portfolio_access o_cc o_cc1 pt96 pb96"" data-name=""Access rights demo"">
+                    <div class=""container"">
+                        <div class=""o_pf_head"">
+                            <h2>Who may touch a purchase order?</h2>
+                            <p>Odoo 20 keeps every access rule for a document in one list. A Permission gives a right, and a Restriction limits it. Choose a person, an action and an order to see which lines decide.</p>
+                        </div>
+                        <div class=""o_pf_access"" data-pf=""access"">
+                            <form class=""o_pf_pick"">
+                                <fieldset>
+                                    <legend>Person</legend>
+                                    <label><input type=""radio"" name=""pf-person"" value=""purchase stock"" checked=""checked"" />Marc, purchase clerk</label>
+                                    <label><input type=""radio"" name=""pf-person"" value=""stock"" />Warehouse worker</label>
+                                    <label><input type=""radio"" name=""pf-person"" value=""invoicing"" />Accountant</label>
+                                    <label><input type=""radio"" name=""pf-person"" value=""readonly"" />Auditor</label>
+                                    <label><input type=""radio"" name=""pf-person"" value=""portal"" />Ready Mat, the vendor</label>
+                                    <label><input type=""radio"" name=""pf-person"" value="""" />New employee, no rights yet</label>
+                                </fieldset>
+                                <fieldset class=""o_pf_segment"">
+                                    <legend>Action</legend>
+                                    <label><input type=""radio"" name=""pf-action"" value=""c"" />Create</label>
+                                    <label><input type=""radio"" name=""pf-action"" value=""r"" />Read</label>
+                                    <label><input type=""radio"" name=""pf-action"" value=""u"" checked=""checked"" />Update</label>
+                                    <label><input type=""radio"" name=""pf-action"" value=""d"" />Delete</label>
+                                </fieldset>
+                                <fieldset>
+                                    <legend>Order</legend>
+                                    <label><input type=""radio"" name=""pf-order"" value=""ours"" checked=""checked"" />P00021 from Ready Mat, San Francisco office</label>
+                                    <label><input type=""radio"" name=""pf-order"" value=""other"" />P00024 from Wood Corner, Chicago office</label>
+                                </fieldset>
+                            </form>
+                            <div class=""o_pf_rules"">
+                                <div class=""o_pf_verdict is-yes"" aria-live=""polite"">
+                                    <p class=""o_pf_answer"">Yes, this person can change the order.</p>
+                                    <p class=""o_pf_why"">No restriction blocks it, and the right comes from Purchase / User.</p>
+                                </div>
+                                <div class=""o_pf_paper"">
+                                    <table class=""o_pf_list"">
+                                        <caption>Access lines for Purchase Order in Odoo 20. Bold lines apply to the chosen person.</caption>
+                                        <thead>
+                                            <tr>
+                                                <th scope=""col"">Group</th>
+                                                <th scope=""col"" aria-label=""Create"">C</th>
+                                                <th scope=""col"" aria-label=""Read"">R</th>
+                                                <th scope=""col"" aria-label=""Update"">U</th>
+                                                <th scope=""col"" aria-label=""Delete"">D</th>
+                                                <th scope=""col"">Only for</th>
+                                                <th scope=""col"">Type</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr data-group=""invoicing"" data-ops=""ru"">
+                                                <th scope=""row"">Accounting / Invoicing</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td />
+                                                <td class=""is-permission"">Permission</td>
+                                            </tr>
+                                            <tr data-group=""purchase"" data-ops=""crud"">
+                                                <th scope=""row"">Purchase / User</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td />
+                                                <td class=""is-permission"">Permission</td>
+                                            </tr>
+                                            <tr data-group=""stock"" data-ops=""r"">
+                                                <th scope=""row"">Inventory / User</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td />
+                                                <td class=""is-permission"">Permission</td>
+                                            </tr>
+                                            <tr data-group=""portal"" data-ops=""r"">
+                                                <th scope=""row"">Role / Portal</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td>orders where they are the vendor</td>
+                                                <td class=""is-permission"">Permission</td>
+                                            </tr>
+                                            <tr data-group=""readonly"" data-ops=""r"">
+                                                <th scope=""row"">Accounting / Read-only</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td />
+                                                <td class=""is-permission"">Permission</td>
+                                            </tr>
+                                            <tr data-group=""everyone"" data-ops=""crud"">
+                                                <th scope=""row"">(no group: everyone)</th>
+                                                <td data-op=""c"" /><td data-op=""r"" /><td data-op=""u"" /><td data-op=""d"" />
+                                                <td>companies switched on in the company menu</td>
+                                                <td class=""is-restriction"">Restriction</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <ul class=""o_pf_words"" hidden=""hidden"">
+                                    <li data-w=""yes-c"">Yes, this person can create an order like this.</li>
+                                    <li data-w=""yes-r"">Yes, this person can open the order.</li>
+                                    <li data-w=""yes-u"">Yes, this person can change the order.</li>
+                                    <li data-w=""yes-d"">Yes, once the order is cancelled.</li>
+                                    <li data-w=""no-c"">No, this person cannot create an order like this.</li>
+                                    <li data-w=""no-r"">No, this person cannot open the order.</li>
+                                    <li data-w=""no-u"">No, this person cannot change the order.</li>
+                                    <li data-w=""no-d"">No, this person cannot delete the order.</li>
+                                    <li data-w=""why-yes"">No restriction blocks it, and the right comes from</li>
+                                    <li data-w=""why-delete"">The right comes from Purchase / User. On top of that, Odoo only deletes an order that has been cancelled.</li>
+                                    <li data-w=""why-none"">No permission gives this person the right. Odoo tells the user which groups have it, among them</li>
+                                    <li data-w=""why-portal"">The permission only covers their own orders, and this one is from Wood Corner.</li>
+                                    <li data-w=""why-company"">A permission says yes, but the restriction wins: only San Francisco is switched on in this person's company menu, and the order belongs to Chicago. If they may work in Chicago too, switching it on there changes the answer.</li>
+                                </ul>
+                                <div class=""o_pf_real"">
+                                    <p>The same lesson in a real Odoo 20:</p>
+                                    <ul>
+                                        <li><a href=""/web/image/405-df97b3c2/ar1_user.jpg"" data-shot=""access"" title=""Odoo 20 user form for Marc Demo: User in Purchase and Inventory, own sales documents only, no Accounting, products view only"">user</a></li>
+                                        <li><a href=""/web/image/406-9fbd025b/ar2_group.jpg"" data-shot=""access"" title=""Odoo 20 Purchase / User group with its access lines"">group</a></li>
+                                        <li><a href=""/web/image/482-77711d51/ar3_access.jpg"" data-shot=""access"" data-from="".29"" title=""Odoo 20 access list for purchase orders with Permission and Restriction lines"">access list</a></li>
+                                        <li><a href=""/web/image/408-f66f4a5a/ar4_clerk.jpg"" data-shot=""access"" title=""The Purchase app as Marc sees it: no Reporting or Configuration menus"">menus</a></li>
+                                        <li><a href=""/web/image/409-7e750f9c/ar5_denied.jpg"" data-shot=""access"" data-from="".23"" title=""Odoo 20 access error: Marc is not allowed to create products"">error</a></li>
+                                    </ul>
+                                </div>
+                                <p class=""o_pf_more""><a href=""/blog/notes-1/odoo-access-rights-then-and-now-from-version-15-to-20-1"">Read what changed in access rights since Odoo 15</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""about"" class=""s_portfolio_about o_cc o_cc2 pt96 pb80"" data-name=""About"">
+                    <div class=""container"">
+                        <div class=""o_pf_about"">
+                            
+                            <img src=""/web/image/402-057b848c/profile.jpg"" class=""img img-fluid o_pf_photo"" width=""960"" height=""1200"" loading=""lazy"" alt=""Ye Yint Myint Lwin in Taipei, with Taipei 101 in the background"" />
+                            <div>
+                                <h2>I have worked in departments that an ERP connects</h2>
+                                <p>I started in distribution, moved on to marketing and payroll, and ended up in ICT, working on the ERP itself. So I know orders, deliveries and pay from the user's side.</p>
+                                <p>In Finland I worked on AI training data at TELUS Digital for over two years, alongside my studies, in a job where accuracy was measured. I graduated from LAB in December 2025 and want to work with ERP again. In 2026 I rebuilt the main steps of two of my Odoo trainings, purchasing and access rights, in Odoo 20. You can try both on this page.</p>
+                            </div>
+                        </div>
+                        <h2 id=""experience"" class=""o_pf_second"">Work experience</h2>
+                        <ol class=""o_pf_jobs"">
+                            <li>
+                                <p class=""o_pf_when"">06/2023 – 11/2025</p>
+                                <div>
+                                    <h3>Transcriber / Data Quality Reviewer</h3>
+                                    <p class=""o_pf_where"">TELUS Digital AI Data Solutions, Tampere</p>
+                                    <p>I was one of the first on the team and worked on four speech-data projects, the largest with more than ten people. My accuracy was usually 97⁠–⁠98% and never below 93%, against a target of 90%. From the second project on I also reviewed other people's work and trained new team members.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p class=""o_pf_when"">06/2021 – 11/2022</p>
+                                <div>
+                                    <h3>Assistant Executive Officer, ICT</h3>
+                                    <p class=""o_pf_where"">Waaneiza Worldwide Services, Yangon</p>
+                                    <p>The Odoo project above. I also tested the company's e-commerce web app and wrote a bug report on the cart, address validation, order tracking and settings.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p class=""o_pf_when"">12/2020 – 06/2021</p>
+                                <div>
+                                    <h3>Assistant Executive Officer, Digital Marketing and Admin</h3>
+                                    <p class=""o_pf_where"">Waaneiza Worldwide Trading, Yangon</p>
+                                    <p>I ran the company's social media pages and campaigns, made product infographics in Photoshop, handled payroll, and passed social media orders on to sales and distribution. After six months the company moved me to ICT.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <p class=""o_pf_when"">01/2020 – 12/2020</p>
+                                <div>
+                                    <h3>Junior Officer, Distribution</h3>
+                                    <p class=""o_pf_where"">Waaneiza Worldwide, Yangon</p>
+                                    <p>Sales to consumers and businesses, delivery and customer service, while the range grew from about 100 to 400 products. I was chosen for the development programme, where I did product and market research with cost-benefit analysis. I also wrote and gave four product trainings.</p>
+                                </div>
+                            </li>
+                        </ol>
+                        <p><a href=""/web/content/403/Ye_Yint_Myint_Lwin_CV.pdf"" download=""Ye_Yint_Myint_Lwin_CV.pdf"">Earlier and part-time jobs are in my CV (PDF)</a></p>
+                    </div>
+                </section>
+
+                
+                <section id=""skills"" class=""s_portfolio_skills o_cc o_cc1 pt96 pb80"" data-name=""Skills and education"">
+                    <div class=""container"">
+                        <div class=""o_pf_two"">
+                            <div>
+                                <h2 class=""o_pf_second"">What I work with</h2>
+                                <dl class=""o_pf_skills"">
+                                    <div>
+                                        <dt>Business systems</dt>
+                                        <dd>Odoo 15 and earlier (2021–2022): purchase, inventory and routes, access rights and record rules, sales, e-commerce, website and marketing apps. Odoo 20 (2026, for this website): purchase, access rights and the website builder. Also small changes to views in XML, requirements gathering, testing, bug reports and user training.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Data and reporting</dt>
+                                        <dd>SQL, Tableau, Python (pandas, Jupyter), Excel, data validation, quality control, cost-benefit analysis.</dd>
+                                    </div>
+                                    <div>
+                                        <dt>Cloud and development</dt>
+                                        <dd>AWS Lightsail and EC2, Azure administration, Linux, Nginx, DNS and HTTPS, Docker, Git. TypeScript and React (React-admin), PHP, C# (basic), MySQL and MongoDB, WordPress.</dd>
+                                    </div>
+                                </dl>
+                            </div>
+                            <div id=""education"">
+                                <h2 class=""o_pf_second"">What I studied</h2>
+                                <div class=""o_pf_degree"">
+                                    <h3>BBA, Business Information Technology</h3>
+                                    <p>LAB University of Applied Sciences, Lahti</p>
+                                    <p class=""o_pf_quiet"">01/2023 – 12/2025, grade average 4.1/5</p>
+                                </div>
+                                <div class=""o_pf_degree"">
+                                    <h3>BEng, Electrical Power Engineering</h3>
+                                    <p>West Yangon Technological University</p>
+                                    <p class=""o_pf_quiet"">12/2013 – 02/2020, final grade 4.68/5</p>
+                                </div>
+                                <h3>Courses and certificates</h3>
+                                <ul class=""o_pf_plain"">
+                                    <li>Azure Administrator course (Kajaani University of Applied Sciences, 11/2025)</li>
+                                    <li>Google Data Analytics</li>
+                                    <li>Driving licence, class B</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""projects"" class=""s_portfolio_projects o_cc o_cc2 pt96 pb80"" data-name=""Projects"">
+                    <div class=""container"">
+                        <h2>Other projects</h2>
+                        <div class=""o_pf_project"">
+                            <h3>This website</h3>
+                            <p>Runs on Odoo Online, in English and Finnish, and its pages can be edited in the website builder. The order at the top works out its two statuses the way Odoo 20's code does, and the access list uses Odoo 20's own access lines.</p>
+                            <p class=""o_pf_stack"">Odoo 20, QWeb, CSS, JavaScript</p>
+                        </div>
+                        <div id=""ai"" class=""o_pf_project"">
+                            <h3>Teaching an AI model my face</h3>
+                            <p>For our thesis, Xin Zhang and I trained the Flux image model on photos of ourselves and built a tool that measures how much the generated person still looks like the real one.</p>
+                            <div class=""o_pf_faces"">
+                                <figure>
+                                    <div class=""o_pf_crop is-t1-photo""><img src=""/web/image/424-d48cc847/t1_prompt.jpg"" width=""1200"" height=""831"" loading=""lazy"" alt=""My reference photo"" /></div>
+                                    <figcaption>My photo</figcaption>
+                                </figure>
+                                <figure>
+                                    <div class=""o_pf_crop is-t1-prompt""><img src=""/web/image/424-d48cc847/t1_prompt.jpg"" width=""1200"" height=""831"" loading=""lazy"" alt=""Portrait generated from a description only: a different person, in a suit"" /></div>
+                                    <figcaption>Not me: from a description only<strong>0.411</strong></figcaption>
+                                </figure>
+                                <figure class=""is-lora"">
+                                    <div class=""o_pf_crop is-t1-lora""><img src=""/web/image/423-1ecd7b4c/t1_lora.jpg"" width=""1200"" height=""812"" loading=""lazy"" alt=""Portrait generated after training: recognisably me"" /></div>
+                                    <figcaption>After training on my photos<strong>0.860</strong></figcaption>
+                                </figure>
+                            </div>
+                            <p class=""o_pf_quiet"">The number is DeepFace's identity similarity, from 0 to 1. The higher it is, the surer the software is that both pictures show the same person.</p>
+                            <a href=""https://urn.fi/URN:NBN:fi:amk-2025121938693"" target=""_blank"" rel=""noopener"">Read the thesis</a>
+                        </div>
+                        <div class=""o_pf_project"">
+                            <h3>Annotation and content review system</h3>
+                            <p>A team course project. I built the image and video annotation editors, the review replay, and the PHP API that stores the annotations in MySQL with prepared statements.</p>
+                            <p class=""o_pf_stack"">React, TypeScript, Konva, PHP, MySQL</p>
+                            <a href=""https://github.com/yyml96/annotation_system"" target=""_blank"" rel=""noopener"">Code on GitHub</a>
+                        </div>
+                        <div class=""o_pf_project"">
+                            <h3>Practice projects</h3>
+                            <p><a href=""https://github.com/yyml96/Data-Analyst-Projects"" target=""_blank"" rel=""noopener"">Data projects</a> in SQL, Tableau and Python, and a <a href=""https://github.com/yyml96/Requirement-Management-System"" target=""_blank"" rel=""noopener"">requirement management system</a> in C# from a university course.</p>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""contact"" class=""s_portfolio_contact o_cc o_cc5 pt96 pb96"" data-name=""Contact"">
+                    <div class=""container"">
+                        <h2>Do you have a junior Odoo or ERP role? Let's meet.</h2>
+                        <p>I live in Lahti and have an unrestricted right to work in Finland until March 2028.</p>
+                        <div class=""o_pf_mail"" data-pf=""copy"">
+                            <a href=""mailto:yeyintmyintlwin@gmail.com"" data-copy="""">yeyintmyintlwin@gmail.com</a>
+                            <button type=""button"" class=""btn btn-outline-light"" hidden=""hidden"">Copy address</button>
+                            <p role=""status"" hidden=""hidden"">Copied</p>
+                        </div>
+                        <ul class=""o_pf_links"">
+                            <li><a href=""https://www.linkedin.com/in/yyml2051"" target=""_blank"" rel=""noopener"">LinkedIn</a></li>
+                            <li><a href=""https://github.com/yyml96"" target=""_blank"" rel=""noopener"">GitHub</a></li>
+                            <li><a href=""/web/content/403/Ye_Yint_Myint_Lwin_CV.pdf"" download=""Ye_Yint_Myint_Lwin_CV.pdf"">CV (PDF)</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+            </div>
+    </t>
+</t>
+","Ye Yint Myint Lwin – Odoo and ERP in Lahti, Finland",Business IT graduate in Lahti looking for a junior Odoo or ERP role. Try a purchase order that follows Odoo 20's own rules.
+__custom__.portfolio_training,"<t name=""Training sessions"" t-name=""website.portfolio_training"">
+    <t t-call=""website.layout"">
+        <t t-set=""pageName"" t-value=""'training'""/>
+<div id=""wrap"" class=""oe_structure o_portfolio"">
+                <section class=""o_cc o_cc5 pt96 pb64"" data-name=""Training header"">
+                    <div class=""container"">
+                        <div class=""o_pf_head mb-0"">
+                            <h1>Presentations and trainings</h1>
+                            <p class=""lead"">Between 2020 and 2022 I gave 24 presentations to my colleagues at Waaneiza in Yangon, Myanmar, four of them together with others. Seven were Odoo trainings. The rest were product trainings, proposals, comparisons of tools, a bug report and a few general topics, from Photoshop to quantum physics.</p>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section class=""o_cc o_cc1 pt80 pb80"" data-name=""Odoo decks"">
+                    <div class=""container"">
+                        <div class=""o_pf_head"">
+                            <h2>Three Odoo trainings up close</h2>
+                            <p>I have rebuilt the main steps of two of them in Odoo 20, so you can compare a slide with Odoo today. Select a picture to see all of it.</p>
+                        </div>
+                        <div id=""purchase"" class=""o_pf_deck"">
+                            <div>
+                                <h3>Odoo Purchase</h3>
+                                <p class=""o_pf_quiet"">48 slides, July 2021</p>
+                                <p>The purchasing flow end to end: request for quotation, confirming the purchase order, receiving goods and backorders, and matching the vendor bill.</p>
+                                <ul class=""o_pf_links"">
+                                    <li><a href=""/#purchase-flow"">Work through the order yourself</a></li>
+                                </ul>
+                            </div>
+                            <ul class=""o_pf_shots"">
+                                <li><a href=""/web/image/417-28444dff/pu_po.jpg"" data-shot=""purchase""><div class=""o_pf_crop"" style=""--x:0;--y:160;--s:590""><img src=""/web/image/417-28444dff/pu_po.jpg"" width=""1600"" height=""899"" loading=""lazy"" alt=""Original slide: a confirmed purchase order on a trial Odoo instance, July 2021"" /></div>2021: a confirmed purchase order, with the button Create Bill</a></li>
+                                <li><a href=""/web/image/477-82135725/order.jpg"" data-shot=""purchase""><div class=""o_pf_crop"" style=""--x:0;--y:100;--s:520;--w:1190""><img src=""/web/image/477-82135725/order.jpg"" width=""1190"" height=""836"" loading=""lazy"" alt=""Odoo 20: the confirmed order, with the buttons Receive and Upload Bill"" /></div>Odoo 20: a confirmed order today. Create Bill is now Upload Bill, and Receive opens the receipt</a></li>
+                                <li><a href=""/web/image/479-a32c2e30/question.jpg"" data-shot=""purchase"" data-from="".09""><div class=""o_pf_crop"" style=""--x:106;--y:331;--s:440;--w:1190""><img src=""/web/image/479-a32c2e30/question.jpg"" width=""1190"" height=""600"" loading=""lazy"" alt=""Odoo 20: the question about the missing screens, Create Backorder?"" /></div>Odoo 20: the question about a backorder</a></li>
+                                <li><a href=""/web/image/480-0626e399/draft_bill.jpg"" data-shot=""purchase"" data-from="".56""><div class=""o_pf_crop"" style=""--x:0;--y:100;--s:545;--w:1130""><img src=""/web/image/480-0626e399/draft_bill.jpg"" width=""1130"" height=""896"" loading=""lazy"" alt=""Odoo 20: the draft bill for what arrived, $5,337.84"" /></div>Odoo 20: the draft bill for what arrived</a></li>
+                            </ul>
+                        </div>
+                        <div id=""access-rights"" class=""o_pf_deck"">
+                            <div>
+                                <h3>Odoo Access Rights</h3>
+                                <p class=""o_pf_quiet"">53 slides, 20 April 2022, given with two colleagues</p>
+                                <p>How Odoo decides who sees what: user groups per app, create/read/update/delete rights per model, record rules for multi-company data, and when to hide a menu, button or report by group instead.</p>
+                                <p>Odoo 20 has merged access rights and record rules into one access list, so I rebuilt that part to learn the difference.</p>
+                                <ul class=""o_pf_links"">
+                                    <li><a href=""/#access-demo"">Try the access list</a></li>
+                                    <li><a href=""/blog/notes-1/odoo-access-rights-then-and-now-from-version-15-to-20-1"">Read what changed since Odoo 15</a></li>
+                                </ul>
+                            </div>
+                            <ul class=""o_pf_shots"">
+                                <li><a href=""/web/image/413-054864a7/ar_user.jpg"" data-shot=""access-rights""><div class=""o_pf_crop"" style=""--x:0;--y:0;--s:1600""><img src=""/web/image/413-054864a7/ar_user.jpg"" width=""1600"" height=""899"" loading=""lazy"" alt=""Original slide: the Inventory / User group with all four rights ticked for products"" /></div>2022: by default, inventory users can't create products. With these ticks they can</a></li>
+                                <li><a href=""/web/image/482-77711d51/ar3_access.jpg"" data-shot=""access-rights"" data-from="".29""><div class=""o_pf_crop"" style=""--x:372;--y:108;--s:497;--w:1280""><img src=""/web/image/482-77711d51/ar3_access.jpg"" width=""1280"" height=""388"" loading=""lazy"" alt=""Odoo 20 access list for purchase orders with Permission and Restriction lines"" /></div>Odoo 20: one access list for purchase orders</a></li>
+                                <li><a href=""/web/image/405-df97b3c2/ar1_user.jpg"" data-shot=""access-rights"" data-from="".31""><div class=""o_pf_crop"" style=""--x:500;--y:650;--s:560""><img src=""/web/image/405-df97b3c2/ar1_user.jpg"" width=""1600"" height=""1000"" loading=""lazy"" alt=""Odoo 20 user form: Sales User with own documents only, Purchase User and Inventory User"" /></div>Odoo 20: one level per app on the user form</a></li>
+                                <li><a href=""/web/image/409-7e750f9c/ar5_denied.jpg"" data-shot=""access-rights"" data-from="".23""><div class=""o_pf_crop"" style=""--x:299;--y:160;--s:622;--w:1280""><img src=""/web/image/409-7e750f9c/ar5_denied.jpg"" width=""1280"" height=""800"" loading=""lazy"" alt=""Odoo 20 access error: Marc is not allowed to create products"" /></div>Odoo 20: the error names the groups that have the right</a></li>
+                            </ul>
+                        </div>
+                        <div id=""aws"" class=""o_pf_deck is-text"">
+                            <div>
+                                <h3>Odoo Community on AWS</h3>
+                                <p class=""o_pf_quiet"">57 slides, 17 June 2022, given with colleagues</p>
+                            </div>
+                            <div>
+                                <p>A step-by-step deployment guide: a Lightsail instance with a static IP and firewall rules, the open-source install script with Nginx, a domain and HTTPS, a managed PostgreSQL database, and Cloud9 as the code editor for the prototype.</p>
+                                <p>The slides show server details, so they are not here.</p>
+                                <ul class=""o_pf_links"">
+                                    <li><a href=""/#work"">See how the parts connect</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section id=""all"" class=""o_cc o_cc2 pt80 pb96"" data-name=""All presentations"">
+                    <div class=""container"">
+                        <div class=""o_pf_head"">
+                            <h2>24 presentations, 7 of them on Odoo</h2>
+                            <p>Choose a topic to see the others.</p>
+                        </div>
+                        <div class=""o_pf_sessions"" data-pf=""sessions"">
+                            <fieldset>
+                                <legend>Topic</legend>
+                                <label><input type=""radio"" name=""pf-topic"" value=""all"" />All</label>
+                                <label><input type=""radio"" name=""pf-topic"" value=""odoo"" checked=""checked"" />Odoo</label>
+                                <label><input type=""radio"" name=""pf-topic"" value=""systems"" />Other systems</label>
+                                <label><input type=""radio"" name=""pf-topic"" value=""technology"" />Technology and AI</label>
+                                <label><input type=""radio"" name=""pf-topic"" value=""design"" />Design and learning</label>
+                                <label><input type=""radio"" name=""pf-topic"" value=""products"" />Products</label>
+                            </fieldset>
+                            <p class=""o_pf_quiet"" aria-live=""polite""><data data-shown="""">24</data> of 24</p>
+                            <table>
+                                <thead>
+                                    <tr><th scope=""col"">Presentation</th><th scope=""col"">What it covered</th><th scope=""col"">Date</th><th scope=""col"">Slides</th></tr>
+                                </thead>
+                                <tbody>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Community on AWS</p><p>with colleagues</p></th><td>Install script, Nginx, domain and HTTPS, database creation, Cloud9 IDE</td><td><time datetime=""2022-06-17"">17/06/2022</time></td><td class=""o_pf_n""><div>57</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Inventory (Community)</p><p>with colleagues</p></th><td>Routes and rules, multi-step receipts, pick-pack-ship, drop-shipping, reordering rules, Community versus Enterprise limits</td><td><time datetime=""2022-04-20"">20/04/2022</time></td><td class=""o_pf_n""><div>119</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Access Rights</p><p>with colleagues</p></th><td>Menu, model and report access, record rules, multi-company, view and Python changes</td><td><time datetime=""2022-04-20"">20/04/2022</time></td><td class=""o_pf_n""><div>53</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo and Expa.ai</p></th><td>Linking the chatbot to Odoo CRM, email, SMS, events and live chat</td><td><time datetime=""2021-09-17"">17/09/2021</time></td><td class=""o_pf_n""><div>10</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Website and Marketing Apps</p></th><td>Website builder, blogs, forums, eCommerce, live chat, e-learning, marketing apps</td><td><time datetime=""2021-09-16"">16/09/2021</time></td><td class=""o_pf_n""><div>168</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Marketing Apps</p></th><td>Marketing automation, email, SMS, social marketing, events, surveys</td><td><time datetime=""2021-08-12"">12/08/2021</time></td><td class=""o_pf_n""><div>50</div><div>slides</div></td></tr>
+                                    <tr data-topic=""odoo""><th scope=""row""><p>Odoo Purchase</p></th><td>RFQ to purchase order, receipts, backorders, supplier billing</td><td><time datetime=""2021-07"">07/2021</time></td><td class=""o_pf_n""><div>48</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>AWS Pricing</p><p>with colleagues</p></th><td>Lightsail and EC2 cost options with and without high availability</td><td><time datetime=""2022-06-17"">17/06/2022</time></td><td class=""o_pf_n""><div>26</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>Bug report (e-commerce app)</p></th><td>Cart, shipping address, order tracking, settings and layout bugs</td><td><time datetime=""2021-12-29"">29/12/2021</time></td><td class=""o_pf_n""><div>15</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>Expa.ai chatbot</p></th><td>Messenger bot building, live chat, customer profiles, image recognition use cases</td><td><time datetime=""2021-12-28"">28/12/2021</time></td><td class=""o_pf_n""><div>59</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>Tableau</p></th><td>Tableau products, user levels and licence costs (USD 205 to 331 per month for a 10-user setup)</td><td><time datetime=""2021-11-16"">16/11/2021</time></td><td class=""o_pf_n""><div>56</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>Promotion System</p></th><td>Proposed loyalty points, membership levels, coupons, chatbot and CRM</td><td><time datetime=""2021-07-05"">05/07/2021</time></td><td class=""o_pf_n""><div>19</div><div>slides</div></td></tr>
+                                    <tr data-topic=""systems""><th scope=""row""><p>CRM</p></th><td>Mapped the customer journey (Facebook, Messenger, phone, showroom) and proposed a chatbot, website, YouTube content and a CRM linked to the ERP</td><td><time datetime=""2021-06-29"">29/06/2021</time></td><td class=""o_pf_n""><div>32</div><div>slides</div></td></tr>
+                                    <tr data-topic=""technology""><th scope=""row""><p>AI Content Generator</p></th><td>AI copywriting and slide-making tools, with before-and-after examples</td><td><time datetime=""2022-10-31"">31/10/2022</time></td><td class=""o_pf_n""><div>20</div><div>slides</div></td></tr>
+                                    <tr data-topic=""technology""><th scope=""row""><p>AI Picture Generator</p></th><td>How image generators work; DALL·E 2 and Midjourney, pricing and limits</td><td><time datetime=""2022-10-15"">15/10/2022</time></td><td class=""o_pf_n""><div>24</div><div>slides</div></td></tr>
+                                    <tr data-topic=""technology""><th scope=""row""><p>Medical Wearable</p></th><td>Wearable health technology and optical heart-rate (PPG) sensors</td><td><time datetime=""2022-08-23"">23/08/2022</time></td><td class=""o_pf_n""><div>38</div><div>slides</div></td></tr>
+                                    <tr data-topic=""technology""><th scope=""row""><p>Quantum</p></th><td>Introduction to quantum physics and everyday examples</td><td><time datetime=""2022-08-23"">23/08/2022</time></td><td class=""o_pf_n""><div>35</div><div>slides</div></td></tr>
+                                    <tr data-topic=""technology""><th scope=""row""><p>Cryptocurrency</p></th><td>Investing and trading basics, crypto market analysis</td><td><time datetime=""2021-12-09"">09/12/2021</time></td><td class=""o_pf_n""><div>39</div><div>slides</div></td></tr>
+                                    <tr data-topic=""design""><th scope=""row""><p>Photoshop Basic Course</p></th><td>9 to 11 day course plan, tools, three commercial projects</td><td><time datetime=""2021-09-06"">06/09/2021</time></td><td class=""o_pf_n""><div>85</div><div>slides</div></td></tr>
+                                    <tr data-topic=""design""><th scope=""row""><p>Free learning resources</p></th><td>Free and paid learning sources for design tools, stock resources, Canva, 3D modelling</td><td><time datetime=""2021-03-09"">09/03/2021</time></td><td class=""o_pf_n""><div>43</div><div>slides</div></td></tr>
+                                    <tr data-topic=""products""><th scope=""row""><p>Multivitamin product training</p></th><td>Functions, benefits, dosage, safety, market and marketing ideas</td><td><time datetime=""2020-11-24"">24/11/2020</time></td><td class=""o_pf_n""><div>236</div><div>slides</div></td></tr>
+                                    <tr data-topic=""products""><th scope=""row""><p>Macro Greens product training</p></th><td>Ingredients, benefits, dosage, safety, food sources and interactions</td><td><time datetime=""2020-10-18"">18/10/2020</time></td><td class=""o_pf_n""><div>164</div><div>slides</div></td></tr>
+                                    <tr data-topic=""products""><th scope=""row""><p>Super 1 Daily product training</p></th><td>Multivitamin forms, ingredients, benefits, dosage, safety and interactions</td><td><time datetime=""2020-10-11"">11/10/2020</time></td><td class=""o_pf_n""><div>162</div><div>slides</div></td></tr>
+                                    <tr data-topic=""products""><th scope=""row""><p>Two Per Day product training (first version)</p></th><td>Multivitamin forms, ingredients, comparison with a leading brand, dosage and safety</td><td><time datetime=""2020-09-24"">24/09/2020</time></td><td class=""o_pf_n""><div>175</div><div>slides</div></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                
+                <section class=""o_cc o_cc5 pt80 pb80"" data-name=""Contact"">
+                    <div class=""container"">
+                        <div class=""o_pf_head"">
+                            <h2>I'm looking for a junior Odoo or ERP role in Finland</h2>
+                            <p>If you need a junior who knows Odoo's purchasing and access rights and likes teaching users, write to me.</p>
+                        </div>
+                        <div class=""o_pf_actions"">
+                            <a href=""mailto:yeyintmyintlwin@gmail.com"" class=""btn btn-primary btn-lg"">Email me</a>
+                            <a href=""/web/content/403/Ye_Yint_Myint_Lwin_CV.pdf"" class=""btn btn-outline-light btn-lg"" download=""Ye_Yint_Myint_Lwin_CV.pdf"">Download my CV (PDF)</a>
+                        </div>
+                        <p class=""o_pf_address""><a href=""mailto:yeyintmyintlwin@gmail.com"">yeyintmyintlwin@gmail.com</a></p>
+                    </div>
+                </section>
+            </div>
+    </t>
+</t>
+",Odoo trainings and other presentations – Ye Yint Myint Lwin,"Odoo trainings I gave my colleagues in 2021 and 2022: purchasing, inventory, access rights and hosting on AWS. With original slides, and the main steps of two trainings in Odoo 20."
+__custom__.portfolio_privacy,"<t name=""Privacy Policy"" t-name=""website.privacy_policy"">
+    <t t-call=""website.layout"">
+<div id=""wrap"" class=""oe_structure o_portfolio"">
+                <section class=""o_cc o_cc1 pt96 pb96"" data-name=""Privacy"">
+                    <div class=""container"">
+                        <div class=""o_pf_text"">
+                            <h1>Privacy</h1>
+                            <p class=""lead"">This is a personal site. It has no ads, no analytics service and no contact form.</p>
+                            <h2>What the site records</h2>
+                            <p>The site runs on Odoo. Odoo sets cookies for your session, your language and your time zone. They are not used to follow you on other sites.</p>
+                            <p>Odoo also keeps a short record of each visit: the main pages opened, the time, and the visitor's country, language and time zone. It holds no name. To recognise the same visitor, Odoo keeps a code made from the IP address, the browser and the session, not the address itself. The record is deleted after 60 days without a new visit.</p>
+                            <h2>If you write to me</h2>
+                            <p>The email links open your own mail program, so your message does not pass through this site.</p>
+                            <h2>Fonts and links</h2>
+                            <p>The typefaces are served by this site itself, not by Google.</p>
+                            <p>LinkedIn, GitHub and the thesis archive are separate sites with their own privacy rules.</p>
+                            <h2>Questions</h2>
+                            <p>Ask me at <a href=""mailto:yeyintmyintlwin@gmail.com"">yeyintmyintlwin@gmail.com</a>.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+    </t>
+</t>
+",Privacy – Ye Yint Myint Lwin,"What this site records about a visit, and what happens when you write to me."

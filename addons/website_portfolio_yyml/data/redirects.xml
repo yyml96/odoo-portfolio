@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Odoo's 404 page links to /contactus. This site has no such page, only a contact section. -->
+    <record id="redirect_contactus" model="website.rewrite">
+        <field name="name">Contact page to contact section</field>
+        <field name="url_from">/contactus</field>
+        <field name="url_to">/#contact</field>
+        <field name="redirect_type">302</field>
+    </record>
+</odoo>

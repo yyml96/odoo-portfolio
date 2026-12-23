@@ -1,0 +1,1418 @@
+﻿id,custom_code_head,custom_code_footer
+base.default_website,"<script id=""portfolio-early"">if (window === window.top) {
+    document.documentElement.classList.add(""o_pf_js"");
+    addEventListener(""load"", () => setTimeout(() => {
+        if (document.querySelector('[data-pf=""order""]:not(.is-live), [data-pf=""access""]:not(.is-live), [data-pf=""sessions""]:not(.is-live)')) document.documentElement.classList.remove(""o_pf_js"");
+    }, 3000));
+}</script>
+<script id=""portfolio-person"" type=""application/ld+json"">
+{
+    ""@context"": ""https://schema.org"",
+    ""@type"": ""Person"",
+    ""name"": ""Ye Yint Myint Lwin"",
+    ""url"": ""https://yeyintmyintlwin.odoo.com/"",
+    ""description"": ""Business IT graduate in Lahti, Finland, looking for a junior Odoo or ERP role."",
+    ""email"": ""mailto:yeyintmyintlwin@gmail.com"",
+    ""address"": {""@type"": ""PostalAddress"", ""addressLocality"": ""Lahti"", ""addressCountry"": ""FI""},
+    ""alumniOf"": [
+        {""@type"": ""CollegeOrUniversity"", ""name"": ""LAB University of Applied Sciences""},
+        {""@type"": ""CollegeOrUniversity"", ""name"": ""West Yangon Technological University""}
+    ],
+    ""knowsAbout"": [""Odoo"", ""ERP"", ""Purchasing"", ""User access rights"", ""SQL""],
+    ""knowsLanguage"": [""en"", ""my"", ""fi""],
+    ""sameAs"": [""https://www.linkedin.com/in/yyml2051"", ""https://github.com/yyml96""]
+}
+</script>
+<style id=""portfolio-css"">
+/* Portfolio styles.
+ *
+ * Plain CSS on purpose: the same file is bundled by the module and pasted as head
+ * code on Odoo Online, where there is no Sass step for custom files.
+ *
+ *   1  Tokens
+ *   2  Whole site: dark theme for Odoo's own pages and components
+ *   3  Header and footer
+ *   4  Page building blocks
+ *   5  Paper: the documents used by the demos
+ *   6  Purchase order demo
+ *   7  Access list demo
+ *   8  Homepage sections
+ *   9  Training page
+ *  10  Lightbox
+ *  11  Print
+ */
+
+/* 1  Tokens ---------------------------------------------------------------- */
+:root {
+    --pf-desk: #0b1324;
+    --pf-desk-deep: #080f1d;
+    --pf-desk-high: #14213a;
+    --pf-rule: #2a3a56;
+    --pf-chalk: #f1f5fa;
+    --pf-text: #cbd6e5;
+    --pf-soft: #9fb1c9;
+
+    --pf-paper: #f3f6f2;
+    --pf-paper-low: #e3eae3;
+    --pf-paper-rule: #c8d3ca;
+    --pf-ink: #12211a;
+    --pf-ink-soft: #46574d;
+
+    --pf-green: #4cc38a;        /* on the desk */
+    --pf-green-ink: #14663f;    /* on paper */
+    --pf-amber: #f2b84b;
+    --pf-red: #ff9b8f;
+    --pf-red-ink: #b3261e;
+
+    --pf-display: ""Funnel Display"", ""Trebuchet MS"", system-ui, sans-serif;
+    --pf-sans: ""Funnel Sans"", ""Segoe UI"", system-ui, sans-serif;
+    --pf-stroke: 3px;           /* the line weight of the logo */
+}
+
+/* 2  Whole site ------------------------------------------------------------ */
+html {
+    color-scheme: dark;
+    scroll-padding-top: 4.5rem;
+}
+/* The script adds this class with the first click */
+@media (prefers-reduced-motion: no-preference) {
+    html.o_pf_glide { scroll-behavior: smooth; }
+}
+
+body, #wrapwrap, #wrapwrap > main {
+    background-color: var(--pf-desk) !important;
+    color: var(--pf-text);
+    font-family: var(--pf-sans);
+}
+
+#wrapwrap {
+    --body-color: var(--pf-text);
+    --link-color: var(--pf-green);
+    --link-hover-color: var(--pf-chalk);
+    --border-color: var(--pf-rule);
+}
+
+#wrapwrap :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
+    color: var(--pf-chalk);
+    font-family: var(--pf-display);
+    font-weight: 700;
+}
+#wrapwrap :is(.text-muted, .text-body-secondary, small) { color: var(--pf-soft) !important; }
+#wrapwrap :is(.small, small) { font-size: .9375rem; }
+#wrapwrap hr { border-color: var(--pf-rule); opacity: 1; }
+
+/* Links and buttons on every page, whatever colour preset they sit in */
+#wrapwrap a:not(.btn, .nav-link, .dropdown-item, .page-link, .navbar-brand, .badge) {
+    color: var(--pf-green);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .22em;
+}
+#wrapwrap a:not(.btn, .nav-link, .dropdown-item, .page-link, .navbar-brand, .badge):hover {
+    color: var(--pf-chalk);
+    text-decoration-thickness: 2px;
+}
+#wrapwrap .btn {
+    border-radius: 6px;
+    font-family: var(--pf-sans);
+    font-weight: 700;
+}
+#wrapwrap :is(.btn-primary, .btn-fill-primary) {
+    --btn-bg: var(--pf-green); --btn-border-color: var(--pf-green); --btn-color: #06281a;
+    --btn-hover-bg: #7ad9aa; --btn-hover-border-color: #7ad9aa; --btn-hover-color: #06281a;
+    --btn-active-bg: #7ad9aa; --btn-active-border-color: #7ad9aa; --btn-active-color: #06281a;
+    --btn-disabled-bg: var(--pf-green); --btn-disabled-color: #06281a;
+    background-color: var(--btn-bg);
+    border-color: var(--btn-border-color);
+    color: var(--btn-color);
+}
+#wrapwrap :is(.btn-primary, .btn-fill-primary):hover {
+    background-color: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border-color);
+}
+#wrapwrap :is(.btn-outline-light, .btn-outline-primary, .btn-secondary, .btn-outline-secondary, .btn-light) {
+    --btn-bg: transparent; --btn-border-color: #5b6f8e; --btn-color: var(--pf-chalk);
+    --btn-hover-bg: var(--pf-desk-high); --btn-hover-border-color: var(--pf-chalk); --btn-hover-color: var(--pf-chalk);
+    background-color: var(--btn-bg);
+    border-color: var(--btn-border-color);
+    color: var(--btn-color);
+}
+#wrapwrap :is(.btn-outline-light, .btn-outline-primary, .btn-secondary, .btn-outline-secondary, .btn-light):hover {
+    background-color: var(--btn-hover-bg);
+    border-color: var(--btn-hover-border-color);
+}
+#wrapwrap .btn-link { --btn-color: var(--pf-green); color: var(--pf-green); }
+
+#wrapwrap :focus-visible {
+    outline: 3px solid var(--pf-focus, var(--pf-amber));
+    outline-offset: 2px;
+    box-shadow: none;
+}
+
+/* Odoo's colour presets */
+#wrapwrap .o_cc { --body-color: var(--pf-text); color: var(--pf-text); }
+#wrapwrap :is(.o_cc1, .o_cc4) { background-color: var(--pf-desk) !important; }
+#wrapwrap :is(.o_cc2, .o_cc3) { background-color: #0e1930 !important; }
+#wrapwrap .o_cc5 { background-color: var(--pf-desk-deep) !important; }
+/* Text colours in Odoo's own blocks that are too dark for this page */
+#wrapwrap :is(.text-o-color-1, .text-primary) { color: var(--pf-green) !important; }
+#wrapwrap .text-600 { color: var(--pf-soft) !important; }
+
+/* Tables, forms, menus, cards, pagination */
+#wrapwrap .table {
+    --table-bg: transparent; --table-color: var(--pf-text); --table-border-color: var(--pf-rule);
+    --table-striped-bg: rgb(255 255 255 / .03); --table-hover-bg: rgb(255 255 255 / .05);
+    border-color: var(--pf-rule);
+    color: var(--pf-text);
+}
+#wrapwrap .table > :not(caption) > * > * { background-color: transparent; color: inherit; }
+#wrapwrap .table th { color: var(--pf-chalk); font-weight: 700; }
+/* Saving a page in Odoo's editor turns each <thead> into a normal first row, with this class on
+   its cells, and wraps the table. So below, header cells are found by their scope */
+.o_portfolio th.o_table_header { background: none; }
+.o_portfolio :is(.o_pf_paper, .o_pf_sessions) .o_table_wrapper { margin: 0; overflow: visible; }
+#wrapwrap :is(.form-control, .form-select, .input-group-text) {
+    background-color: var(--pf-desk-high) !important;
+    border-color: #5b6f8e !important;
+    color: var(--pf-chalk) !important;
+}
+#wrapwrap .form-control::placeholder { color: var(--pf-soft); opacity: 1; }
+#wrapwrap .form-floating > label { background: none; color: var(--pf-soft); }
+#wrapwrap .form-floating > label::after { background: none !important; }
+#wrapwrap .dropdown-menu {
+    --dropdown-link-active-color: var(--pf-chalk); --dropdown-link-active-bg: var(--pf-desk-high);
+    background-color: #0e1930 !important;
+    border-color: var(--pf-rule) !important;
+}
+#wrapwrap .dropdown-menu .dropdown-item { background-color: transparent !important; color: var(--pf-text) !important; }
+#wrapwrap .dropdown-menu .dropdown-item:is(:hover, .active) { background-color: var(--pf-desk-high) !important; color: var(--pf-chalk) !important; }
+#wrapwrap .list-group-item { background-color: transparent; border-color: #5b6f8e; color: var(--pf-chalk); text-decoration: none; }
+#wrapwrap .card { background-color: transparent; border-color: var(--pf-rule); color: var(--pf-text); }
+#wrapwrap .pagination .page-link { background-color: transparent; border-color: var(--pf-rule); color: var(--pf-green); }
+#wrapwrap .breadcrumb { --breadcrumb-divider-color: var(--pf-soft); --breadcrumb-item-active-color: var(--pf-soft); }
+#wrapwrap .breadcrumb-item, #wrapwrap .breadcrumb-item::before { color: var(--pf-soft) !important; }
+#wrapwrap blockquote { border-color: var(--pf-green); color: var(--pf-text); }
+#wrapwrap code { background: var(--pf-desk-high); border-radius: 3px; color: #ffd18a; padding: .1em .35em; }
+#wrapwrap pre { background: var(--pf-desk-high); border-radius: 4px; color: #ffd18a; font-size: .875rem; line-height: 1.6; margin: 0 0 1rem; overflow-x: auto; padding: 1rem 1.15rem; white-space: pre; }
+#wrapwrap .badge { background-color: var(--pf-desk-high) !important; color: var(--pf-text) !important; }
+
+/* Blog */
+#wrapwrap .o_wblog_post_page_cover, #wrapwrap .o_wblog_page_cover { --body-color: var(--pf-text); }
+#wrapwrap :is(.o_wblog_post_title, .o_wblog_post_name) { color: var(--pf-chalk) !important; }
+#wrapwrap :is(.o_wblog_toc, .o_wblog_toc_nav, .o_wblog_sidebar_block) { color: var(--pf-text); }
+#wrapwrap .o_wblog_toc_nav a { color: var(--pf-soft) !important; text-decoration: none !important; }
+#wrapwrap .o_wblog_toc_nav a:is(:hover, .active) { color: var(--pf-green) !important; }
+#wrapwrap .o_wblog_toc .list-group::before { background-color: var(--pf-rule); }
+#wrapwrap .o_wblog_toc .o_wblog_toc_link.active::before { background-color: var(--pf-green); }
+/* The chosen line keeps its place in the list instead of moving in */
+#wrapwrap .o_wblog_toc .o_wblog_toc_link_0.active { padding-left: 12px; }
+#wrapwrap .o_wblog_toc .o_wblog_toc_link_1.active { padding-left: 28px; }
+/* Nothing to search yet */
+#wrapwrap .website_blog .o_searchbar_form { display: none !important; }
+/* Odoo's share buttons look like ways to reach me, and the envelope opens a mail to nobody */
+#wrapwrap .s_share { display: none !important; }
+#wrapwrap .o_wblog_post_content_field { font-size: 1.0625rem; line-height: 1.7; }
+#wrapwrap .o_wblog_post_content_field h2 { font-size: 1.8rem; margin-top: 2.5rem; }
+#wrapwrap .o_wblog_post_content_field h3 { font-size: 1.3rem; margin-top: 1.75rem; }
+#wrapwrap .o_wblog_post_content_field :is(p, ul) { max-width: 38rem; }
+/* Title, picture and text start on the same line */
+@media (min-width: 992px) {
+    #wrapwrap #o_wblog_post_top #title .offset-lg-2 { margin-left: 8.33333%; }
+    #wrapwrap #o_wblog_post_top .o_wblog_post_page_cover { margin-left: calc((100% + 30px) / 12); width: calc((100% + 30px) / 2 - 30px); }
+}
+@media (max-width: 575.98px) {
+    #wrapwrap .o_wblog_post_content_field .table { font-size: .875rem; hyphens: auto; line-height: 1.5; }
+    #wrapwrap .o_wblog_post_content_field .table > * > * > * { padding-inline: 0 .5rem; }
+}
+@media (max-width: 359px) {
+    #wrapwrap .o_wblog_post_content_field .table { display: block; overflow-x: auto; }
+}
+@media (min-width: 576px) {
+    #wrapwrap code { white-space: nowrap; }
+}
+/* A post that is alone in the list gets the whole width, with the picture beside the text */
+@media (min-width: 768px) {
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child { width: 100%; }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child > .o_wblog_post {
+        column-gap: 3rem;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child > .o_wblog_post > a { grid-row: span 2; }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child > .o_wblog_post > a + div { align-self: end; }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child .o_wblog_post_cover { margin-bottom: 0 !important; }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child h2 { font-size: 1.8rem; margin-bottom: 1rem; }
+    #wrapwrap #o_wblog_posts_loop > .row > :only-child .o_wblog_teaser { font-size: 1.0625rem; line-height: 1.7; }
+}
+
+/* 3  Header and footer ------------------------------------------------------ */
+#wrapwrap header :is(.navbar, nav, .o_header_mobile), #wrapwrap header {
+    background-color: rgb(11 19 36 / .97) !important;
+    color: var(--pf-text);
+}
+#wrapwrap header { border-bottom: 1px solid var(--pf-rule); box-shadow: none !important; }
+#wrapwrap :is(header, .offcanvas) .nav-link:not(.btn, .btn-close) {
+    background: none !important;
+    color: var(--pf-text) !important;
+    font-weight: 700;
+}
+#wrapwrap :is(header, .offcanvas) .nav-link:not(.btn, .btn-close):hover { color: var(--pf-green) !important; }
+/* Odoo marks every ""/#…"" item as active on the homepage, so only real pages show it */
+#wrapwrap header .nav-link.active:not([href*=""#""]) { box-shadow: inset 0 calc(-1 * var(--pf-stroke)) 0 var(--pf-green); color: var(--pf-chalk) !important; }
+#wrapwrap header .dropdown-toggle { color: var(--pf-text) !important; }
+#wrapwrap header .o_portfolio_brand { color: var(--pf-chalk) !important; text-decoration: none; }
+#wrapwrap header .o_portfolio_brand:hover { color: var(--pf-green) !important; }
+#wrapwrap header .o_portfolio_logo { flex: none; margin-left: -.55rem; }
+#wrapwrap header .btn_cta { white-space: nowrap; }
+#wrapwrap header .o_header_mobile_buttons_wrap .btn_cta { font-size: 1rem; padding: .4rem .8rem; }
+/* The stock menu icon is a dark image: draw it in the text colour instead */
+#wrapwrap header .navbar-toggler-icon {
+    background-color: var(--pf-chalk);
+    background-image: none !important;
+    -webkit-mask: linear-gradient(#000 0 0) 50% 22% / 80% 2.5px no-repeat, linear-gradient(#000 0 0) 50% 50% / 80% 2.5px no-repeat, linear-gradient(#000 0 0) 50% 78% / 80% 2.5px no-repeat;
+    mask: linear-gradient(#000 0 0) 50% 22% / 80% 2.5px no-repeat, linear-gradient(#000 0 0) 50% 50% / 80% 2.5px no-repeat, linear-gradient(#000 0 0) 50% 78% / 80% 2.5px no-repeat;
+}
+/* Both languages side by side: the one you are reading is bold */
+header .o_header_language_selector { align-self: center; }
+#wrapwrap .js_language_selector .list-inline { margin: 0; white-space: nowrap; }
+#wrapwrap .js_language_selector .list-inline-item { color: var(--pf-soft); margin-right: .5rem; }
+#wrapwrap .js_language_selector .list-inline-item:last-child { margin-right: 0; }
+#wrapwrap .js_language_selector a.list-inline-item { color: var(--pf-text); display: inline-block; padding-block: .55rem; text-decoration: none; }
+#wrapwrap .js_language_selector a.list-inline-item:hover { color: var(--pf-chalk); text-decoration: underline; }
+#wrapwrap .js_language_selector a.list-inline-item.active { color: var(--pf-chalk); font-weight: 700; }
+#wrapwrap .offcanvas { background-color: var(--pf-desk-deep) !important; color: var(--pf-text); }
+#wrapwrap .offcanvas .btn-close { filter: invert(1) grayscale(1); opacity: .9; }
+
+#wrapwrap :is(footer, #footer, .o_footer_copyright, .o_portfolio_footer) {
+    background-color: var(--pf-desk-deep) !important;
+    color: var(--pf-soft);
+}
+#wrapwrap footer { border-top: 1px solid var(--pf-rule); }
+#wrapwrap .o_footer_copyright { border-top: 1px solid var(--pf-rule); }
+#wrapwrap .o_portfolio_footer p { margin: 0 0 .4rem; max-width: 26rem; }
+#wrapwrap .o_portfolio_footer .o_pf_footer_name { color: var(--pf-chalk); font-family: var(--pf-display); font-size: 1.15rem; font-weight: 700; }
+#wrapwrap .o_portfolio_footer ul { list-style: none; margin: 0; padding: 0; }
+#wrapwrap .o_portfolio_footer li { margin-bottom: .4rem; }
+
+/* 4  Page building blocks ---------------------------------------------------- */
+.o_portfolio { font-size: 1.0625rem; line-height: 1.6; }
+#wrapwrap :is(.container, .container-lg), #wrapwrap header .container-fluid { max-width: 1200px; }
+.o_portfolio [hidden] { display: none !important; }
+.o_portfolio p { text-wrap: pretty; }
+
+#wrapwrap .o_portfolio :is(h1, h2) {
+    font-size: clamp(1.95rem, 1.35rem + 2.3vw, 3.1rem);
+    letter-spacing: -.02em;
+    line-height: 1.08;
+    margin: 0 0 1.25rem;
+    text-wrap: balance;
+}
+#wrapwrap .o_portfolio h2.o_pf_second { font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.3rem); }
+#wrapwrap .o_portfolio h3 { font-size: 1.3rem; letter-spacing: -.005em; line-height: 1.25; margin: 0 0 .4rem; }
+
+.o_portfolio .lead { color: var(--pf-text); font-size: 1.15rem; font-weight: 400; line-height: 1.55; }
+.o_portfolio .lead strong { color: var(--pf-chalk); }
+.o_portfolio .o_pf_quiet { color: var(--pf-soft); font-size: 1rem; }
+.o_portfolio .o_pf_head { margin-bottom: 2.75rem; max-width: 45rem; }
+.o_portfolio .o_pf_head > p { max-width: 38rem; }
+.o_portfolio .o_pf_head > p:last-child { margin-bottom: 0; }
+.o_portfolio .o_pf_more { margin: 1.75rem 0 0; }
+.o_portfolio .o_pf_words { display: none; }
+.o_portfolio .o_pf_text { max-width: 42rem; }
+#wrapwrap .o_portfolio .o_pf_text h2 { font-size: 1.5rem; margin: 2.25rem 0 .6rem; }
+.o_portfolio .btn-lg { --btn-font-size: 1.0625rem; font-size: 1.0625rem; padding: .7rem 1.3rem; }
+
+/* Radio groups: a list of rows, or one row of segments */
+.o_portfolio fieldset { border: 0; margin: 0; min-width: 0; padding: 0; }
+.o_portfolio legend { color: var(--pf-soft); float: none; font-size: 1rem; line-height: 1.4; margin: 0 0 .5rem; padding: 0; width: auto; }
+.o_portfolio fieldset label {
+    align-items: baseline;
+    border-radius: 5px;
+    color: var(--pf-text);
+    cursor: pointer;
+    display: flex;
+    gap: .65rem;
+    line-height: 1.35;
+    margin: 0;
+    padding: .5rem .7rem;
+    position: relative; /* holds the hidden radio button: without this the page jumps when it gets the focus */
+}
+.o_portfolio fieldset label:hover { color: var(--pf-chalk); background: rgb(255 255 255 / .04); }
+.o_portfolio fieldset input[type=""radio""] {
+    accent-color: var(--pf-green);
+    flex: none;
+    height: 1rem;
+    margin: 0;
+    position: relative;
+    top: .13rem;
+    width: 1rem;
+}
+.o_portfolio fieldset label:has(:checked) { background: var(--pf-desk-high); color: var(--pf-chalk); font-weight: 700; }
+.o_portfolio fieldset label:has(:focus-visible) { outline: 3px solid var(--pf-amber); outline-offset: 1px; }
+.o_portfolio fieldset input:focus-visible { outline: 0; }
+
+.o_portfolio .o_pf_segment { display: flex; flex-wrap: wrap; }
+.o_portfolio .o_pf_segment legend { flex: 0 0 100%; }
+.o_portfolio .o_pf_segment label { border: 1px solid #5b6f8e; border-radius: 0; justify-content: center; margin-left: -1px; padding: .5rem 1rem; }
+.o_portfolio .o_pf_segment label:first-of-type { border-radius: 6px 0 0 6px; margin-left: 0; }
+.o_portfolio .o_pf_segment label:last-of-type { border-radius: 0 6px 6px 0; }
+.o_portfolio fieldset.o_pf_segment input[type=""radio""] { opacity: 0; position: absolute; }
+.o_portfolio .o_pf_segment label:has(:checked) { background: var(--pf-green); border-color: var(--pf-green); color: #06281a; }
+
+/* 5  Paper ------------------------------------------------------------------- */
+.o_portfolio .o_pf_paper {
+    --pf-focus: #0b5a96;
+    background: var(--pf-paper);
+    border-radius: 4px;
+    box-shadow: 0 1.75rem 4rem -1rem rgb(0 0 0 / .65);
+    color: var(--pf-ink);
+    padding: 1.25rem 1.5rem 1.4rem;
+}
+#wrapwrap .o_pf_paper .btn { font-size: 1rem; padding: .45rem .95rem; }
+#wrapwrap .o_pf_paper .btn-primary {
+    --btn-bg: var(--pf-green-ink); --btn-border-color: var(--pf-green-ink); --btn-color: #fff;
+    --btn-hover-bg: #0d4a2d; --btn-hover-border-color: #0d4a2d; --btn-hover-color: #fff;
+    --btn-active-bg: #0d4a2d; --btn-active-border-color: #0d4a2d; --btn-active-color: #fff;
+}
+#wrapwrap .o_pf_paper .btn-secondary {
+    --btn-bg: var(--pf-paper-low); --btn-border-color: var(--pf-paper-low); --btn-color: var(--pf-ink);
+    --btn-hover-bg: var(--pf-paper-rule); --btn-hover-border-color: var(--pf-paper-rule); --btn-hover-color: var(--pf-ink);
+}
+.o_portfolio .o_pf_paper table { border-collapse: collapse; width: 100%; }
+.o_portfolio .o_pf_paper :is(th, td) {
+    border-bottom: 1px solid var(--pf-paper-rule);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.35;
+    padding: .55rem .4rem;
+    vertical-align: middle;
+}
+.o_portfolio .o_pf_paper [scope=""col""] { color: var(--pf-ink-soft); font-size: .9375rem; vertical-align: bottom; }
+.o_portfolio .o_pf_paper :is(th, td):first-child { padding-left: 0; text-align: left; }
+.o_portfolio .o_pf_paper :is(th, td):last-child { padding-right: 0; }
+.o_portfolio .o_pf_paper :is(dt, dd) { font-weight: 400; margin: 0; }
+
+/* 6  Purchase order demo ------------------------------------------------------ */
+.o_portfolio .o_pf_hero { display: grid; gap: 3rem clamp(2rem, 5vw, 4.5rem); }
+#wrapwrap .o_portfolio .o_pf_hero h1, .o_portfolio .o_pf_claim {
+    font-family: var(--pf-display);
+    font-size: clamp(2.05rem, 1.5rem + 2.1vw, 2.75rem);
+    font-weight: 700;
+    letter-spacing: -.02em;
+    line-height: 1.12;
+    margin: 0;
+}
+.o_portfolio .o_pf_claim { color: var(--pf-soft); text-wrap: balance; }
+.o_portfolio .o_pf_intro .lead { margin: 1.6rem 0 1.75rem; max-width: 34rem; }
+.o_portfolio .o_pf_actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.o_portfolio .o_pf_address { margin: 1.1rem 0 0; }
+.o_portfolio .o_pf_intro .o_pf_quiet { margin: 1.1rem 0 0; max-width: 30rem; }
+
+#wrapwrap .o_portfolio h2.o_pf_try { font-size: 1.5rem; margin: 0 0 1rem; }
+.o_portfolio .o_pf_say { color: var(--pf-chalk); margin: 0 0 1rem; }
+/* With a question open the paper is at its tallest, so the note gives back its spare height */
+.o_portfolio .o_pf_order:has([data-ask]:not([hidden])) .o_pf_say { min-height: 0 !important; }
+
+.o_portfolio .o_pf_order .o_pf_paper { display: grid; position: relative; z-index: 1; }
+.o_portfolio .o_pf_doc { grid-area: 1 / 1; min-width: 0; }
+.o_portfolio .o_pf_doc.is-off { visibility: hidden; }
+/* Odoo shows the two statuses and the columns Received and Billed once the order is confirmed */
+.o_portfolio .is-rfq :is([data-field=""receipt""], [data-field=""billing""]),
+.o_portfolio .is-rfq [data-view=""order""] .o_pf_lines tr > :is(:nth-child(3), :nth-child(4)) { visibility: hidden; }
+.o_portfolio .o_pf_bar { align-items: center; display: flex; flex-wrap: wrap; gap: .75rem; justify-content: space-between; min-height: 2.6rem; }
+.o_portfolio .o_pf_buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
+.o_portfolio .o_pf_states { display: flex; list-style: none; margin: 0 0 0 auto; padding: 0; }
+.o_portfolio .o_pf_states li {
+    background: var(--pf-paper-low);
+    clip-path: polygon(0 0, calc(100% - .7rem) 0, 100% 50%, calc(100% - .7rem) 100%, 0 100%, .7rem 50%);
+    color: var(--pf-ink-soft);
+    font-size: .9375rem;
+    margin-left: -.35rem;
+    padding: .4rem 1.2rem .4rem 1.4rem;
+}
+.o_portfolio .o_pf_states li:first-child { clip-path: polygon(0 0, calc(100% - .7rem) 0, 100% 50%, calc(100% - .7rem) 100%, 0 100%); padding-left: .8rem; }
+.o_portfolio .o_pf_states li:last-child { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, .7rem 50%); padding-right: .8rem; }
+.o_portfolio .o_pf_states li.is-on { background: #bfe3cf; color: #0b3d25; font-weight: 700; }
+
+.o_portfolio .o_pf_name { font-family: var(--pf-display); font-size: 1.9rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.1; margin: 1rem 0 .8rem; }
+.o_portfolio .o_pf_fields { display: grid; gap: .4rem 1.5rem; grid-template-columns: 2fr 3fr; margin: 0 0 .9rem; }
+.o_portfolio .o_pf_fields > div { align-items: baseline; display: flex; flex-wrap: wrap; gap: 0 .6rem; }
+.o_portfolio .o_pf_fields dt { color: var(--pf-ink-soft); font-size: .9375rem; }
+.o_portfolio .o_pf_fields dd[data-when] { background: var(--pf-paper-low); border-radius: 99px; font-size: .9375rem; padding: .1rem .65rem; }
+.o_portfolio .o_pf_fields dd[data-when=""none""] { background: none; color: var(--pf-ink-soft); padding: .1rem 0; }
+.o_portfolio .o_pf_fields dd.is-part { background: #ffe1a3; color: #4f3500; }
+.o_portfolio .o_pf_fields dd.is-done { background: #bfe3cf; color: #0b3d25; }
+
+.o_portfolio .o_pf_lines :is(th, td):not(:first-child) { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
+.o_portfolio .o_pf_sums { margin: .7rem 0 0 auto; width: fit-content; }
+.o_portfolio .o_pf_sums > div { display: flex; gap: 1.5rem; justify-content: space-between; line-height: 1.6; }
+.o_portfolio .o_pf_sums dt { color: var(--pf-ink-soft); }
+.o_portfolio .o_pf_sums dd { font-variant-numeric: tabular-nums; }
+.o_portfolio .o_pf_sums .is-total { font-size: 1.2rem; font-weight: 700; }
+.o_portfolio .o_pf_sums .is-total :is(dt, dd) { color: var(--pf-ink); font-weight: 700; }
+
+.o_portfolio .o_pf_step { display: inline-flex; }
+.o_portfolio .o_pf_step :is(button, input) {
+    background: #fff;
+    border: 1px solid #6f8076;
+    border-radius: 0;
+    color: var(--pf-ink);
+    font: inherit;
+    height: 2.75rem;
+    padding: 0;
+    text-align: center;
+}
+.o_portfolio .o_pf_step button { background: var(--pf-paper-low); font-size: 1.2rem; width: 2.75rem; }
+.o_portfolio .o_pf_step button:hover { background: var(--pf-paper-rule); }
+.o_portfolio .o_pf_step button:first-child { border-radius: 6px 0 0 6px; }
+.o_portfolio .o_pf_step button:last-child { border-radius: 0 6px 6px 0; }
+.o_portfolio .o_pf_step input { -moz-appearance: textfield; appearance: textfield; border-width: 1px 0; font-weight: 700; width: 3.2rem; }
+.o_portfolio .o_pf_step input::-webkit-inner-spin-button { appearance: none; -webkit-appearance: none; margin: 0; }
+.o_portfolio .o_pf_step :focus-visible { position: relative; z-index: 1; }
+
+.o_portfolio .o_pf_ask { background: #fff; border-left: 6px solid var(--pf-amber); margin-top: 1.1rem; padding: .9rem 1.1rem 1.1rem; }
+/* While Odoo asks, the answer is the next step and not Validate */
+#wrapwrap .o_pf_paper [data-view=""receipt""]:has([data-ask]:not([hidden])) [type=""submit""] { background: var(--pf-paper-low); border-color: transparent; color: var(--pf-ink); }
+.o_portfolio .o_pf_doc > [inert] { opacity: .6; }
+.o_portfolio .o_pf_ask p { margin: 0 0 .8rem; }
+.o_portfolio .o_pf_ask .o_pf_ask_title { font-size: 1.15rem; font-weight: 700; margin-bottom: .15rem; }
+
+/* What just changed is marked, as with a highlighter */
+@keyframes pf-mark { from { background-color: #ffd87a; } }
+.o_portfolio .is-new { animation: pf-mark 1.8s ease-out; }
+
+/* The documents an order leaves behind, joined to it by a line */
+.o_portfolio .o_pf_trail { display: grid; gap: 0 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); list-style: none; margin: 0; padding: 0 1.5rem; }
+.o_portfolio .o_pf_trail > li { color: var(--pf-soft); min-height: 7.6rem; padding-top: 2.1rem; position: relative; }
+.o_portfolio .o_pf_trail > li::before {
+    background: var(--pf-rule);
+    content: """";
+    height: 1.7rem;
+    left: 1.1rem;
+    position: absolute;
+    top: 0;
+    width: var(--pf-stroke);
+}
+.o_portfolio .o_pf_trail > li.is-made::before { animation: pf-draw .3s ease-out; background: var(--pf-green); transform-origin: top; }
+.o_portfolio .o_pf_trail > li.is-made { color: var(--pf-chalk); }
+@keyframes pf-draw { from { transform: scaleY(0); } }
+.o_portfolio .o_pf_slip {
+    --edge: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% 0 / 10px calc(100% - 1px) repeat-x;
+    animation: pf-print .45s .15s cubic-bezier(.2, .7, .3, 1) both;
+    background: var(--pf-paper);
+    color: var(--pf-ink);
+    font-size: .9375rem;
+    line-height: 1.35;
+    margin-top: .35rem;
+    -webkit-mask: var(--edge);
+    mask: var(--edge);
+    padding: .55rem .7rem .95rem;
+}
+@keyframes pf-print { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+.o_portfolio .o_pf_slip p { margin: 0; }
+.o_portfolio .o_pf_slip p:first-child { font-weight: 700; overflow-wrap: anywhere; }
+.o_portfolio .o_pf_slip p + p { color: var(--pf-ink-soft); }
+
+.o_portfolio .o_pf_notes { margin: 1.5rem 0 0; padding-left: 1.4rem; }
+.o_portfolio .o_pf_notes li { margin-bottom: .5rem; }
+.o_portfolio .o_pf_notes [data-extra] { display: none; }
+.o_portfolio .is-live .o_pf_notes { display: none; }
+.o_portfolio [data-pf=""order""]:not(.is-live) :is(.o_pf_buttons, .o_pf_trail) { display: none; }
+/* The script is on its way (see ""early"" in layout.xml): take the space it will need, so nothing jumps */
+.o_pf_js .o_portfolio .o_pf_order .o_pf_notes { display: none; }
+.o_pf_js .o_portfolio [data-pf=""order""]:not(.is-live) .o_pf_buttons { display: flex; }
+.o_pf_js .o_portfolio [data-pf=""order""]:not(.is-live) .o_pf_trail { display: grid; }
+.o_pf_js .o_portfolio .o_pf_say { min-height: 3lh; }
+.o_pf_js .o_portfolio [data-pf=""access""]:not(.is-live) .o_pf_pick { display: grid; }
+.o_pf_js .o_portfolio .o_pf_sessions:not(.is-live) fieldset { display: flex; }
+.o_pf_js .o_portfolio .o_pf_sessions:not(.is-live) tr[data-topic]:not([data-topic=""odoo""]) { display: none; }
+
+.o_portfolio .o_pf_end { color: var(--pf-chalk); margin: 1.25rem 0 1.5rem; }
+.o_portfolio .o_pf_real { align-items: baseline; color: var(--pf-soft); display: flex; flex-wrap: wrap; font-size: 1rem; gap: .2rem .9rem; margin-top: 1.5rem; }
+.o_portfolio .o_pf_real p { margin: 0; }
+.o_portfolio .o_pf_real ul { display: flex; flex-wrap: wrap; gap: .2rem .9rem; list-style: none; margin: 0; padding: 0; }
+
+/* 7  Access list demo ---------------------------------------------------------- */
+.o_portfolio .o_pf_access { display: grid; gap: 2.5rem clamp(2rem, 4vw, 4rem); }
+.o_portfolio .o_pf_pick { display: grid; gap: 1.6rem; align-content: start; }
+.o_portfolio .o_pf_verdict { margin-bottom: 1.4rem; min-height: 7.2rem; }
+.o_portfolio .o_pf_answer { scroll-margin-bottom: 6rem; color: var(--pf-green); font-family: var(--pf-display); font-size: clamp(1.45rem, 1.2rem + 1vw, 1.9rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; margin: 0 0 .4rem; }
+.o_portfolio .o_pf_verdict.is-no .o_pf_answer { color: var(--pf-red); }
+.o_portfolio .o_pf_why { margin: 0; max-width: 38rem; }
+.o_portfolio .o_pf_access .o_pf_paper { padding: .9rem 0 .6rem; }
+.o_portfolio .o_pf_list caption { caption-side: top; color: var(--pf-ink-soft); padding: 0 1.25rem .4rem; text-wrap: balance; }
+.o_portfolio .o_pf_list :is(th, td):first-child { border-left: 6px solid transparent; padding-left: calc(1.25rem - 6px); }
+.o_portfolio .o_pf_list :is(th, td):last-child { padding-right: 1.25rem; }
+.o_portfolio .o_pf_list tbody tr:last-child > * { border-bottom: 0; }
+.o_portfolio .o_pf_list tbody { color: var(--pf-ink-soft); }
+.o_portfolio .o_pf_list :is(th[aria-label], td[data-op]) { text-align: center; width: 2.5rem; }
+.o_portfolio .o_pf_list tr[data-ops*=""c""] td[data-op=""c""]::before,
+.o_portfolio .o_pf_list tr[data-ops*=""r""] td[data-op=""r""]::before,
+.o_portfolio .o_pf_list tr[data-ops*=""u""] td[data-op=""u""]::before,
+.o_portfolio .o_pf_list tr[data-ops*=""d""] td[data-op=""d""]::before { content: ""✓""; font-weight: 700; }
+.o_portfolio .o_pf_list td:last-child::before { background: currentColor; border-radius: 50%; content: """"; display: inline-block; height: .6rem; margin-right: .45rem; width: .6rem; }
+.o_portfolio .o_pf_list .is-permission::before { color: #23935d; }
+.o_portfolio .o_pf_list .is-restriction::before { color: var(--pf-red-ink); }
+.o_portfolio .o_pf_list td:last-child { white-space: nowrap; }
+/* Lines about this person come forward; the one that decides is marked */
+.o_portfolio .o_pf_list tr.is-mine { background: #fff; color: var(--pf-ink); }
+.o_portfolio .o_pf_list tr.is-mine th { font-weight: 700; }
+.o_portfolio .o_pf_list tr.is-yes th { border-left-color: #23935d; }
+.o_portfolio .o_pf_list tr.is-yes td.is-asked { background: #bfe3cf; color: #0b3d25; }
+.o_portfolio .o_pf_list tr.is-no th { border-left-color: var(--pf-red-ink); }
+.o_portfolio .o_pf_list tr.is-no td.is-asked { background: #f9cfca; color: #7a140e; }
+.o_portfolio .o_pf_list th.is-asked { background: linear-gradient(var(--pf-ink), var(--pf-ink)) 50% 100% / 100% 3px no-repeat; color: var(--pf-ink); font-weight: 700; }
+.o_portfolio [data-pf=""access""]:not(.is-live) .o_pf_pick { display: none; }
+
+/* 8  Homepage sections ----------------------------------------------------------- */
+/* Questions and answers */
+.o_portfolio .o_pf_qa { border-top: 1px solid var(--pf-rule); display: grid; gap: .4rem 3rem; padding: 1.4rem 0; }
+.o_portfolio .o_pf_qa p { margin: 0; max-width: 38rem; }
+.o_portfolio .o_pf_qa p + p { margin-top: .6rem; }
+.o_portfolio .o_pf_map p + p { margin-top: 0; }
+
+/* A line with stops, drawn at the logo's line weight */
+.o_portfolio .o_pf_map { --gap: 1.25rem; display: grid; margin-top: 1.75rem; }
+.o_portfolio .o_pf_node { padding: 0 0 1.4rem 1.9rem; position: relative; }
+.o_portfolio .o_pf_node::before { background: var(--pf-green); content: """"; inset: .5rem auto -.5rem .42rem; position: absolute; width: var(--pf-stroke); }
+.o_portfolio .o_pf_node::after { background: #0e1930; border: var(--pf-stroke) solid var(--pf-green); content: """"; height: 1rem; left: 0; position: absolute; top: .3rem; width: 1rem; }
+.o_portfolio .o_pf_node.is-odoo::after { background: var(--pf-green); }
+.o_portfolio .o_pf_zone > .o_pf_node:last-child { padding-bottom: 0; }
+.o_portfolio .o_pf_zone > .o_pf_node:last-child::before { display: none; }
+.o_portfolio .o_pf_node p { font-size: 1rem; line-height: 1.4; }
+.o_portfolio .o_pf_node p:first-child { color: var(--pf-chalk); font-weight: 700; }
+.o_portfolio .o_pf_zone { background: rgb(255 255 255 / .05); border-radius: 4px; margin: 0 -.75rem; padding: 1rem .75rem; }
+.o_portfolio .o_pf_zone > p { color: var(--pf-soft); font-size: 1rem; margin-bottom: .7rem; }
+
+/* About and jobs */
+.o_portfolio .o_pf_about { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); }
+.o_portfolio .o_pf_about p { max-width: 38rem; }
+.o_portfolio .o_pf_photo { aspect-ratio: 4 / 5; border-radius: 4px; max-width: 22rem; object-fit: cover; width: 100%; }
+.o_portfolio .o_pf_about + .o_pf_second { margin-top: 4rem !important; }
+.o_portfolio .o_pf_jobs { list-style: none; margin: 2rem 0 0; padding: 0; }
+.o_portfolio .o_pf_jobs > li { padding: 0 0 2.1rem 2.1rem; position: relative; }
+.o_portfolio .o_pf_jobs > li::before { background: var(--pf-rule); content: """"; inset: .5rem auto -.5rem .42rem; position: absolute; width: var(--pf-stroke); }
+.o_portfolio .o_pf_jobs > li:last-child::before { display: none; }
+.o_portfolio .o_pf_jobs > li::after { background: #0e1930; border: var(--pf-stroke) solid var(--pf-green); content: """"; height: 1rem; left: 0; position: absolute; top: .32rem; width: 1rem; }
+.o_portfolio .o_pf_jobs p { margin: 0; max-width: 38rem; }
+.o_portfolio .o_pf_when { color: var(--pf-soft); font-variant-numeric: tabular-nums; }
+.o_portfolio .o_pf_jobs .o_pf_where { color: var(--pf-soft); margin-bottom: .5rem; }
+
+/* Thesis pictures */
+.o_portfolio .o_pf_faces { align-content: start; display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1rem 0 .75rem; max-width: 40rem; }
+.o_portfolio .o_pf_faces figure { margin: 0; }
+.o_portfolio .o_pf_faces figcaption { color: var(--pf-soft); display: flex; flex-direction: column-reverse; font-size: 1rem; line-height: 1.35; margin-top: .6rem; }
+.o_portfolio .o_pf_faces strong { color: var(--pf-chalk); font-family: var(--pf-display); font-size: clamp(1.5rem, 1.2rem + 1.2vw, 1.9rem); font-weight: 700; line-height: 1.2; }
+.o_portfolio .o_pf_faces .is-lora strong { color: var(--pf-green); }
+/* A part of a picture. In its own pixels: --w the width of the picture, --x and --y where the part
+   begins, --s how wide the part is. --h is the height of the part for each pixel of its width.
+   Here each picture is one half of a screenshot from the evaluation tool */
+.o_portfolio .o_pf_crop { --h: 1; --w: 1200; aspect-ratio: 1 / var(--h); border-radius: 4px; overflow: hidden; position: relative; }
+.o_portfolio .o_pf_crop img { height: auto; left: calc(-100% * var(--x) / var(--s)); max-width: none; position: absolute; top: calc(-100% * var(--y) / var(--s) / var(--h)); width: calc(100% * var(--w) / var(--s)); }
+.o_portfolio .is-t1-photo { --x: 29; --y: 229; --s: 537; }
+.o_portfolio .is-t1-prompt { --x: 632; --y: 229; --s: 537; }
+.o_portfolio .is-t1-lora { --x: 634; --y: 214; --s: 534; }
+
+/* Projects */
+.o_portfolio .o_pf_project { border-top: 1px solid var(--pf-rule); display: grid; gap: .35rem 3rem; padding: 1.4rem 0; }
+.o_portfolio .o_pf_project p { margin: 0; max-width: 38rem; }
+.o_portfolio .o_pf_stack { color: var(--pf-soft); }
+.o_portfolio .o_pf_project > a { justify-self: start; }
+
+/* Skills and studies */
+.o_portfolio .o_pf_two { display: grid; gap: 3.5rem clamp(2rem, 6vw, 5.5rem); }
+.o_portfolio .o_pf_skills { margin: 0; }
+.o_portfolio .o_pf_skills > div { margin-bottom: 1.15rem; }
+.o_portfolio .o_pf_skills dt { color: var(--pf-chalk); font-weight: 700; }
+.o_portfolio .o_pf_skills dd { margin: 0; }
+.o_portfolio .o_pf_degree { margin-bottom: 1.6rem; }
+.o_portfolio .o_pf_degree p { margin: 0; }
+.o_portfolio .o_pf_plain { margin: 0; padding-left: 1.1rem; }
+.o_portfolio .o_pf_plain li { margin-bottom: .35rem; }
+
+/* Contact */
+.o_portfolio .o_pf_mail { align-items: center; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin: 2.25rem 0 1.75rem; }
+#wrapwrap .o_portfolio .o_pf_mail a { font-family: var(--pf-display); font-size: clamp(1.3rem, .7rem + 2.7vw, 2.6rem); font-weight: 700; letter-spacing: -.015em; line-height: 1.2; text-decoration-thickness: 2px; }
+.o_portfolio .o_pf_mail p { color: var(--pf-green); margin: 0; }
+.o_portfolio .o_pf_links { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; list-style: none; margin: 0; padding: 0; }
+
+/* 9  Training page ------------------------------------------------------------------ */
+.o_portfolio .o_pf_deck { border-top: 1px solid var(--pf-rule); display: grid; gap: 1.75rem 3rem; padding: 2rem 0 3rem; }
+.o_portfolio .o_pf_deck:last-child { padding-bottom: 0; }
+.o_portfolio .o_pf_deck.is-text { row-gap: 0; }
+.o_portfolio .o_pf_deck p { margin: 0 0 .9rem; }
+.o_portfolio .o_pf_deck h3 { font-size: 1.5rem; }
+.o_portfolio .o_pf_shots { display: grid; gap: 1.75rem 1.5rem; list-style: none; margin: 0; padding: 0; }
+.o_portfolio .o_pf_shots .o_pf_crop { --h: .5625; --w: 1600; background: #fff; margin-bottom: .6rem; }
+#wrapwrap .o_portfolio .o_pf_shots a { color: var(--pf-text); display: block; font-size: 1rem; line-height: 1.35; text-decoration: none; }
+#wrapwrap .o_portfolio .o_pf_shots a:hover { color: var(--pf-green); text-decoration: underline; }
+
+.o_portfolio .o_pf_sessions fieldset { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 1.5rem; }
+.o_portfolio .o_pf_sessions legend { flex: 0 0 100%; margin-bottom: .1rem; }
+.o_portfolio .o_pf_sessions fieldset label { border: 1px solid #5b6f8e; border-radius: 6px; padding: .45rem .85rem; }
+.o_portfolio .o_pf_sessions fieldset label:has(:checked) { background: var(--pf-green); border-color: var(--pf-green); color: #06281a; font-weight: 400; }
+.o_portfolio .o_pf_sessions fieldset input[type=""radio""] { opacity: 0; position: absolute; }
+.o_portfolio .o_pf_sessions:not(.is-live) fieldset { display: none; }
+.o_portfolio .o_pf_sessions table { border-collapse: collapse; width: 100%; }
+.o_portfolio .o_pf_sessions :is(th, td) { border-bottom: 1px solid var(--pf-rule); font-weight: 400; line-height: 1.45; padding: .9rem 1.5rem .9rem 0; text-align: left; vertical-align: top; }
+.o_portfolio .o_pf_sessions [scope=""col""] { color: var(--pf-soft); padding-bottom: .5rem; }
+.o_portfolio .o_pf_sessions p { margin: 0; }
+.o_portfolio .o_pf_sessions th p:first-child { color: var(--pf-chalk); font-weight: 700; }
+.o_portfolio .o_pf_sessions th p + p, .o_portfolio .o_pf_sessions time { color: var(--pf-soft); }
+.o_portfolio .o_pf_sessions time { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.o_portfolio .o_pf_n { color: var(--pf-soft); font-variant-numeric: tabular-nums; }
+
+/* 10  Lightbox ------------------------------------------------------------------------ */
+/* As high as the window, with the buttons at the bottom: they stay under the pointer while the pictures change */
+.o_pf_lightbox { background: transparent; border: 0; color: #fff; height: 100vh; height: 100dvh; max-height: none; max-width: none; padding: 6px; width: min(96vw, 1500px); }
+.o_pf_lightbox[open] { display: flex; flex-direction: column; }
+html:has(.o_pf_lightbox[open]) { overflow: hidden; }
+.o_pf_lightbox::backdrop { background: #040810; }
+.o_pf_lightbox figure { display: flex; flex: 1 1 auto; flex-direction: column; justify-content: center; margin: 0; min-height: 0; }
+.o_pf_lightbox img { background: #fff; border-radius: 4px; display: block; height: auto; margin: 0 auto; max-height: calc(100vh - 9rem); max-width: 100%; width: auto; }
+.o_pf_lightbox figcaption { font-size: 1.0625rem; line-height: 1.45; margin: .9rem auto 0; max-width: 50rem; min-height: 3em; text-align: center; }
+.o_pf_lightbox .o_pf_swipe { color: var(--pf-soft); display: none; margin: 0; text-align: center; }
+.o_pf_lightbox nav { display: flex; flex: none; gap: .75rem; justify-content: center; padding: .5rem 0 1rem; }
+.o_pf_lightbox button { background: transparent; border: 1px solid #6b7f9e; border-radius: 6px; color: #fff; font: 700 1rem var(--pf-sans); min-height: 2.75rem; padding: .4rem 1.1rem; }
+.o_pf_lightbox button:hover { background: rgb(255 255 255 / .12); border-color: #fff; }
+.o_pf_lightbox button:focus-visible { outline: 3px solid var(--pf-amber); outline-offset: 2px; }
+
+/* Wider screens ------------------------------------------------------------------------ */
+@media (max-width: 639px) {
+    .o_portfolio .o_pf_photo { aspect-ratio: 1; max-width: none; object-position: 50% 100%; }
+}
+/* On an upright phone a whole screenshot is too small to read, so it keeps its height and is swiped sideways */
+@media (max-width: 767px) and (orientation: portrait) {
+    .o_pf_lightbox figure { overflow-x: auto; }
+    .o_pf_lightbox img { align-self: flex-start; flex: none; margin: 0; max-height: calc(100dvh - 14rem); max-width: none; }
+    .o_pf_lightbox .o_pf_swipe:not([hidden]) { display: block; }
+    .o_pf_lightbox figcaption { left: 0; margin-inline: 0; position: sticky; width: 100%; }
+}
+/* Presentations as short blocks on narrow screens, and the heading before the photo */
+@media (max-width: 767px) {
+    .o_portfolio .o_pf_photo { order: 1; }
+    .o_portfolio .o_pf_sessions :is(table, tbody) { display: block; }
+    .o_portfolio .o_pf_sessions tr { border-bottom: 1px solid var(--pf-rule); display: grid; gap: .3rem 1.5rem; grid-template-columns: auto 1fr; padding: 1rem 0; }
+    .o_portfolio .o_pf_sessions tr:has(> [scope=""col""]) { display: none; }
+    .o_portfolio .o_pf_sessions :is(th, td) { border: 0; padding: 0; }
+    .o_portfolio .o_pf_sessions tr > :is(th, td:nth-child(2)) { grid-column: 1 / -1; }
+    .o_portfolio .o_pf_n { column-gap: .3rem; display: flex; }
+}
+@media (min-width: 576px) {
+    .o_portfolio .o_pf_shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 768px) {
+    .o_portfolio .o_pf_n div + div { clip-path: inset(50%); position: absolute; }
+    .o_portfolio .o_pf_sessions [scope=""row""] { width: 27%; }
+    .o_portfolio .o_pf_qa { grid-template-columns: 4fr 7fr; }
+    .o_portfolio .o_pf_about { grid-template-columns: 4fr 7fr; }
+    .o_portfolio .o_pf_jobs > li { display: grid; gap: 0 3rem; grid-template-columns: 9.5rem 1fr; }
+    .o_portfolio .o_pf_project { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); }
+    .o_portfolio .o_pf_project h3 { grid-row: span 3; }
+    .o_portfolio .o_pf_project > :not(h3) { grid-column: 2; }
+    .o_portfolio .o_pf_two { grid-template-columns: 7fr 5fr; }
+}
+@media (min-width: 992px) {
+    .o_portfolio .o_pf_deck { grid-template-columns: 4fr 7fr; }
+    .o_portfolio .o_pf_hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+    .o_portfolio .o_pf_intro { padding-top: .35rem; }
+    .o_portfolio .o_pf_access.is-live, .o_pf_js .o_portfolio .o_pf_access { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); }
+    .o_portfolio .o_pf_access .o_pf_segment { display: grid; grid-template-columns: 1fr 1fr; }
+    .o_portfolio .o_pf_access .o_pf_segment label { margin: 0 0 -1px -1px; }
+    .o_portfolio .o_pf_access .o_pf_segment label:nth-of-type(1) { border-radius: 6px 0 0 0; }
+    .o_portfolio .o_pf_access .o_pf_segment label:nth-of-type(2) { border-radius: 0 6px 0 0; }
+    .o_portfolio .o_pf_access .o_pf_segment label:nth-of-type(3) { border-radius: 0 0 0 6px; }
+    .o_portfolio .o_pf_access .o_pf_segment label:nth-of-type(4) { border-radius: 0 0 6px 0; }
+    .o_portfolio .o_pf_map { grid-template-columns: 1fr 3.4fr; }
+    .o_portfolio .o_pf_zone { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 2.9rem 1rem 1rem; position: relative; }
+    .o_portfolio .o_pf_zone > p { margin: 0; position: absolute; right: 1rem; top: .7rem; }
+    .o_portfolio .o_pf_node, .o_portfolio .o_pf_zone > .o_pf_node:last-child { padding: 1.7rem 1.1rem 0 0; }
+    .o_portfolio .o_pf_node::before { height: var(--pf-stroke); inset: .39rem 0 auto 1rem; width: auto; }
+    .o_portfolio .o_pf_node::after { top: 0; }
+    .o_portfolio .o_pf_map > .o_pf_node { margin-top: 2.9rem; }
+    .o_portfolio .o_pf_map > .o_pf_node::before { right: -1rem; }
+}
+
+/* Stacked layout: a compact picker, so the answer stays in view */
+@media (max-width: 991px) {
+    .o_portfolio .o_pf_access { gap: 2rem; }
+    .o_portfolio .o_pf_pick { gap: 1.1rem; }
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) legend { flex: 0 0 100%; margin-bottom: .1rem; }
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) label { border: 1px solid #5b6f8e; border-radius: 6px; font-weight: 400; padding: .45rem .75rem; }
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) label:has(:checked) { background: var(--pf-green); border-color: var(--pf-green); color: #06281a; }
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) input[type=""radio""] { opacity: 0; position: absolute; }
+    .o_portfolio .o_pf_pick .o_pf_segment label { font-weight: 400; }
+    .o_portfolio .o_pf_verdict { min-height: 0; }
+}
+
+@media (max-width: 575px) {
+    .o_portfolio section { padding-bottom: 56px !important; padding-top: 56px !important; }
+    .o_portfolio .s_portfolio_hero { padding-top: 36px !important; }
+    .o_portfolio .o_pf_paper { padding: 1rem 1rem 1.1rem; }
+    .o_portfolio .o_pf_order .o_pf_paper { margin-left: -.25rem; margin-right: -.25rem; }
+    .o_portfolio .o_pf_wide { display: none; }
+    .o_portfolio .o_pf_fields { gap: .4rem 1rem; grid-template-columns: 1fr 1fr; }
+    .o_portfolio [data-view=""order""] .o_pf_fields { grid-auto-flow: dense; }
+    .o_portfolio .o_pf_fields [data-field] { grid-column: 1 / -1; }
+    .o_portfolio .o_pf_fields > div:not([data-field]) dt { flex: 0 0 100%; }
+    .o_portfolio .is-rfq [data-field] { display: none; }
+    /* A request has no Received and Billed yet, which leaves room for the amounts */
+    .o_portfolio .is-rfq [data-view=""order""] .o_pf_lines tr > :is(:nth-child(3), :nth-child(4)) { display: none; }
+    .o_portfolio .is-rfq [data-view=""order""] .o_pf_wide { display: table-cell; }
+    .o_portfolio .o_pf_lines [scope=""col""]:not(:first-child) { white-space: normal; }
+    .o_portfolio .o_pf_states { margin: 0; order: -1; width: 100%; }
+    .o_portfolio .o_pf_states li { flex: auto; }
+    .o_portfolio .o_pf_states li:first-child { margin-left: 0; }
+    .o_portfolio .o_pf_name { font-size: 1.6rem; }
+    .o_portfolio .o_pf_trail { gap: 0 .6rem; padding: 0 .5rem; }
+    /* Access lines: name and ticks first, type and condition below */
+    .o_portfolio .o_pf_list, .o_portfolio .o_pf_list :is(caption, thead, tbody) { display: block; }
+    .o_portfolio .o_pf_list caption { padding: 0 1rem .5rem; }
+    .o_portfolio .o_pf_list tr {
+        align-items: baseline;
+        border-bottom: 1px solid var(--pf-paper-rule);
+        border-left: 6px solid transparent;
+        display: grid;
+        grid-template-columns: auto 1fr repeat(4, 1.9rem);
+        padding: .5rem .6rem .5rem calc(1rem - 6px);
+    }
+    .o_portfolio .o_pf_list tbody tr:last-child { border-bottom: 0; }
+    .o_portfolio .o_pf_list tr :is(th, td) { border: 0; padding: .15rem 0; }
+    .o_portfolio .o_pf_list :is(th[aria-label], td[data-op]) { width: auto; }
+    .o_portfolio .o_pf_list tr > :first-child { border: 0; grid-column: 1 / 3; padding-left: 0; }
+    .o_portfolio .o_pf_list [scope=""col""]:nth-child(n + 6), .o_portfolio .o_pf_list td:empty:not([data-op]) { display: none; }
+    .o_portfolio .o_pf_list tbody td:last-child { grid-column: 1; grid-row: 2; margin-right: 1rem; }
+    .o_portfolio .o_pf_list tbody td:nth-child(6) { grid-column: 2 / -1; grid-row: 2; }
+    .o_portfolio .o_pf_list tr.is-yes { border-left-color: #23935d; }
+    .o_portfolio .o_pf_list tr.is-no { border-left-color: var(--pf-red-ink); }
+    .o_portfolio .o_pf_slip { font-size: .875rem; padding: .5rem .45rem .9rem; }
+}
+@media (max-width: 374px) {
+    .o_portfolio .o_pf_step button { width: 2.25rem; }
+}
+@media (max-width: 359px) {
+    .o_portfolio .o_pf_paper :is(th, td) { padding-left: .2rem; padding-right: .2rem; }
+    .o_portfolio .o_pf_lines [scope=""col""] { font-size: .8125rem; }
+}
+
+/* Browsers without :has() cannot colour the chosen button, so they show the plain radio buttons */
+@supports not selector(:has(*)) {
+    .o_portfolio fieldset.o_pf_segment input[type=""radio""],
+    .o_portfolio .o_pf_sessions fieldset input[type=""radio""],
+    .o_portfolio .o_pf_pick fieldset:not(.o_pf_segment) input[type=""radio""] { opacity: 1; position: relative; }
+}
+
+/* Windows' high contrast mode takes the background away, which marks the chosen button */
+@media (forced-colors: active) {
+    .o_portfolio label:has(:checked) { forced-color-adjust: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_portfolio *, .o_portfolio *::before { animation: none !important; transition: none !important; }
+}
+
+/* 11  Print ---------------------------------------------------------------- */
+/* Dark ink on white, without the parts that only work with a click */
+@media print {
+    :root {
+        --pf-desk: #fff; --pf-desk-deep: #fff; --pf-desk-high: #fff; --pf-rule: #c8d3ca;
+        --pf-chalk: #12211a; --pf-text: #12211a; --pf-soft: #46574d; --pf-green: #14663f;
+    }
+    html { color-scheme: light; font-size: 80%; }
+    #wrapwrap :is(.o_cc2, .o_cc3) { background: none !important; }
+    #wrapwrap :is(code, pre) { border-color: var(--pf-rule); color: var(--pf-chalk); }
+    #wrapwrap > :is(header, footer), #wrapwrap :is(.o_wblog_post_page_cover, .o_wblog_toc),
+    .o_portfolio :is(.btn, .o_pf_buttons, .o_pf_sessions fieldset, .o_pf_pick label:not(:has(:checked))) { display: none !important; }
+    #wrapwrap .o_portfolio section { padding-bottom: 1rem !important; padding-top: 1rem !important; }
+    .o_portfolio .o_pf_paper { border: 1px solid var(--pf-rule); box-shadow: none; }
+    #wrapwrap :is(h1, h2, h3, dt) { break-after: avoid; }
+    #wrapwrap :is(.o_pf_paper, .o_pf_map, li, tr, figure, pre) { break-inside: avoid; }
+    .o_pf_lightbox { display: none !important; }
+    /* On paper there is no topic to choose, so the list is whole */
+    .o_portfolio .o_pf_sessions tr[hidden] { display: table-row !important; }
+    .o_portfolio :is(.o_pf_sessions > [aria-live], .o_pf_head:has(+ .o_pf_sessions) p) { display: none !important; }
+}
+@media print and (max-width: 767px) {
+    .o_portfolio .o_pf_sessions tr[hidden] { display: grid !important; }
+}
+</style>
+","<script id=""portfolio-js"">
+/* Portfolio interactions: the purchase order, the access list, the session filter, the
+ * screenshot viewer, the contents list of a note and the contact button in the phone header.
+ *
+ * No framework and no imports, so the same file runs from the module's asset bundle and
+ * as body code on Odoo Online. All wording lives in the pages (editable, translatable);
+ * this script only shows, hides, counts and formats.
+ */
+(() => {
+    ""use strict"";
+
+    // The website builder shows the page in a frame and saves what it finds there,
+    // so leave the markup untouched when the page is open in the backend.
+    const inBuilder = (() => {
+        try {
+            return window.self !== window.top && !!window.top.document.querySelector("".o_website_preview, .o_web_client"");
+        } catch {
+            return false;
+        }
+    })();
+    if (inBuilder) {
+        return;
+    }
+
+    const finnish = (document.documentElement.lang || ""en"").toLowerCase().startsWith(""fi"");
+    const locale = finnish ? ""fi-FI"" : ""en-GB"";
+    const one = (selector, root = document) => root.querySelector(selector);
+    const all = (selector, root = document) => [...root.querySelectorAll(selector)];
+    const texts = (attribute, root) =>
+        Object.fromEntries(all(`[data-${attribute}]`, root).map((el) => [el.dataset[attribute], el.textContent.trim()]));
+    const element = (tag, className, text) => {
+        const el = document.createElement(tag);
+        if (className) el.className = className;
+        if (text !== undefined) el.textContent = text;
+        return el;
+    };
+    const dollars = new Intl.NumberFormat(finnish ? ""fi-FI"" : ""en-US"", { style: ""currency"", currency: ""USD"" });
+    const lists = new Intl.ListFormat(locale); // ""A, B and C""
+    // ""2021-07-16"" or, when only the month is known, ""2021-07""
+    const shortDate = (value) =>
+        new Date(`${value.padEnd(10, ""-01"")}T12:00`).toLocaleDateString(locale, value.length > 7 ? { day: ""numeric"", month: ""short"", year: ""numeric"" } : { month: ""long"", year: ""numeric"" });
+
+    // When a visitor comes back to the page, the browser restores their choices after this script has run
+    const restored = (root, update) =>
+        window.addEventListener(""pageshow"", () => one(""input:checked:not([checked])"", root) && update());
+
+    /* Purchase order --------------------------------------------------------------
+     * The two statuses are worked out the way Odoo 20 does it:
+     *   receipt_status  purchase_stock, purchase.order._compute_receipt_status
+     *   invoice_status  purchase, purchase.order._get_invoiced (bill what was received)
+     * An uploaded bill starts as a draft for everything that was received and not billed yet.
+     * As in Odoo, ""Upload Bill"" is there on every confirmed order, also when there is nothing to bill.
+     */
+    function order(root) {
+        const views = { order: one('[data-view=""order""]', root), receipt: one('[data-view=""receipt""]', root) };
+        const lines = all(""[data-line]"", root).map((row) => ({
+            id: row.dataset.line,
+            row,
+            ordered: Number(row.dataset.qty),
+            price: Number(row.dataset.price),
+        }));
+        const notes = texts(""note"", root);
+        const words = texts(""w"", root);
+        const say = one("".o_pf_say"", root);
+        const ask = one(""[data-ask]"", root);
+        const button = (name) => one(`[data-do=""${name}""]`, root);
+        const input = (id) => one(`input[name=""${id}""]`, views.receipt);
+        const FIRST_DELIVERY = { screens: 12, flipovers: 10 };
+        const firstReceipt = Number(one(""[data-receipt-name]"", root).textContent.split(""/"").pop());
+        const sum = (list) => list.reduce((total, value) => total + value, 0);
+        const count = (qty) => sum(Object.values(qty));
+
+        let confirmed, receipts, bills, view;
+
+        const received = (id) => sum(receipts.filter((r) => r.done).map((r) => r.qty[id] || 0));
+        const billed = (id) => sum(bills.map((b) => b.qty[id] || 0));
+        const openReceipt = () => receipts.find((r) => !r.done);
+        // The note for the open receipt. The story of the 12 screens only fits until you change the numbers
+        const counting = () => {
+            const { typed } = openReceipt();
+            if (receipts.length > 1) return ""receivingrest"";
+            return typed && lines.some(({ id }) => typed[id] !== FIRST_DELIVERY[id]) ? ""again"" : ""receiving"";
+        };
+
+        function receiptStatus() {
+            if (!receipts.length) return ""none"";
+            const done = receipts.filter((r) => r.done).length;
+            return done === receipts.length ? ""full"" : done ? ""partial"" : ""pending"";
+        }
+        function billingStatus() {
+            if (!confirmed) return ""no"";
+            if (lines.some((line) => received(line.id) - billed(line.id) !== 0)) return ""to invoice"";
+            return bills.length ? ""invoiced"" : ""no"";
+        }
+
+        function addReceipt(demand) {
+            const number = String(firstReceipt + receipts.length).padStart(5, ""0"");
+            receipts.push({ name: `WH/IN/${number}`, demand, qty: {}, done: false });
+        }
+        function addBill() {
+            const qty = Object.fromEntries(lines.map((line) => [line.id, received(line.id) - billed(line.id)]));
+            const untaxed = sum(lines.map((line) => qty[line.id] * line.price));
+            bills.push({ qty, total: Math.round(untaxed * 115) / 100 });
+        }
+
+        const mark = (el) => {
+            el.classList.remove(""is-new"");
+            void el.offsetWidth; // restart the animation
+            el.classList.add(""is-new"");
+        };
+        function setText(el, value) {
+            if (el.textContent !== String(value)) {
+                el.textContent = value;
+                mark(el);
+            }
+        }
+        function setStatus(field, value) {
+            for (const el of all(`[data-field=""${field}""] [data-when]`, root)) {
+                const show = el.dataset.when === value;
+                if (show && el.hidden) mark(el);
+                el.hidden = !show;
+            }
+        }
+        function setSlips(slot, documents) {
+            const holder = one(`[data-slot=""${slot}""]`, root);
+            const slips = all("".o_pf_slip"", holder);
+            slips.slice(documents.length).forEach((slip) => slip.remove());
+            documents.forEach(([name, detail], index) => {
+                let slip = slips[index];
+                if (!slip) {
+                    slip = element(""div"", ""o_pf_slip"");
+                    slip.append(element(""p""), element(""p""));
+                    holder.append(slip);
+                }
+                slip.children[0].textContent = name.replaceAll(""/"", ""/\u200b""); // may wrap after a slash
+                slip.children[1].textContent = detail;
+            });
+            holder.classList.toggle(""is-made"", documents.length > 0);
+        }
+
+        function render() {
+            const open = openReceipt();
+            const billing = billingStatus();
+            const finished = confirmed && !open && billing === ""invoiced"";
+            root.classList.toggle(""is-rfq"", !confirmed);
+            for (const part of views.receipt.children) part.inert = part !== ask && !ask.hidden; // as behind Odoo's own dialog
+            for (const [name, el] of Object.entries(views)) el.classList.toggle(""is-off"", name !== view);
+            for (const el of all(""[data-state]"", root)) {
+                const on = (el.dataset.state === ""purchase"") === confirmed;
+                el.classList.toggle(""is-on"", on);
+                if (on) el.setAttribute(""aria-current"", ""step"");
+                else el.removeAttribute(""aria-current"");
+            }
+            setStatus(""receipt"", receiptStatus());
+            setStatus(""billing"", billing);
+            for (const line of lines) {
+                setText(one('[data-n=""received""]', line.row), received(line.id));
+                setText(one('[data-n=""billed""]', line.row), billed(line.id));
+            }
+            button(""confirm"").hidden = confirmed;
+            button(""receive"").hidden = !open;
+            button(""bill"").hidden = !confirmed || finished;
+            for (const [name, next] of [[""receive"", billing !== ""to invoice""], [""bill"", billing === ""to invoice""]]) {
+                button(name).classList.toggle(""btn-primary"", next);
+                button(name).classList.toggle(""btn-secondary"", !next);
+            }
+            for (const el of [button(""restart""), ...all(""[data-end]"", root)]) el.hidden = !finished;
+            const slip = (r) => {
+                const items = count(r.done ? r.qty : r.demand);
+                return [r.name, `${r.done ? words.done : words.ready}, ${items} ${items === 1 ? words.piece : words.pieces}`];
+            };
+            setSlips(""receipt"", receipts.slice(0, 1).map(slip));
+            setSlips(""backorder"", receipts.slice(1).map(slip));
+            setSlips(""bill"", bills.map((b) => [words.draft, dollars.format(b.total)]));
+        }
+        function tell(note) {
+            const latest = receipts.at(-1);
+            say.textContent = latest ? notes[note].replace(/WH\/IN\/\d+/, latest.name) : notes[note];
+        }
+        // The button that was pressed often disappears, so hand the focus to the next one,
+        // and bring the new question or note into view when it is off screen
+        function focusNext() {
+            const next =
+                view === ""receipt""
+                    ? one(ask.hidden ? '[type=""submit""]' : '[data-do=""backorder""]', views.receipt)
+                    : one("".btn-primary:not([hidden])"", views.order);
+            next?.focus({ preventScroll: true });
+            // A question is only clear together with the note above it, so show both where they fit
+            const target = ask.hidden ? say : ask;
+            const top = say.getBoundingClientRect().top;
+            const bottom = target.getBoundingClientRect().bottom;
+            const fits = bottom - top <= window.innerHeight - 72;
+            if (top < 70 || bottom > window.innerHeight) (fits ? say : target).scrollIntoView({ block: fits ? ""start"" : ""end"" });
+        }
+
+        function openForm() {
+            const receipt = openReceipt();
+            one(""[data-receipt-name]"", root).textContent = receipt.name;
+            for (const row of all(""[data-count]"", views.receipt)) {
+                const id = row.dataset.count;
+                const demand = receipt.demand[id] || 0;
+                row.hidden = !demand;
+                one('[data-n=""demand""]', row).textContent = demand;
+                input(id).value = receipt.typed?.[id] ?? (receipts.length === 1 ? FIRST_DELIVERY[id] : demand);
+            }
+            ask.hidden = true;
+            view = ""receipt"";
+        }
+        function readCounts() {
+            const receipt = openReceipt();
+            const qty = {};
+            for (const id of Object.keys(receipt.demand)) {
+                const typed = Math.floor(Number(input(id).value));
+                qty[id] = Math.min(Math.max(Number.isFinite(typed) ? typed : 0, 0), Number(input(id).max));
+                input(id).value = qty[id];
+            }
+            return qty;
+        }
+        function closeReceipt(keepRest) {
+            const receipt = openReceipt();
+            receipt.done = true;
+            const rest = Object.fromEntries(
+                Object.entries(receipt.demand).map(([id, demand]) => [id, demand - receipt.qty[id]]).filter(([, left]) => left > 0)
+            );
+            if (keepRest) addReceipt(rest);
+            view = ""order"";
+            ask.hidden = true;
+        }
+
+        const actions = {
+            confirm() {
+                confirmed = true;
+                addReceipt(Object.fromEntries(lines.map((line) => [line.id, line.ordered])));
+                return ""confirmed"";
+            },
+            receive() {
+                openForm();
+                return counting();
+            },
+            validate() {
+                const receipt = openReceipt();
+                const wasBilled = billingStatus() === ""invoiced"";
+                receipt.qty = readCounts();
+                ask.hidden = true;
+                if (!count(receipt.qty)) return ""zero"";
+                if (Object.entries(receipt.demand).some(([id, demand]) => receipt.qty[id] < demand)) {
+                    ask.hidden = false;
+                    return ""ask"";
+                }
+                closeReceipt(false);
+                // Odoo takes in more than was ordered
+                if (Object.entries(receipt.demand).some(([id, demand]) => receipt.qty[id] > demand)) return ""over"";
+                return receipts.length === 1 ? ""allin"" : wasBilled ? ""rest"" : ""resttogether"";
+            },
+            backorder() {
+                closeReceipt(true);
+                return ""backorder"";
+            },
+            nobackorder() {
+                closeReceipt(false);
+                return ""nobackorder"";
+            },
+            discard() {
+                openReceipt().typed = readCounts();
+                ask.hidden = true;
+                return counting();
+            },
+            back() {
+                openReceipt().typed = readCounts(); // Odoo saves the form when you leave it
+                view = ""order"";
+                return receipts.length === 1 ? ""confirmed"" : billingStatus() === ""to invoice"" ? ""backorder"" : ""billpart"";
+            },
+            bill() {
+                if (billingStatus() !== ""to invoice"") return ""early"";
+                addBill();
+                if (openReceipt()) return ""billpart"";
+                if (lines.some((line) => billed(line.id) > line.ordered)) return ""overbilled"";
+                return lines.every((line) => billed(line.id) === line.ordered) ? ""done"" : ""short"";
+            },
+            restart() {
+                reset();
+                return ""start"";
+            },
+        };
+        function run(name) {
+            const note = actions[name]();
+            render();
+            tell(note);
+            focusNext();
+        }
+        function reset() {
+            confirmed = false;
+            receipts = [];
+            bills = [];
+            view = ""order"";
+            ask.hidden = true;
+        }
+
+        // Keep the paper still: give the note the height of the longest one
+        function fit() {
+            const probe = say.cloneNode();
+            probe.removeAttribute(""aria-live"");
+            probe.style.cssText = `position:absolute;visibility:hidden;min-height:0;width:${say.clientWidth}px`;
+            say.after(probe);
+            const heights = Object.values(notes).map((text) => {
+                probe.textContent = text;
+                return probe.offsetHeight;
+            });
+            probe.remove();
+            say.style.minHeight = `${Math.max(...heights)}px`;
+        }
+
+        root.addEventListener(""click"", (event) => {
+            // The buttons change in place, so the second half of a double click would take the next step too
+            if (event.detail > 1 && !event.target.closest(""[data-step]"")) {
+                event.preventDefault();
+                return;
+            }
+            const target = event.target.closest(""button"");
+            if (!target) return;
+            if (target.dataset.do) run(target.dataset.do);
+            if (target.dataset.step) {
+                const field = one(""input"", target.parentElement);
+                field.value = Math.min(Math.max(Number(field.value) + Number(target.dataset.step), 0), Number(field.max));
+            }
+        });
+        // Browsers without ""inert"" leave the form behind the question open: there a new number takes the question back
+        if (!(""inert"" in HTMLElement.prototype)) {
+            for (const type of [""input"", ""click""]) {
+                views.receipt.addEventListener(type, (event) => event.target.closest("".o_pf_step"") && (ask.hidden = true));
+            }
+        }
+        // Nor does a held Enter key run through the whole order
+        root.addEventListener(""keydown"", (event) => event.repeat && event.key === ""Enter"" && event.preventDefault());
+        views.receipt.addEventListener(""submit"", (event) => {
+            event.preventDefault();
+            run(""validate"");
+        });
+
+        all(""[data-money]"", root).forEach((el) => (el.textContent = dollars.format(el.dataset.money)));
+        views.receipt.hidden = false;
+        reset();
+        root.classList.add(""is-live"");
+        render();
+        fit();
+        document.fonts?.ready.then(fit);
+        let width = say.clientWidth;
+        new ResizeObserver(() => {
+            if (say.clientWidth !== width) {
+                width = say.clientWidth;
+                fit();
+            }
+        }).observe(root);
+    }
+
+    /* Access list ------------------------------------------------------------------
+     * ir.access in Odoo 20: the permissions of all the user's groups add up. A line without
+     * a group is a restriction, which binds everyone. No matching permission means no access.
+     */
+    function access(root) {
+        const form = one("".o_pf_pick"", root);
+        const verdict = one("".o_pf_verdict"", root);
+        const rows = all(""tr[data-group]"", root);
+        const words = texts(""w"", root);
+        const heads = all(""th[aria-label]"", root);
+        const everyone = rows.find((row) => row.dataset.group === ""everyone"");
+        const permissions = rows.filter((row) => row !== everyone);
+
+        function update() {
+            const choice = new FormData(form);
+            const groups = choice.get(""pf-person"").split("" "");
+            const action = choice.get(""pf-action"");
+            const elsewhere = choice.get(""pf-order"") === ""other"";
+
+            const mine = permissions.filter((row) => groups.includes(row.dataset.group));
+            const having = mine.filter((row) => row.dataset.ops.includes(action));
+            const granting = having.filter((row) => row.dataset.group !== ""portal"" || !elsewhere);
+            const allowed = granting.length > 0 && !elsewhere;
+
+            let reason = ""why-none"";
+            if (allowed) reason = action === ""d"" ? ""why-delete"" : ""why-yes"";
+            else if (granting.length) reason = ""why-company"";
+            else if (having.length) reason = ""why-portal"";
+
+            const names = (list) => ` ${lists.format(list.map((row) => one(""th"", row).textContent.trim().replace("" / "", ""\u00a0/\u00a0"")))}.`;
+            let why = words[reason];
+            if (reason === ""why-yes"") why += names(granting);
+            if (reason === ""why-none"") why += names(permissions.filter((row) => row.dataset.ops.includes(action)));
+            one("".o_pf_answer"", verdict).textContent = words[`${allowed ? ""yes"" : ""no""}-${action}`];
+            one("".o_pf_why"", verdict).textContent = why;
+            verdict.classList.toggle(""is-yes"", allowed);
+            verdict.classList.toggle(""is-no"", !allowed);
+
+            for (const row of rows) {
+                row.classList.toggle(""is-mine"", row === everyone || mine.includes(row));
+                row.classList.toggle(""is-yes"", granting.includes(row));
+                row.classList.toggle(""is-no"", reason === ""why-company"" ? row === everyone : reason === ""why-portal"" && having.includes(row));
+                all(""[data-op]"", row).forEach((cell) => cell.classList.toggle(""is-asked"", cell.dataset.op === action));
+            }
+            heads.forEach((head, index) => head.classList.toggle(""is-asked"", ""crud""[index] === action));
+        }
+        // On a phone or in a low window the answer is below the choices: bring it in, with as much
+        // of the reason as fits while the choice stays in view
+        form.addEventListener(""change"", (event) => {
+            update();
+            const answer = one("".o_pf_answer"", verdict);
+            const height = answer.getBoundingClientRect().bottom - event.target.closest(""label"").getBoundingClientRect().top;
+            const room = window.innerHeight - 64 - height; // 64: the header
+            if (room > 0) {
+                answer.style.scrollMarginBottom = `${Math.min(room, 96)}px`;
+                answer.scrollIntoView({ block: ""nearest"" });
+            }
+        });
+        form.addEventListener(""submit"", (event) => event.preventDefault());
+        root.classList.add(""is-live"");
+        update();
+        restored(root, update);
+    }
+
+    /* Copy the e-mail address ----------------------------------------------------------- */
+    function copy(root) {
+        const button = one(""button"", root);
+        const status = one('[role=""status""]', root);
+        if (!navigator.clipboard) return;
+        button.hidden = false;
+        button.addEventListener(""click"", async () => {
+            await navigator.clipboard.writeText(one(""[data-copy]"", root).textContent.trim());
+            status.hidden = false;
+            setTimeout(() => (status.hidden = true), 3000);
+        });
+    }
+
+    /* Filter the list of sessions --------------------------------------------------------- */
+    function sessions(root) {
+        const rows = all(""[data-topic]"", root);
+        const update = () => {
+            const topic = one(""input:checked"", root).value;
+            rows.forEach((row) => (row.hidden = topic !== ""all"" && row.dataset.topic !== topic));
+            one(""[data-shown]"", root).textContent = rows.filter((row) => !row.hidden).length;
+        };
+        root.addEventListener(""change"", update);
+        root.classList.add(""is-live"");
+        update();
+        restored(root, update);
+    }
+
+    /* Screenshot viewer ----------------------------------------------------------------------- */
+    function lightbox(links) {
+        const label = finnish
+            ? { close: ""Sulje"", previous: ""Edellinen"", next: ""Seuraava"", swipe: ""Pyyhkäise kuvaa sivulle, niin näet loput."" }
+            : { close: ""Close"", previous: ""Previous"", next: ""Next"", swipe: ""Swipe the picture sideways to see the rest."" };
+        const dialog = element(""dialog"", ""o_pf_lightbox"");
+        const figure = element(""figure"");
+        const picture = element(""img"");
+        picture.alt = """";
+        const caption = element(""figcaption"");
+        caption.id = ""o_pf_lightbox_text"";
+        caption.setAttribute(""aria-live"", ""polite"");
+        dialog.setAttribute(""aria-labelledby"", caption.id);
+        const bar = element(""nav"");
+        const [previous, close, next] = [""previous"", ""close"", ""next""].map((name) => {
+            const button = element(""button"", """", label[name]);
+            button.type = ""button"";
+            return button;
+        });
+        const hint = element(""p"", ""o_pf_swipe"", label.swipe);
+        figure.append(picture, caption);
+        bar.append(previous, close, next);
+        dialog.append(figure, hint, bar);
+        document.body.append(dialog);
+
+        let group = [];
+        let index = 0;
+        const show = (position) => {
+            index = (position + group.length) % group.length;
+            const link = group[index];
+            const text = link.title || one(""img"", link)?.alt || link.textContent.trim();
+            picture.src = link.href;
+            picture.alt = text;
+            caption.textContent = group.length > 1 ? `${text} (${index + 1}/${group.length})` : text;
+        };
+        // A phone shows a part of the picture: start where the thing is that the caption names, also after turning the phone
+        const place = () => {
+            hint.hidden = figure.scrollWidth - figure.clientWidth < 8;
+            figure.scrollLeft = figure.scrollWidth * (group[index].dataset.from ?? 0);
+        };
+        picture.addEventListener(""load"", place);
+        let width = 0;
+        new ResizeObserver(() => {
+            if (dialog.open && figure.clientWidth !== width) {
+                width = figure.clientWidth;
+                place();
+            }
+        }).observe(figure);
+        for (const link of links) {
+            link.addEventListener(""click"", (event) => {
+                if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+                event.preventDefault();
+                group = links.filter((other) => other.dataset.shot === link.dataset.shot);
+                previous.hidden = next.hidden = group.length < 2;
+                show(group.indexOf(link));
+                dialog.showModal();
+                close.focus();
+            });
+        }
+        previous.addEventListener(""click"", () => show(index - 1));
+        next.addEventListener(""click"", () => show(index + 1));
+        close.addEventListener(""click"", () => dialog.close());
+        dialog.addEventListener(""click"", (event) => !event.target.closest(""img, figcaption, nav"") && dialog.close());
+        dialog.addEventListener(""keydown"", (event) => {
+            // The Enter key that opened the picture may still be down, and the focus is on Close by now
+            if (event.repeat && event.key === ""Enter"") event.preventDefault();
+            if (group.length < 2) return;
+            if (event.key === ""ArrowLeft"") show(index - 1);
+            if (event.key === ""ArrowRight"") show(index + 1);
+        });
+    }
+
+    // A link to a section of the page you are on would leave Odoo's phone menu open over it
+    function phoneMenu(menu) {
+        // Named, and able to take the focus when it opens, so that Escape closes it at once
+        menu.tabIndex = -1;
+        menu.setAttribute(""aria-label"", finnish ? ""Valikko"" : ""Menu"");
+        menu.addEventListener(""click"", (event) => {
+            // Asks for the target, not the text of the address: Odoo rewrites that during the click
+            if (event.target.closest(""a[href]"")?.hash) one('[data-bs-dismiss=""offcanvas""]', menu)?.click();
+        });
+    }
+
+    // The contents list of a note: Odoo scrolls before its header has settled, which can leave the heading behind it
+    function contents() {
+        document.addEventListener(""click"", (event) => {
+            const link = event.target.closest?.("".o_wblog_toc_link"");
+            const heading = link && document.getElementById(link.hash.slice(1));
+            if (!heading) return;
+            event.preventDefault();
+            event.stopPropagation();
+            heading.tabIndex = -1; // so that the Tab key goes on from there
+            heading.focus({ preventScroll: true });
+            heading.style.scrollMarginTop = ""1.5rem"";
+            heading.scrollIntoView();
+        }, true);
+    }
+
+    // On a phone Odoo hides the header button in the menu, and leaves a place for buttons beside it empty
+    function phoneContact() {
+        const place = one("".o_header_mobile_buttons_wrap"");
+        const contact = one(""header .btn_cta"");
+        if (!place || !contact || place.children.length) return;
+        const item = element(""li"");
+        item.append(contact.cloneNode(true));
+        place.append(item);
+    }
+
+    // Links glide to a section, but only from the first click on. A page that opens at a section
+    // has to jump there: Odoo's header moves the page once while it starts, which stops a glide halfway
+    function glide() {
+        for (const type of [""pointerdown"", ""keydown""]) {
+            window.addEventListener(type, () => document.documentElement.classList.add(""o_pf_glide""), { once: true });
+        }
+    }
+
+    function start() {
+        glide();
+        all("".offcanvas.o_navbar_mobile"").forEach(phoneMenu);
+        phoneContact();
+        contents();
+        for (const time of all("".o_pf_sessions time"")) time.textContent = shortDate(time.dateTime);
+        const parts = { order, access, copy, sessions };
+        for (const root of all(""[data-pf]"")) parts[root.dataset.pf]?.(root);
+        document.documentElement.classList.add(""o_pf_js""); // the early script takes it back when this one is late
+        const shots = all(""a[data-shot]"");
+        if (shots.length && ""HTMLDialogElement"" in window) lightbox(shots);
+    }
+    if (document.readyState === ""loading"") document.addEventListener(""DOMContentLoaded"", start);
+    else start();
+})();
+</script>
+"

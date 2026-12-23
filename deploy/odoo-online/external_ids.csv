@@ -1,0 +1,11 @@
+module,name,model,res_id,noupdate
+__custom__,portfolio_homepage,ir.ui.view,1330,False
+__custom__,portfolio_training,ir.ui.view,1508,False
+__custom__,portfolio_footer,ir.ui.view,1507,False
+__custom__,portfolio_post,blog.post,1,False
+__custom__,portfolio_privacy,ir.ui.view,1512,False
+__custom__,portfolio_menu_work,website.menu,8,False
+__custom__,portfolio_menu_projects,website.menu,9,False
+__custom__,portfolio_menu_training,website.menu,11,False
+__custom__,portfolio_menu_notes,website.menu,6,False
+__custom__,portfolio_menu_about,website.menu,7,False

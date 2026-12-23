@@ -1,5 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
+    <!-- Typefaces: Funnel Display for headings, Funnel Sans for text -->
+    <template id="fonts" inherit_id="website.layout" name="Portfolio Fonts">
+        <xpath expr="//head" position="inside">
+            <link rel="preconnect" href="https://fonts.googleapis.com"/>
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+            <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@700&amp;family=Funnel+Sans:ital,wght@0,400;0,700;1,400&amp;display=swap"/>
+        </xpath>
+    </template>
+
+    <!-- Before the page is drawn: portfolio.js will take over the demos, so the styles can leave room
+         for its buttons. If it fails, everything is shown after all: all rows, all steps in writing.
+         Not in the website builder, where the script stays out as well -->
+    <template id="early" inherit_id="website.layout" name="Portfolio Early Script">
+        <xpath expr="//head" position="inside">
+            <script id="portfolio-early">
+if (window === window.top) {
+    document.documentElement.classList.add("o_pf_js");
+    addEventListener("load", () => setTimeout(() => {
+        if (document.querySelector('[data-pf="order"]:not(.is-live), [data-pf="access"]:not(.is-live), [data-pf="sessions"]:not(.is-live)')) document.documentElement.classList.remove("o_pf_js");
+    }, 3000));
+}
+            </script>
+        </xpath>
+    </template>
+
+    <!-- Who the site is about, for search engines -->
+    <template id="person" inherit_id="website.layout" name="Portfolio Person Data">
+        <xpath expr="//head" position="inside">
+            <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ye Yint Myint Lwin",
+    "url": "https://yeyintmyintlwin.odoo.com/",
+    "description": "Business IT graduate in Lahti, Finland, looking for a junior Odoo or ERP role.",
+    "email": "mailto:yeyintmyintlwin@gmail.com",
+    "address": {"@type": "PostalAddress", "addressLocality": "Lahti", "addressCountry": "FI"},
+    "alumniOf": [
+        {"@type": "CollegeOrUniversity", "name": "LAB University of Applied Sciences"},
+        {"@type": "CollegeOrUniversity", "name": "West Yangon Technological University"}
+    ],
+    "knowsAbout": ["Odoo", "ERP", "Purchasing", "User access rights", "SQL"],
+    "knowsLanguage": ["en", "my", "fi"],
+    "sameAs": ["https://www.linkedin.com/in/yyml2051", "https://github.com/yyml96"]
+}
+</script>
+        </xpath>
+    </template>
+
     <!-- Header: show the site name instead of the placeholder logo -->
     <record id="website.option_header_brand_logo" model="ir.ui.view">
         <field name="active" eval="False"/>
@@ -38,35 +87,30 @@
     <template id="footer" inherit_id="website.footer_custom" name="Portfolio Footer">
         <xpath expr="//div[@id='footer']" position="replace">
             <div id="footer" class="oe_structure oe_structure_solo o_portfolio_footer" t-ignore="true" t-if="not no_footer">
-                <section class="s_text_block pt40 pb32" data-snippet="s_text_block" data-name="Footer">
+                <section class="s_text_block pt48 pb40" data-snippet="s_text_block" data-name="Footer">
                     <div class="container">
-                        <div class="row g-4 align-items-start">
-                            <div class="col-lg-5">
-                                <h5 class="mb-2">Ye Yint Myint Lwin</h5>
-                                <p class="mb-2">Business IT · Odoo ERP · Data and AI. Based in Lahti, Finland.</p>
-                                <p class="o_portfolio_built mb-0">
-                                    Built with Odoo 20 as a custom module ·
-                                    <a href="https://github.com/yyml96/odoo-portfolio" target="_blank" rel="noopener">see the source code</a>
-                                </p>
+                        <div class="row g-4">
+                            <div class="col-lg-6">
+                                <p class="o_pf_footer_name">Ye Yint Myint Lwin</p>
+                                <p>Business IT graduate in Lahti, looking for a junior Odoo or ERP role.</p>
+                                <p>Built with Odoo 20.</p>
                             </div>
-                            <div class="col-lg-3">
-                                <h5 class="mb-2">Pages</h5>
-                                <ul class="list-unstyled mb-0">
-                                    <li><a href="/">Home</a></li>
-                                    <li><a href="/#projects">Projects</a></li>
-                                    <li><a href="/training">Training sessions</a></li>
-                                    <li><a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf" download="Ye_Yint_Myint_Lwin_CV.pdf">Download CV (PDF)</a></li>
+                            <div class="col-6 col-lg-3">
+                                <ul>
+                                    <li><a href="/#work">Odoo project</a></li>
+                                    <li><a href="/training">Training</a></li>
+                                    <li><a href="/blog">Notes</a></li>
+                                    <li><a href="/#about">About</a></li>
+                                    <li><a href="/#projects">Other projects</a></li>
                                 </ul>
                             </div>
-                            <div class="col-lg-4">
-                                <h5 class="mb-2">Contact</h5>
-                                <ul class="list-unstyled mb-0">
-                                    <li><a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a></li>
-                                    <li>
-                                        <a href="https://www.linkedin.com/in/yyml2051" target="_blank" rel="noopener">LinkedIn</a>
-                                        ·
-                                        <a href="https://github.com/yyml96" target="_blank" rel="noopener">GitHub</a>
-                                    </li>
+                            <div class="col-6 col-lg-3">
+                                <ul>
+                                    <li><a href="mailto:yeyintmyintlwin@gmail.com">Email</a></li>
+                                    <li><a href="https://www.linkedin.com/in/yyml2051" target="_blank" rel="noopener">LinkedIn</a></li>
+                                    <li><a href="https://github.com/yyml96" target="_blank" rel="noopener">GitHub</a></li>
+                                    <li><a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf" download="Ye_Yint_Myint_Lwin_CV.pdf">CV (PDF)</a></li>
+                                    <li><a href="/privacy">Privacy</a></li>
                                 </ul>
                             </div>
                         </div>

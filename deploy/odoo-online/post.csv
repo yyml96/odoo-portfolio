@@ -1,0 +1,82 @@
+﻿id,name,subtitle,teaser_manual,seo_name,website_meta_description,cover_properties,content
+__custom__.portfolio_post,"Odoo access rights, then and now: from version 15 to 20",What changed in how Odoo decides who can see and do what,"In 2022 I co-presented a training on access rights in Odoo 15. In Odoo 20, access rights and record rules have become one list.",odoo-access-rights-then-and-now-from-version-15-to-20,"How Odoo 20 replaces separate access rights and record rules with one list of permissions and restrictions, compared with Odoo 15.","{""background-image"": ""url('/web/image/450-b2ad2bde/access_cover.jpg')"", ""background_color_class"": ""o_cc3 o_cc"", ""opacity"": ""0"", ""resize_class"": ""o_half_screen_height o_record_has_cover""}","<section class=""s_text_block o_colored_level pt32 pb32"" data-snippet=""s_text_block"" data-name=""Text"">
+    <div class=""container s_allow_columns"">
+        <p class=""lead"">In April 2022 I co-presented an internal training session on Odoo access rights, using Odoo 15. When I rebuilt the examples on Odoo 20 for this website, I found that the model underneath has changed. Here is what is different, and what stayed the same.</p>
+
+        <h2>How it worked in Odoo 15</h2>
+        <p>Every user group had two separate lists:</p>
+        <ul>
+            <li><strong>Access rights</strong>: one line per model, with four tick boxes for read, write, create and delete. They only ever add rights.</li>
+            <li><strong>Record rules</strong>: a domain that limits <em>which</em> records the group can touch, for example ""salespeople only see their own orders"". A rule without a group applies to everyone, which is how multi-company separation works.</li>
+        </ul>
+        <p>To understand what a group could really do, you had to read both tabs and remember how group rules and global rules combine. That is where most of the questions in our session came from.</p>
+
+        <h2>Odoo 20: one list</h2>
+        <p>Both lists are now records of a single model, <code>ir.access</code>, shown in one list called Access Rights. Each line has these parts:</p>
+        <ul>
+            <li><strong>Group</strong> (optional): who the line applies to. Left empty, it applies to everyone.</li>
+            <li><strong>Operations</strong>: create, read, update and delete. On the screen they are still four tick boxes, but they are stored as one value, such as <code>crud</code> or <code>r</code>.</li>
+            <li><strong>Domain</strong> (optional): the operation is only allowed on records in this domain. Record rules did this before, with one difference that matters: in Odoo 15, a rule for a group could take records away from it. Now a line for a group can only add.</li>
+            <li><strong>Type</strong>: a <em>Permission</em> adds access, a <em>Restriction</em> limits it. You do not choose it: a line with a group is a permission, and a line without one is a restriction on everyone. This is new: in Odoo 15 an access right without a group gave the right to everyone. In Odoo 20 that takes a permission for the group Role / Everyone.</li>
+        </ul>
+        <p>For your own modules this is the biggest change: Odoo 20 no longer has the models <code>ir.model.access</code> and <code>ir.rule</code>. A module's <code>security/ir.model.access.csv</code> and its record rules have to become lines of the new model <code>ir.access</code>, normally all in one file, <code>security/ir.access.csv</code>. Odoo ships a script for this, <code>19.4-00-ir-access.py</code> of the <code>upgrade_code</code> command. Odoo 19 still has the two old lists.</p>
+
+        <h3>Example: purchase orders</h3>
+        <p>In a fresh Odoo 20 database with the Purchase, Inventory and Invoicing apps, purchase orders have these lines:</p>
+        <table class=""table table-sm"">
+            <thead>
+                <tr><th>Type</th><th>Group</th><th>Operations</th><th>Domain</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Permission</td><td>Purchase / User</td><td>Create, Read, Update, Delete</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Accounting / Invoicing</td><td>Read, Update</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Inventory / User</td><td>Read</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Show Accounting Features - Readonly (in Enterprise: Accounting / Read-only)</td><td>Read</td><td>all records</td></tr>
+                <tr><td>Permission</td><td>Role / Portal</td><td>Read</td><td>only orders where their company is the vendor</td></tr>
+                <tr><td>Restriction</td><td>(everyone)</td><td>Create, Read, Update, Delete</td><td>only companies switched on in the user's company menu</td></tr>
+            </tbody>
+        </table>
+        <p>One screen now answers ""who can do what with purchase orders"", including the portal and multi-company lines that used to be hidden in record rules. You can <a href=""/#access-demo"">try these lines yourself</a>: choose a person, an action and an order.</p>
+
+        <h2>What else changed around groups</h2>
+        <p>On the user form you still pick one level per app, such as User or Administrator, as in Odoo 15. Two things around it are new since Odoo 19:</p>
+        <ul>
+            <li>A new user starts without rights in Purchase, Inventory and Invoicing. In Odoo 15 every new internal user got the highest level in them from the default user, unless you had changed that user's rights first. (A database with demo data still gives it.) Some apps do give every new user a basic level in Odoo 20: Point of Sale, Time Off, Attendances and Lunch.</li>
+            <li>The groups you can choose for an app on the user form now belong to a <em>privilege</em> (<code>res.groups.privilege</code>; Odoo 20 shows it as Scope). The groups field on a user is called <code>group_ids</code> instead of <code>groups_id</code>, so older code that writes <code>groups_id</code> on users needs updating.</li>
+        </ul>
+
+        <h2>What stayed the same</h2>
+        <ul>
+            <li>Groups still imply other groups, so an Administrator automatically has the User rights.</li>
+            <li>Who sees a button or a field is still set in the view, with <code>groups=""...""</code>. That only hides it. To protect the value of a field, set <code>groups</code> on the field in Python: then Odoo refuses to read or write it for everyone else.</li>
+        </ul>
+
+        <h3>Example: showing a field to everyone</h3>
+        <p>In our 2022 session we showed the company field on products to every user by changing <code>groups=""base.group_multi_company""</code> to <code>groups=""base.group_user""</code>. Our slide made the change in Odoo's own file. That shows the effect, but the next update overwrites it. In a real project it belongs in an inherited view, in a module of your own:</p>
+        <pre>&lt;record id=""product_company_for_all"" model=""ir.ui.view""&gt;
+  &lt;field name=""name""&gt;product.form.company.for.all&lt;/field&gt;
+  &lt;field name=""model""&gt;product.template&lt;/field&gt;
+  &lt;field name=""inherit_id""
+         ref=""product.product_template_form_view""/&gt;
+  &lt;field name=""arch"" type=""xml""&gt;
+    &lt;xpath expr=""//field[@name='company_id'][@groups]""
+           position=""attributes""&gt;
+      &lt;attribute name=""groups""&gt;base.group_user&lt;/attribute&gt;
+    &lt;/xpath&gt;
+  &lt;/field&gt;
+&lt;/record&gt;</pre>
+        <p>In Odoo 20 the form holds the company field more than once, and the first one is hidden. <code>[@groups]</code> picks the one that people see. Odoo 15 has only one, so the same code works there too.</p>
+
+        <h2>Tips when you set up access</h2>
+        <ul>
+            <li>Test with a user who has only the groups you are checking, never with the administrator.</li>
+            <li>Use a restriction only for a limit that holds for everyone, such as keeping companies apart. One that shows salespeople only their own orders would bind the sales manager too.</li>
+            <li>To show the members of a group only their own orders, put the domain on the line the group already has, and give the managers a line without one. Do the same for the order lines and the analysis report (Reporting menu), which have access lines of their own, and let the domain include orders that have no owner yet. Odoo does it this way for sales orders.</li>
+            <li>A second line for the same group would limit nothing, because permissions add up. For the same reason, check the person's other groups: one line without a domain is enough to see every order.</li>
+            <li>You find the lines in developer mode, under Settings → Technical → Security → Access Rights. Lines that come with an app are locked: open the line and press Customize. Odoo archives the original and opens a copy that you can change.</li>
+            <li>When something is missing for a user, look in this order: the companies switched on in the company menu, the user's own groups and the access lines of the model, and then the groups on the menu, the button or the field.</li>
+        </ul>
+        <p>The screenshots of my <a href=""/training#access-rights"">Access Rights training</a> show the same setup on Odoo 20: a purchase clerk who can create orders, and what Odoo says when the same person tries to create a product.</p>
+        <p>I'm looking for a junior Odoo or ERP role in Finland. If your team works with Odoo, write to me: <a href=""mailto:yeyintmyintlwin@gmail.com"">yeyintmyintlwin@gmail.com</a></p>
+    </div>
+</section>"

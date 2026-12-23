@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo ships an empty privacy page. This one says what the site really records. -->
+    <template id="privacy" inherit_id="website.privacy_policy" name="Portfolio Privacy">
+        <xpath expr="//div[@id='wrap']" position="replace">
+            <div id="wrap" class="oe_structure o_portfolio">
+                <section class="o_cc o_cc1 pt96 pb96" data-name="Privacy">
+                    <div class="container">
+                        <div class="o_pf_text">
+                            <h1>Privacy</h1>
+                            <p class="lead">This is a personal site. It has no ads, no analytics service and no contact form.</p>
+                            <h2>What the site records</h2>
+                            <p>The site runs on Odoo. Odoo sets cookies for your session, your language and your time zone. They are not used to follow you on other sites.</p>
+                            <p>Odoo also keeps a short record of each visit: the main pages opened, the time, and the visitor's country, language and time zone. It holds no name. To recognise the same visitor, Odoo keeps a code made from the IP address, the browser and the session, not the address itself. The record is deleted after 60 days without a new visit.</p>
+                            <h2>If you write to me</h2>
+                            <p>The email links open your own mail program, so your message does not pass through this site.</p>
+                            <h2>Fonts and links</h2>
+                            <p>The typefaces come from Google Fonts, which sees your IP address when they load.</p>
+                            <p>LinkedIn, GitHub and the thesis archive are separate sites with their own privacy rules.</p>
+                            <h2>Questions</h2>
+                            <p>Ask me at <a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a>.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </xpath>
+    </template>
+</odoo>

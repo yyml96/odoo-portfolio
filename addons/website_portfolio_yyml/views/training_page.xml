@@ -4,51 +4,137 @@
         <t t-call="website.layout">
             <t t-set="pageName" t-value="'training'"/>
             <div id="wrap" class="oe_structure o_portfolio">
-                <section class="o_cc o_cc5 pt80 pb48" data-name="Training header">
+                <section class="o_cc o_cc5 pt96 pb64" data-name="Training header">
                     <div class="container">
-                        <p class="o_portfolio_eyebrow">Waaneiza Worldwide · 2020–2022</p>
-                        <h1 class="display-5 fw-bold mb-3">Training sessions</h1>
-                        <p class="lead mb-0">
-                            Internal sessions I prepared and presented, or co-presented, for the company's
-                            "Entrepreneurs Education" series and product training. Newest first.
-                        </p>
+                        <div class="o_pf_head mb-0">
+                            <h1>Presentations and trainings</h1>
+                            <p class="lead">Between 2020 and 2022 I gave 24 presentations to my colleagues at Waaneiza in Yangon, Myanmar, four of them together with others. Seven were Odoo trainings. The rest were product trainings, proposals, comparisons of tools, a bug report and a few general topics, from Photoshop to quantum physics.</p>
+                        </div>
                     </div>
                 </section>
-                <section class="s_table o_cc o_cc1 pt48 pb80" data-name="Training table">
+
+                <!-- Three decks with slides -->
+                <section class="o_cc o_cc1 pt80 pb80" data-name="Odoo decks">
                     <div class="container">
-                        <div class="table-responsive">
-                            <table class="table o_portfolio_table align-middle">
+                        <div class="o_pf_head">
+                            <h2>Three Odoo trainings up close</h2>
+                            <p>I have rebuilt the main steps of two of them in Odoo 20, so you can compare a slide with Odoo today. Select a picture to see all of it.</p>
+                        </div>
+                        <div id="purchase" class="o_pf_deck">
+                            <div>
+                                <h3>Odoo Purchase</h3>
+                                <p class="o_pf_quiet">48 slides, July 2021</p>
+                                <p>The purchasing flow end to end: request for quotation, confirming the purchase order, receiving goods and backorders, and matching the vendor bill.</p>
+                                <ul class="o_pf_links">
+                                    <li><a href="/#purchase-flow">Work through the order yourself</a></li>
+                                </ul>
+                            </div>
+                            <ul class="o_pf_shots">
+                                <li><a href="/website_portfolio_yyml/static/src/img/decks/original/pu_po.jpg" data-shot="purchase"><div class="o_pf_crop" style="--x:0;--y:160;--s:590"><img src="/website_portfolio_yyml/static/src/img/decks/original/pu_po.jpg" width="1600" height="899" loading="lazy" alt="Original slide: a confirmed purchase order on a trial Odoo instance, July 2021"/></div>2021: a confirmed purchase order, with the button Create Bill</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/order/order.jpg" data-shot="purchase"><div class="o_pf_crop" style="--x:0;--y:100;--s:520;--w:1190"><img src="/website_portfolio_yyml/static/src/img/order/order.jpg" width="1190" height="836" loading="lazy" alt="Odoo 20: the confirmed order, with the buttons Receive and Upload Bill"/></div>Odoo 20: a confirmed order today. Create Bill is now Upload Bill, and Receive opens the receipt</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/order/question.jpg" data-shot="purchase" data-from=".09"><div class="o_pf_crop" style="--x:106;--y:331;--s:440;--w:1190"><img src="/website_portfolio_yyml/static/src/img/order/question.jpg" width="1190" height="600" loading="lazy" alt="Odoo 20: the question about the missing screens, Create Backorder?"/></div>Odoo 20: the question about a backorder</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/order/draft_bill.jpg" data-shot="purchase" data-from=".56"><div class="o_pf_crop" style="--x:0;--y:100;--s:545;--w:1130"><img src="/website_portfolio_yyml/static/src/img/order/draft_bill.jpg" width="1130" height="896" loading="lazy" alt="Odoo 20: the draft bill for what arrived, $5,337.84"/></div>Odoo 20: the draft bill for what arrived</a></li>
+                            </ul>
+                        </div>
+                        <div id="access-rights" class="o_pf_deck">
+                            <div>
+                                <h3>Odoo Access Rights</h3>
+                                <p class="o_pf_quiet">53 slides, 20 April 2022, given with two colleagues</p>
+                                <p>How Odoo decides who sees what: user groups per app, create/read/update/delete rights per model, record rules for multi-company data, and when to hide a menu, button or report by group instead.</p>
+                                <p>Odoo 20 has merged access rights and record rules into one access list, so I rebuilt that part to learn the difference.</p>
+                                <ul class="o_pf_links">
+                                    <li><a href="/#access-demo">Try the access list</a></li>
+                                    <li><a href="/blog/notes-1/odoo-access-rights-then-and-now-from-version-15-to-20-1">Read what changed since Odoo 15</a></li>
+                                </ul>
+                            </div>
+                            <ul class="o_pf_shots">
+                                <li><a href="/website_portfolio_yyml/static/src/img/decks/original/ar_user.jpg" data-shot="access-rights"><div class="o_pf_crop" style="--x:0;--y:0;--s:1600"><img src="/website_portfolio_yyml/static/src/img/decks/original/ar_user.jpg" width="1600" height="899" loading="lazy" alt="Original slide: the Inventory / User group with all four rights ticked for products"/></div>2022: by default, inventory users can't create products. With these ticks they can</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" data-shot="access-rights" data-from=".29"><div class="o_pf_crop" style="--x:372;--y:108;--s:497;--w:1280"><img src="/website_portfolio_yyml/static/src/img/decks/ar3_access.jpg" width="1280" height="388" loading="lazy" alt="Odoo 20 access list for purchase orders with Permission and Restriction lines"/></div>Odoo 20: one access list for purchase orders</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" data-shot="access-rights" data-from=".31"><div class="o_pf_crop" style="--x:500;--y:650;--s:560"><img src="/website_portfolio_yyml/static/src/img/decks/ar1_user.jpg" width="1600" height="1000" loading="lazy" alt="Odoo 20 user form: Sales User with own documents only, Purchase User and Inventory User"/></div>Odoo 20: one level per app on the user form</a></li>
+                                <li><a href="/website_portfolio_yyml/static/src/img/decks/ar5_denied.jpg" data-shot="access-rights" data-from=".23"><div class="o_pf_crop" style="--x:299;--y:160;--s:622;--w:1280"><img src="/website_portfolio_yyml/static/src/img/decks/ar5_denied.jpg" width="1280" height="800" loading="lazy" alt="Odoo 20 access error: Marc is not allowed to create products"/></div>Odoo 20: the error names the groups that have the right</a></li>
+                            </ul>
+                        </div>
+                        <div id="aws" class="o_pf_deck is-text">
+                            <div>
+                                <h3>Odoo Community on AWS</h3>
+                                <p class="o_pf_quiet">57 slides, 17 June 2022, given with colleagues</p>
+                            </div>
+                            <div>
+                                <p>A step-by-step deployment guide: a Lightsail instance with a static IP and firewall rules, the open-source install script with Nginx, a domain and HTTPS, a managed PostgreSQL database, and Cloud9 as the code editor for the prototype.</p>
+                                <p>The slides show server details, so they are not here.</p>
+                                <ul class="o_pf_links">
+                                    <li><a href="/#work">See how the parts connect</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- All presentations -->
+                <section id="all" class="o_cc o_cc2 pt80 pb96" data-name="All presentations">
+                    <div class="container">
+                        <div class="o_pf_head">
+                            <h2>24 presentations, 7 of them on Odoo</h2>
+                            <p>Choose a topic to see the others.</p>
+                        </div>
+                        <div class="o_pf_sessions" data-pf="sessions">
+                            <fieldset>
+                                <legend>Topic</legend>
+                                <label><input type="radio" name="pf-topic" value="all"/>All</label>
+                                <label><input type="radio" name="pf-topic" value="odoo" checked="checked"/>Odoo</label>
+                                <label><input type="radio" name="pf-topic" value="systems"/>Other systems</label>
+                                <label><input type="radio" name="pf-topic" value="technology"/>Technology and AI</label>
+                                <label><input type="radio" name="pf-topic" value="design"/>Design and learning</label>
+                                <label><input type="radio" name="pf-topic" value="products"/>Products</label>
+                            </fieldset>
+                            <p class="o_pf_quiet" aria-live="polite"><data data-shown="">24</data> of 24</p>
+                            <table>
                                 <thead>
-                                    <tr><th>Date</th><th>Session</th><th class="text-end">Slides</th><th>Role</th><th>What it covered</th></tr>
+                                    <tr><th scope="col">Presentation</th><th scope="col">What it covered</th><th scope="col">Date</th><th scope="col">Slides</th></tr>
                                 </thead>
                                 <tbody>
-                                    <tr><td>31/10/2022</td><td>AI Content Generator</td><td class="text-end">20</td><td>Presenter</td><td>AI copywriting and slide-making tools, with before-and-after examples</td></tr>
-                                    <tr><td>15/10/2022</td><td>AI Picture Generator</td><td class="text-end">24</td><td>Presenter</td><td>How image generators work; DALL·E 2 and Midjourney, pricing and limits</td></tr>
-                                    <tr><td>23/08/2022</td><td>Medical Wearable</td><td class="text-end">38</td><td>Presenter</td><td>Wearable health technology and optical heart-rate (PPG) sensors</td></tr>
-                                    <tr><td>23/08/2022</td><td>Quantum</td><td class="text-end">35</td><td>Presenter</td><td>Introduction to quantum physics and everyday examples</td></tr>
-                                    <tr><td>17/06/2022</td><td>Odoo Community on AWS</td><td class="text-end">57</td><td>Co-presenter</td><td>Install script, Nginx, domain and HTTPS, database creation, Cloud9 IDE</td></tr>
-                                    <tr><td>17/06/2022</td><td>AWS Pricing</td><td class="text-end">26</td><td>Co-presenter</td><td>Lightsail and EC2 cost options with and without high availability</td></tr>
-                                    <tr><td>20/04/2022</td><td>Odoo Inventory (Community)</td><td class="text-end">119</td><td>Co-presenter</td><td>Routes and rules, multi-step receipts, pick-pack-ship, drop-shipping, reordering rules, Community versus Enterprise limits</td></tr>
-                                    <tr><td>20/04/2022</td><td>Odoo Access Rights</td><td class="text-end">53</td><td>Co-presenter</td><td>Menu, model and report access, record rules, multi-company, view and Python changes</td></tr>
-                                    <tr><td>29/12/2021</td><td>Bug report (e-commerce app)</td><td class="text-end">15</td><td>Presenter</td><td>Cart, shipping address, order tracking, settings and layout bugs</td></tr>
-                                    <tr><td>28/12/2021</td><td>Expa.ai chatbot</td><td class="text-end">59</td><td>Presenter</td><td>Messenger bot building, live chat, customer profiles, image recognition use cases</td></tr>
-                                    <tr><td>09/12/2021</td><td>Cryptocurrency</td><td class="text-end">39</td><td>Presenter</td><td>Investing and trading basics, crypto market analysis</td></tr>
-                                    <tr><td>16/11/2021</td><td>Tableau</td><td class="text-end">56</td><td>Presenter</td><td>Tableau products, user levels and licence costs (USD 205 to 331 per month for a 10-user setup)</td></tr>
-                                    <tr><td>17/09/2021</td><td>Odoo and Expa.ai</td><td class="text-end">10</td><td>Presenter</td><td>Linking the chatbot to Odoo CRM, email, SMS, events and live chat</td></tr>
-                                    <tr><td>16/09/2021</td><td>Odoo Website and Marketing Apps</td><td class="text-end">168</td><td>Presenter</td><td>Website builder, blogs, forums, eCommerce, live chat, e-learning, marketing apps</td></tr>
-                                    <tr><td>06/09/2021</td><td>Photoshop Basic Course</td><td class="text-end">85</td><td>Presenter</td><td>9 to 11 day course plan, tools, three commercial projects</td></tr>
-                                    <tr><td>12/08/2021</td><td>Odoo Marketing Apps</td><td class="text-end">50</td><td>Presenter</td><td>Marketing automation, email, SMS, social marketing, events, surveys</td></tr>
-                                    <tr><td>16/07/2021</td><td>Odoo Purchase</td><td class="text-end">48</td><td>Presenter</td><td>RFQ to purchase order, receipts, backorders, supplier billing</td></tr>
-                                    <tr><td>05/07/2021</td><td>Promotion System</td><td class="text-end">19</td><td>Presenter</td><td>Proposed loyalty points, membership levels, coupons, chatbot and CRM</td></tr>
-                                    <tr><td>29/06/2021</td><td>CRM</td><td class="text-end">32</td><td>Presenter</td><td>Mapped the customer journey (Facebook, Messenger, phone, showroom) and proposed a chatbot, website, YouTube content and a CRM linked to the ERP</td></tr>
-                                    <tr><td>09/03/2021</td><td>Free learning resources</td><td class="text-end">43</td><td>Presenter</td><td>Free and paid learning sources for design tools, stock resources, Canva, 3D modelling</td></tr>
-                                    <tr><td>24/11/2020</td><td>Multivitamin product training</td><td class="text-end">236</td><td>Presenter</td><td>Functions, benefits, dosage, safety, market and marketing ideas</td></tr>
-                                    <tr><td>18/10/2020</td><td>Macro Greens product training</td><td class="text-end">164</td><td>Presenter</td><td>Ingredients, benefits, dosage, safety, food sources and interactions</td></tr>
-                                    <tr><td>11/10/2020</td><td>Super 1 Daily product training</td><td class="text-end">162</td><td>Presenter</td><td>Multivitamin forms, ingredients, benefits, dosage, safety and interactions</td></tr>
-                                    <tr><td>24/09/2020</td><td>Two Per Day product training (first version)</td><td class="text-end">175</td><td>Presenter</td><td>Multivitamin forms, ingredients, comparison with a leading brand, dosage and safety</td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Community on AWS</p><p>with colleagues</p></th><td>Install script, Nginx, domain and HTTPS, database creation, Cloud9 IDE</td><td><time datetime="2022-06-17">17/06/2022</time></td><td class="o_pf_n"><div>57</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Inventory (Community)</p><p>with colleagues</p></th><td>Routes and rules, multi-step receipts, pick-pack-ship, drop-shipping, reordering rules, Community versus Enterprise limits</td><td><time datetime="2022-04-20">20/04/2022</time></td><td class="o_pf_n"><div>119</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Access Rights</p><p>with colleagues</p></th><td>Menu, model and report access, record rules, multi-company, view and Python changes</td><td><time datetime="2022-04-20">20/04/2022</time></td><td class="o_pf_n"><div>53</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo and Expa.ai</p></th><td>Linking the chatbot to Odoo CRM, email, SMS, events and live chat</td><td><time datetime="2021-09-17">17/09/2021</time></td><td class="o_pf_n"><div>10</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Website and Marketing Apps</p></th><td>Website builder, blogs, forums, eCommerce, live chat, e-learning, marketing apps</td><td><time datetime="2021-09-16">16/09/2021</time></td><td class="o_pf_n"><div>168</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Marketing Apps</p></th><td>Marketing automation, email, SMS, social marketing, events, surveys</td><td><time datetime="2021-08-12">12/08/2021</time></td><td class="o_pf_n"><div>50</div><div>slides</div></td></tr>
+                                    <tr data-topic="odoo"><th scope="row"><p>Odoo Purchase</p></th><td>RFQ to purchase order, receipts, backorders, supplier billing</td><td><time datetime="2021-07">07/2021</time></td><td class="o_pf_n"><div>48</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>AWS Pricing</p><p>with colleagues</p></th><td>Lightsail and EC2 cost options with and without high availability</td><td><time datetime="2022-06-17">17/06/2022</time></td><td class="o_pf_n"><div>26</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>Bug report (e-commerce app)</p></th><td>Cart, shipping address, order tracking, settings and layout bugs</td><td><time datetime="2021-12-29">29/12/2021</time></td><td class="o_pf_n"><div>15</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>Expa.ai chatbot</p></th><td>Messenger bot building, live chat, customer profiles, image recognition use cases</td><td><time datetime="2021-12-28">28/12/2021</time></td><td class="o_pf_n"><div>59</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>Tableau</p></th><td>Tableau products, user levels and licence costs (USD 205 to 331 per month for a 10-user setup)</td><td><time datetime="2021-11-16">16/11/2021</time></td><td class="o_pf_n"><div>56</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>Promotion System</p></th><td>Proposed loyalty points, membership levels, coupons, chatbot and CRM</td><td><time datetime="2021-07-05">05/07/2021</time></td><td class="o_pf_n"><div>19</div><div>slides</div></td></tr>
+                                    <tr data-topic="systems"><th scope="row"><p>CRM</p></th><td>Mapped the customer journey (Facebook, Messenger, phone, showroom) and proposed a chatbot, website, YouTube content and a CRM linked to the ERP</td><td><time datetime="2021-06-29">29/06/2021</time></td><td class="o_pf_n"><div>32</div><div>slides</div></td></tr>
+                                    <tr data-topic="technology"><th scope="row"><p>AI Content Generator</p></th><td>AI copywriting and slide-making tools, with before-and-after examples</td><td><time datetime="2022-10-31">31/10/2022</time></td><td class="o_pf_n"><div>20</div><div>slides</div></td></tr>
+                                    <tr data-topic="technology"><th scope="row"><p>AI Picture Generator</p></th><td>How image generators work; DALL·E 2 and Midjourney, pricing and limits</td><td><time datetime="2022-10-15">15/10/2022</time></td><td class="o_pf_n"><div>24</div><div>slides</div></td></tr>
+                                    <tr data-topic="technology"><th scope="row"><p>Medical Wearable</p></th><td>Wearable health technology and optical heart-rate (PPG) sensors</td><td><time datetime="2022-08-23">23/08/2022</time></td><td class="o_pf_n"><div>38</div><div>slides</div></td></tr>
+                                    <tr data-topic="technology"><th scope="row"><p>Quantum</p></th><td>Introduction to quantum physics and everyday examples</td><td><time datetime="2022-08-23">23/08/2022</time></td><td class="o_pf_n"><div>35</div><div>slides</div></td></tr>
+                                    <tr data-topic="technology"><th scope="row"><p>Cryptocurrency</p></th><td>Investing and trading basics, crypto market analysis</td><td><time datetime="2021-12-09">09/12/2021</time></td><td class="o_pf_n"><div>39</div><div>slides</div></td></tr>
+                                    <tr data-topic="design"><th scope="row"><p>Photoshop Basic Course</p></th><td>9 to 11 day course plan, tools, three commercial projects</td><td><time datetime="2021-09-06">06/09/2021</time></td><td class="o_pf_n"><div>85</div><div>slides</div></td></tr>
+                                    <tr data-topic="design"><th scope="row"><p>Free learning resources</p></th><td>Free and paid learning sources for design tools, stock resources, Canva, 3D modelling</td><td><time datetime="2021-03-09">09/03/2021</time></td><td class="o_pf_n"><div>43</div><div>slides</div></td></tr>
+                                    <tr data-topic="products"><th scope="row"><p>Multivitamin product training</p></th><td>Functions, benefits, dosage, safety, market and marketing ideas</td><td><time datetime="2020-11-24">24/11/2020</time></td><td class="o_pf_n"><div>236</div><div>slides</div></td></tr>
+                                    <tr data-topic="products"><th scope="row"><p>Macro Greens product training</p></th><td>Ingredients, benefits, dosage, safety, food sources and interactions</td><td><time datetime="2020-10-18">18/10/2020</time></td><td class="o_pf_n"><div>164</div><div>slides</div></td></tr>
+                                    <tr data-topic="products"><th scope="row"><p>Super 1 Daily product training</p></th><td>Multivitamin forms, ingredients, benefits, dosage, safety and interactions</td><td><time datetime="2020-10-11">11/10/2020</time></td><td class="o_pf_n"><div>162</div><div>slides</div></td></tr>
+                                    <tr data-topic="products"><th scope="row"><p>Two Per Day product training (first version)</p></th><td>Multivitamin forms, ingredients, comparison with a leading brand, dosage and safety</td><td><time datetime="2020-09-24">24/09/2020</time></td><td class="o_pf_n"><div>175</div><div>slides</div></td></tr>
                                 </tbody>
                             </table>
                         </div>
+                    </div>
+                </section>
+
+                <!-- What to do next -->
+                <section class="o_cc o_cc5 pt80 pb80" data-name="Contact">
+                    <div class="container">
+                        <div class="o_pf_head">
+                            <h2>I'm looking for a junior Odoo or ERP role in Finland</h2>
+                            <p>If you need a junior who knows Odoo's purchasing and access rights and likes teaching users, write to me.</p>
+                        </div>
+                        <div class="o_pf_actions">
+                            <a href="mailto:yeyintmyintlwin@gmail.com" class="btn btn-primary btn-lg">Email me</a>
+                            <a href="/website_portfolio_yyml/static/src/doc/Ye_Yint_Myint_Lwin_CV.pdf" class="btn btn-outline-light btn-lg" download="Ye_Yint_Myint_Lwin_CV.pdf">Download my CV (PDF)</a>
+                        </div>
+                        <p class="o_pf_address"><a href="mailto:yeyintmyintlwin@gmail.com">yeyintmyintlwin@gmail.com</a></p>
                     </div>
                 </section>
             </div>

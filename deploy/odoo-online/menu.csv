@@ -1,0 +1,6 @@
+﻿id,name,url,sequence
+__custom__.portfolio_menu_work,Odoo project,/#work,10
+__custom__.portfolio_menu_training,Training,/training,20
+__custom__.portfolio_menu_notes,Notes,/blog/notes-1,30
+__custom__.portfolio_menu_about,About,/#about,40
+__custom__.portfolio_menu_projects,Other projects,/#projects,50

@@ -4,14 +4,14 @@ Each website keeps its own copy of the main menu, so menus cannot be added
 reliably from XML data. This hook adds them to every website's top menu.
 """
 
+# Contact is a button in the header, and the logo leads home, so neither is in the menu.
 MENU_ITEMS = [
-    ("About", "/#about", 10),
-    ("Experience", "/#experience", 20),
-    ("Projects", "/#projects", 30),
-    ("Skills", "/#skills", 40),
-    ("Training", "/training", 50),
-    ("Contact", "/#contact", 60),
+    ("Odoo project", "/#work", 10),
+    ("Training", "/training", 20),
+    ("About", "/#about", 40),
+    ("Other projects", "/#projects", 50),
 ]
+STOCK_URLS = ("/", "/contactus", "/contactus/")
 
 SITE_NAME = "Ye Yint Myint Lwin"
 
@@ -23,10 +23,7 @@ def post_init_hook(env):
         if not top_menu:
             continue
 
-        # Hide the stock "Contact us" entry; the homepage has its own contact section.
-        for child in top_menu.child_id:
-            if child.url in ("/contactus", "/contactus/"):
-                child.unlink()
+        top_menu.child_id.filtered(lambda menu: menu.url in STOCK_URLS).unlink()
 
         existing_urls = set(top_menu.child_id.mapped("url"))
         for name, url, sequence in MENU_ITEMS:
@@ -52,3 +49,6 @@ def post_init_hook(env):
                 "city": "Lahti",
                 "country_id": env.ref("base.fi").id,
             })
+
+    # Once more, now that the menus exist: their order and Finnish names.
+    env["website"]._portfolio_setup()
